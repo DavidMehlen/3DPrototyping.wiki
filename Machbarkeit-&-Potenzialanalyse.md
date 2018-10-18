@@ -10,7 +10,7 @@ Ebenfalls habe ich noch keine wirkliche Erfahrung mit 3D Game Engines. Als Hobby
 
 3D-Modellierung und Gestaltung generell ist zwar nicht mein Hauptaugenmerk, jedoch glaube ich, dass die Kenntnisse, die ich in diesem Bereich gewinnen kann, sicherlich nützlich sein werden. Zum einen bei der eigenständigen Entwicklung meiner Games, zum anderen erhöht dies mein Verständnis für die Artists, mit denen ich Zusammenarbeiten werde.
 
-Persönlich ist mir vor allem eine Sache wichtig: Ich will testen, was ich meine zu wissen. Das klingt jetzt vielleicht etwas hochgestochen, aber ich war davor 7 Jahre als Offizier fest im Beruf und wurde selbstverständlich davon geprägt. Ich erkenne zwar einige Parallelen zwischen militärischem Alltag und zivilem Projektmanagement (besonders im Kreativen), jedoch ebenso viele Unterschiede und ich will mich vor allem persönlich vom Militär weg entwickeln. Auch habe ich durch meine selbstständige Spielentwicklung viel Halbwissen angesammelt und ich würde das gerne sortieren und filtern.
+Persönlich ist mir vor allem eine Sache wichtig: Ich will testen, was ich meine zu wissen. Das klingt jetzt vielleicht etwas hochgestochen, aber ich war davor 7 Jahre als Offizier fest im Beruf und wurde selbstverständlich davon geprägt. Ich erkenne zwar einige Parallelen zwischen militärischem Alltag und zivilem Projektmanagement (besonders im Kreativen), jedoch ebenso viele Unterschiede und ich will mich vor allem persönlich vom Militär weg entwickeln. Auch habe ich durch meine selbstständige Spielentwicklung viel Halbwissen angesammelt und ich würde das gerne sortieren und in Frage stellen.
 
 ### Welche Rolle möchte ich übernehmen?
 
