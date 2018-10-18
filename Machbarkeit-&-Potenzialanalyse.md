@@ -2,6 +2,39 @@
 
 ## Unser Potenzial
 
+Marco Stano
+
+**Was möchte ich an diesem Projekt für Erfahrungszuwachs sammeln?**
+
+Ich habe vor und während dem Studium schon eigene kleine Games entwickelt, jedoch waren sämtliche Projekte zweidimensional. Vor dem Dreidimensionalen habe ich erheblichen Respekt, da ich noch keine Gelegenheit hatte, mich damit auseinanderzusetzen. Ich hoffe, dass ich durch dieses Projekt diesen Sprung schaffe.
+
+Ebenfalls habe ich noch keine wirkliche Erfahrung mit 3D Game Engines. Als Hobbyist beschränkte ich mich noch auf Ren’Py, RPG Maker und Game Maker. Durch das Studium erlangte ich endlich echte Programmierkenntnisse in objektorientierten Sprachen. Ich möchte mir während dem Studium jedoch so viele Engines wie möglich aneignen, in diesem Block hoffentlich die erste in 3D.
+
+3D-Modellierung und Gestaltung generell ist zwar nicht mein Hauptaugenmerk, jedoch glaube ich, dass die Kenntnisse, die ich in diesem Bereich gewinnen kann, sicherlich nützlich sein werden. Zum einen bei der eigenständigen Entwicklung meiner Games, zum anderen erhöht dies mein Verständnis für die Artists, mit denen ich Zusammenarbeiten werde.
+
+**Welche Rolle möchte ich übernehmen?**
+
+Aufgrund meiner beruflichen Laufbahn als Offizier der Bundeswehr und meiner Persönlichkeit neige ich dazu, gerne die Kontrolle und Verantwortung für ein Projekt zu übernehmen. Als Führungspersönlichkeit fühle ich mich am sichersten, da ich am meisten Einfluss auf den Ausgang einer Situation. Ich bemühe mich stets um einen klaren Überblick über die Situation und sehe es als meine Aufgabe, dass meine Teammitglieder sich ungestört auf ihren Aufgabenbereich konzentrieren können.
+Unsere Gruppe besteht nur aus zwei Personen, daher werden denke ich beide Gruppenmitglieder alles machen müssen. Wir sind beide eher die Programmierer, jedoch habe ich etwas mehr Erfahrung in Game Design – wahrscheinlich werden sich die Rollen dementsprechend automatisch verteilen.
+
+Am meisten Spaß habe ich am Programmieren von crispem Gameplay und an Balancing. Ich erinnere mich daran, wie ich in Programmieren II mehrere Tage allein daran saß, dass der Sprung des Spielercharakters sich gut anfühlt. Da gehe ich auf.
+Was möchte ich in 10 Jahren erreichen?
+
+Ich kann mir mehrere Dinge vorstellen, muss ich gestehen. Optimalerweise gründe ich während oder nach dem Studium ein eigenes Studio, entwickle mit guten Freunden Spiele, die uns allen gefallen, und wir verdienen genug Geld, dass ich regelmäßig was zu essen habe und meine Freunde zufrieden sind mit ihrem Einkommen. Dass diese Vorstellung utopisch ist, ist mir durchaus bewusst, aber wenn man es sich nicht als Ziel setzt, dann wird es ganz sicher keine Realität.
+
+Eine alternative, realistischere Vorstellung wäre erst eine Selbstständigkeit und schließlich eine Festanstellung in einer Spieleschmiede. CD Projekt Red sagt mir persönlich am meisten zu, da ich familiäre Verbindungen nach Polen habe und in Polen selbst durch meine Deutsch- und Englischkenntnisse ein wertvolleres Asset bin als in Deutschland.
+
+Runtergebrochen will ich einfach mit Spieleprogrammierung mein Essen auf den Tisch bringen.
+
+**Was muss ich eigentlich alles tun, um dieses Spiel umzusetzen?**
+
+Als Führungsperson sollte ich das Spiel schon genau kennen, deshalb habe ich mir als Ziel gesetzt, das Spiel diese Woche zumindest ein Mal komplett durchgespielt zu haben. Auch werde ich mir extern Meinungen zu dem Spiel einholen, um einen besseren Blick dafür zu bekommen, was Trine zu Trine macht – nicht nur für mich, sondern auch für andere.
+
+Ich muss mich darum kümmern, dass Deadlines und Meilensteine eingehalten werden und ich muss alsbald wie möglich meine Kenntnisse in der Engine festigen, für die wir uns entscheiden werden.
+
+Ebenfalls muss ich mir Kenntnisse in 3D-Modelling und Sound Design aneignen. Herr Mehlen wird wahrscheinlich die technische Seite auch so stemmen können, jedoch muss das Game auch nach was aussehen und klingen. Ich denke nicht, dass wir die Kompetenzen so klar verteilen werden können oder sollten, aber ich sehe mich schon als Hauptverantwortlicher für alles, was nicht unmittelbar Technik ist.
+
+
 Persönliche Wünsche, was möchte ich an diesem Projekt für Erfahrungszuwachs sammeln, warum sitze ich hier und Rollen übernehmen /klar erklären. Fern- und Nahziele  aufschreiben. Was möchte ich und in 10 Jahren erreichen?
 Was muss ich eigentlich alles tun, um dieses Spiel umzusetzen? Haben wir Grafiker/Designer/Programmierer auf diesem Niveau/
 Was kann man besonders gut? Was kann ich nicht ? Wohin kann ich mit entwickeln?
