@@ -1,2 +1,2 @@
 # 18/10/2018 
-by David 
+## Das Schalenmodel nach Kim Charmie
