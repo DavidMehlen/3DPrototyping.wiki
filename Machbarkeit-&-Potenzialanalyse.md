@@ -10,6 +10,8 @@ Ebenfalls habe ich noch keine wirkliche Erfahrung mit 3D Game Engines. Als Hobby
 
 3D-Modellierung und Gestaltung generell ist zwar nicht mein Hauptaugenmerk, jedoch glaube ich, dass die Kenntnisse, die ich in diesem Bereich gewinnen kann, sicherlich nützlich sein werden. Zum einen bei der eigenständigen Entwicklung meiner Games, zum anderen erhöht dies mein Verständnis für die Artists, mit denen ich Zusammenarbeiten werde.
 
+Persönlich ist mir vor allem eine Sache wichtig: Ich will testen, was ich meine zu wissen. Das klingt jetzt vielleicht etwas hochgestochen, aber ich war davor 7 Jahre als Offizier fest im Beruf und wurde selbstverständlich davon geprägt. Ich erkenne zwar einige Parallelen zwischen militärischen Alltag und zivilem Projektmanagement, jedoch ebenso viele Unterschiede und ich will mich vor allem persönlich vom Militär weg entwickeln. Auch habe ich durch meine selbstständige Spielentwicklung viel Halbwissen angesammelt und ich würde das gerne sortieren und filtern.
+
 ### Welche Rolle möchte ich übernehmen?
 
 Aufgrund meiner beruflichen Laufbahn als Offizier der Bundeswehr und meiner Persönlichkeit neige ich dazu, gerne die Kontrolle und Verantwortung für ein Projekt zu übernehmen. Als Führungspersönlichkeit fühle ich mich am sichersten, da ich am meisten Einfluss auf den Ausgang einer Situation. Ich bemühe mich stets um einen klaren Überblick über die Situation und sehe es als meine Aufgabe, dass meine Teammitglieder sich ungestört auf ihren Aufgabenbereich konzentrieren können.
@@ -73,5 +75,5 @@ Unsere erste Überlegung bis jetzt ist, dass wir die Core Mechanik und wichtigst
 
 Art ist der Aspekt des Games der uns Anfangs am meisten Sorgen bereitete. Die Qualität der Assets ist hoch, besonders die dynamische Belichtung der Modelle.
 
-Die Gestaltung ist jedoch unseres Erachtens nicht unmittelbar notwendig für unseren Prototypen. Wir uns in der Lage, die Essenz des Spiels mit simplistischen Assets einfangen zu können, entweder selbst erstellt oder durch Unitys Asset Store.
+Die Gestaltung ist jedoch unseres Erachtens nicht unmittelbar notwendig für unseren Prototypen. Wir uns in der Lage, die Essenz des Spiels mit simplistischen Assets einfangen zu können, selbst erstellt oder - im Notfall - durch Unitys Asset Store.
 
