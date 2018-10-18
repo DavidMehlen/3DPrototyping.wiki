@@ -10,4 +10,4 @@ Die Entscheidung zwischen _Counterspy _und _Trine _war nicht einfach. Beide Spie
 
 Bei erster Betrachtung schreckte uns die handwerkliche Güte der Gestaltung ab, besonders da niemand von uns die vorbereitenden 3D-Module besuchte und wir damit keine Ahnung von 3D-Modelling hatten. Jedoch hat die Gestaltung für ein Spiel unserer Meinung nach eine (nicht unwichtige aber) untergeordnete Rolle neben Technik und Game Design, weshalb wir zuversichtlich sind, dass wir die Essenz des Spiels auch ohne dieselbe Qualität an Gestaltung einfangen können. Im Tausch gegen technische Unterstützung bat die gestalterisch starke Gruppe B uns Hilfe an – als gegenseitige Absicherung für den Notfall.
 
-**_Trine _it is!**
+**Trine it is!**
