@@ -74,3 +74,10 @@ Art ist der Aspekt des Games der uns Anfangs am meisten Sorgen bereitete. Die Qu
 
 Die Gestaltung ist jedoch unseres Erachtens nicht unmittelbar notwendig für unseren Prototypen. Wir uns in der Lage, die Essenz des Spiels mit simplistischen Assets einfangen zu können, selbst erstellt oder - im Notfall - durch Unitys Asset Store.
 
+# Restriktionen
+
+# Horizontal-/Vertical Slice
+
+![](https://agilewarrior.files.wordpress.com/2009/07/horizontal.png)
+
+![](https://agilewarrior.files.wordpress.com/2009/07/vertical.png)
