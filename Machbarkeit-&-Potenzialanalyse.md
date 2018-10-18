@@ -1,5 +1,7 @@
 # Unser Potenzial
 
+## David Mehlen
+
 ## Marco Stano
 
 ### Was möchte ich an diesem Projekt für Erfahrungszuwachs sammeln?
@@ -33,11 +35,6 @@ Als Führungsperson sollte ich das Spiel schon genau kennen, deshalb habe ich mi
 Ich muss mich darum kümmern, dass Deadlines und Meilensteine eingehalten werden und ich muss alsbald wie möglich meine Kenntnisse in der Engine festigen, für die wir uns entscheiden werden.
 
 Ebenfalls muss ich mir Kenntnisse in 3D-Modelling und Sound Design aneignen. Herr Mehlen wird wahrscheinlich die technische Seite auch so stemmen können, jedoch muss das Game auch nach was aussehen und klingen. Ich denke nicht, dass wir die Kompetenzen so klar verteilen werden können oder sollten, aber ich sehe mich schon als Hauptverantwortlicher für alles, was nicht unmittelbar Technik ist.
-
-
-Persönliche Wünsche, was möchte ich an diesem Projekt für Erfahrungszuwachs sammeln, warum sitze ich hier und Rollen übernehmen /klar erklären. Fern- und Nahziele  aufschreiben. Was möchte ich und in 10 Jahren erreichen?
-Was muss ich eigentlich alles tun, um dieses Spiel umzusetzen? Haben wir Grafiker/Designer/Programmierer auf diesem Niveau/
-Was kann man besonders gut? Was kann ich nicht ? Wohin kann ich mit entwickeln?
 
 # Fragestellung: Was benötigen wir für die Umsetzung?
 
