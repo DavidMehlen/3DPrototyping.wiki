@@ -78,6 +78,14 @@ Die Gestaltung ist jedoch unseres Erachtens nicht unmittelbar notwendig für uns
 
 # Horizontal-/Vertical Slice
 
+Horizontales slicing splitet das Produkt in einzelne technische Layer oder Aufgaben.
+
 ![](https://agilewarrior.files.wordpress.com/2009/07/horizontal.png)
 
+Der Kuchen wird in Bestandteile zerlegt. Es gäbe beispielsweise ein Team für die Glasur, eines für den Teig, eines für die Verzierung, etc. Nachteil ist, dass bis zum letzten Moment, an dem alle Slices zusammengefügt werden, nichts von Wert produziert wird. Agiles Projektmanagement setzt daher eher auf vertikales Slicing.
+
+Vertikales Slicing setzt auf das Konzept von "Ein Team für Alles".
+
 ![](https://agilewarrior.files.wordpress.com/2009/07/vertical.png)
+
+Hier wird der Kuchen vertikal geschnitten, es entsteht also ein kleiner Ausschnitt vom fertigen Produkt. In Spielen wäre dies Beispielsweise eine Demo: Jedes Feature ist auf grundlegende Weise vorhanden und werden, beispielsweise in einem Testlevel, vorgestellt.
