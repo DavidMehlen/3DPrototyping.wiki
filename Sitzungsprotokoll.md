@@ -1,4 +1,4 @@
-# 17/10/2018
+# 17.10.2018
 
 Erster Betreuter Kontakt.
 
@@ -12,3 +12,6 @@ Erster Betreuter Kontakt.
 6. Papierprotoyp
 7. Entscheidungswege/Kompetenzen klären + Stakeholder
 8. Zielgruppe/Persona(s) entwickeln
+
+# 18.10.2018
+
