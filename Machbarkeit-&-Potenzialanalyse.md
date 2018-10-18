@@ -1,5 +1,11 @@
 # Kriterien & Gewichtung
 
+## Unser Potenzial
+
+Persönliche Wünsche, was möchte ich an diesem Projekt für Erfahrungszuwachs sammeln, warum sitze ich hier und Rollen übernehmen /klar erklären. Fern- und Nahziele  aufschreiben. Was möchte ich und in 10 Jahren erreichen?
+Was muss ich eigentlich alles tun, um dieses Spiel umzusetzen? Haben wir Grafiker/Designer/Programmierer auf diesem Niveau/
+Was kann man besonders gut? Was kann ich nicht ? Wohin kann ich mit entwickeln?
+
 ## Fragestellung: Was benötigen wir für die Umsetzung?
 
 ### Technologie:
