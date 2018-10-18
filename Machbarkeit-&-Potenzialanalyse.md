@@ -82,7 +82,7 @@ Horizontales slicing splitet das Produkt in einzelne technische Layer oder Aufga
 
 ![](https://agilewarrior.files.wordpress.com/2009/07/horizontal.png)
 
-Der Kuchen wird in Bestandteile zerlegt. Es gäbe beispielsweise ein Team für die Glasur, eines für den Teig, eines für die Verzierung, etc. Nachteil ist, dass bis zum letzten Moment, an dem alle Slices zusammengefügt werden, nichts von Wert produziert wird. Agiles Projektmanagement setzt daher eher auf vertikales Slicing.
+Der Kuchen wird in Bestandteile zerlegt. Es gäbe beispielsweise ein Team für die Glasur, eines für den Teig, eines für die Buttercreme zwischen den Schichten, etc. Nachteil ist, dass bis zum letzten Moment, an dem alle Slices zusammengefügt werden, nichts von Wert produziert wird. Agiles Projektmanagement setzt daher eher auf vertikales Slicing.
 
 Vertikales Slicing setzt auf das Konzept von "Ein Team für Alles".
 
