@@ -34,4 +34,7 @@ Unsere erste Überlegung bis jetzt ist, dass wir die Core Mechanik und wichtigst
 
 ### Gestaltung:
 
-Art ist der Aspekt des Games der uns Anfangs am meisten Sorgen bereitete. Die Qualität der Assets ist hoch, besonders die dynamische Belichtung der Modelle. Jedoch sehen wir uns in der Lage, die Essenz des Spiels mit simplistischen Assets einfangen zu können, entweder selbst erstellt oder durch Unitys Asset Store.
+Art ist der Aspekt des Games der uns Anfangs am meisten Sorgen bereitete. Die Qualität der Assets ist hoch, besonders die dynamische Belichtung der Modelle.
+
+Die Gestaltung ist jedoch unseres Erachtens nicht unmittelbar notwendig für unseren Prototypen. Wir uns in der Lage, die Essenz des Spiels mit simplistischen Assets einfangen zu können, entweder selbst erstellt oder durch Unitys Asset Store.
+
