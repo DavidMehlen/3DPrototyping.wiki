@@ -1,4 +1,4 @@
-![Spiele, die zur Auswahl standen](https://imgur.com/a/qXgqAuP)
+![Spiele, die zur Auswahl standen](https://imgur.com/QwEJpD9)
 
 Gruppe G entschied sich für _Trine_.
 
