@@ -2,7 +2,7 @@
 
 ## Unser Potenzial
 
-Marco Stano
+### Marco Stano
 
 **Was möchte ich an diesem Projekt für Erfahrungszuwachs sammeln?**
 
