@@ -1,10 +1,8 @@
-# Kriterien & Gewichtung
+# Unser Potenzial
 
-## Unser Potenzial
+## Marco Stano
 
-### Marco Stano
-
-**Was möchte ich an diesem Projekt für Erfahrungszuwachs sammeln?**
+### Was möchte ich an diesem Projekt für Erfahrungszuwachs sammeln?
 
 Ich habe vor und während dem Studium schon eigene kleine Games entwickelt, jedoch waren sämtliche Projekte zweidimensional. Vor dem Dreidimensionalen habe ich erheblichen Respekt, da ich noch keine Gelegenheit hatte, mich damit auseinanderzusetzen. Ich hoffe, dass ich durch dieses Projekt diesen Sprung schaffe.
 
@@ -12,7 +10,7 @@ Ebenfalls habe ich noch keine wirkliche Erfahrung mit 3D Game Engines. Als Hobby
 
 3D-Modellierung und Gestaltung generell ist zwar nicht mein Hauptaugenmerk, jedoch glaube ich, dass die Kenntnisse, die ich in diesem Bereich gewinnen kann, sicherlich nützlich sein werden. Zum einen bei der eigenständigen Entwicklung meiner Games, zum anderen erhöht dies mein Verständnis für die Artists, mit denen ich Zusammenarbeiten werde.
 
-**Welche Rolle möchte ich übernehmen?**
+### Welche Rolle möchte ich übernehmen?
 
 Aufgrund meiner beruflichen Laufbahn als Offizier der Bundeswehr und meiner Persönlichkeit neige ich dazu, gerne die Kontrolle und Verantwortung für ein Projekt zu übernehmen. Als Führungspersönlichkeit fühle ich mich am sichersten, da ich am meisten Einfluss auf den Ausgang einer Situation. Ich bemühe mich stets um einen klaren Überblick über die Situation und sehe es als meine Aufgabe, dass meine Teammitglieder sich ungestört auf ihren Aufgabenbereich konzentrieren können.
 Unsere Gruppe besteht nur aus zwei Personen, daher werden denke ich beide Gruppenmitglieder alles machen müssen. Wir sind beide eher die Programmierer, jedoch habe ich etwas mehr Erfahrung in Game Design – wahrscheinlich werden sich die Rollen dementsprechend automatisch verteilen.
@@ -26,7 +24,7 @@ Eine alternative, realistischere Vorstellung wäre erst eine Selbstständigkeit 
 
 Runtergebrochen will ich einfach mit Spieleprogrammierung mein Essen auf den Tisch bringen.
 
-**Was muss ich eigentlich alles tun, um dieses Spiel umzusetzen?**
+### Was muss ich eigentlich alles tun, um dieses Spiel umzusetzen?
 
 Als Führungsperson sollte ich das Spiel schon genau kennen, deshalb habe ich mir als Ziel gesetzt, das Spiel diese Woche zumindest ein Mal komplett durchgespielt zu haben. Auch werde ich mir extern Meinungen zu dem Spiel einholen, um einen besseren Blick dafür zu bekommen, was Trine zu Trine macht – nicht nur für mich, sondern auch für andere.
 
@@ -39,9 +37,9 @@ Persönliche Wünsche, was möchte ich an diesem Projekt für Erfahrungszuwachs 
 Was muss ich eigentlich alles tun, um dieses Spiel umzusetzen? Haben wir Grafiker/Designer/Programmierer auf diesem Niveau/
 Was kann man besonders gut? Was kann ich nicht ? Wohin kann ich mit entwickeln?
 
-## Fragestellung: Was benötigen wir für die Umsetzung?
+# Fragestellung: Was benötigen wir für die Umsetzung?
 
-### Technologie:
+## Technologie:
 
 Dem Technologieaspekt wird die höchste Gewichtung zugesprochen.
 
@@ -58,7 +56,7 @@ Die CryEngine zählt zu den graphisch stärksten Engines auf dem Markt. Ihre Gra
 
 Unser Spiel wird grafisch nicht aufwendig sein, daher sind die stärkeren Grafikleistungen von Unreal Engine und CryEngine nicht relevant. Der schwierige Einstieg und Fixpreis im Vergleich zur gratis Nutzung der anderen Engines disqualifizert die CryEngine für uns. Blueprint Visual Scripting der Unreal Engine ist für uns nicht relevant, da wir Programmierkenntnisse besitzen. Unity bietet jedoch den Asset Store, eine größere Community, mehr Tutorials, zahlreiche Beispielprojekte im 2,5D-Sidescroller Genre und eine eigene Physikengine, weshalb unsere Wahl auf Unity fällt.
 
-### Kreation:
+## Kreation:
 
 ![](https://i.imgur.com/XgEJkoq.png)
 
@@ -71,7 +69,7 @@ Alles weitere, also der Hack&Slash-Teil oder Bosskämpfe sorgen zwar für Abwech
 
 Unsere erste Überlegung bis jetzt ist, dass wir die Core Mechanik und wichtigsten Sekundärmechaniken in einem einzelnen Level umsetzen.
 
-### Gestaltung:
+## Gestaltung:
 
 Art ist der Aspekt des Games der uns Anfangs am meisten Sorgen bereitete. Die Qualität der Assets ist hoch, besonders die dynamische Belichtung der Modelle.
 
