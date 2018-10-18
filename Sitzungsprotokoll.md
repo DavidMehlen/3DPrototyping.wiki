@@ -1,4 +1,6 @@
-# 17.10.2018
+# Woche 1
+
+## 17.10.2018
 
 Erster Betreuter Kontakt.
 
@@ -13,5 +15,7 @@ Erster Betreuter Kontakt.
 7. Entscheidungswege/Kompetenzen klären + Stakeholder
 8. Zielgruppe/Persona(s) entwickeln
 
-# 18.10.2018
+## 18.10.2018
+
+# Woche 2
 
