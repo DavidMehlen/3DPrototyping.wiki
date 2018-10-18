@@ -21,7 +21,14 @@ Unser Spiel wird grafisch nicht aufwendig sein, daher sind die stärkeren Grafik
 
 ### Kreation:
 
-Game Design ist durch den Klon gegeben und technisch einfach umsetzbar. Gewichtung niedrig.
+Im Core findet sich das Genre und die Physikbasiertheit des Spiels. Die zwei wichtigsten Sekundärmechaniken, physikbasierte Puzzles und Fähigkeiten, mit denen man diese löst, machen zudem Trine erst zu Trine. Hier liegt der Fokus, das müssen wir machen. Wahlweise könnten diese Sekundärmechaniken sogar dem Core zugeordnet werden.
+
+**Wir brauchen also:**<br/>
+Seitliche Bewegung nach links und rechts, Jumps und physikbasierte Fähigkeiten und Puzzles.
+
+Alles weitere, also der Hack&Slash-Teil oder Bosskämpfe sorgen zwar für Abwechslung, sind jedoch nicht wichtig für unseren Prototypen.
+
+Unsere erste Überlegung bis jetzt ist, dass wir die Core Mechanik und wichtigsten Sekundärmechaniken in einem einzelnen Level umsetzen.
 
 ### Gestaltung:
 
