@@ -20,7 +20,8 @@ Aufgrund meiner beruflichen Laufbahn als Offizier der Bundeswehr und meiner Pers
 Unsere Gruppe besteht nur aus zwei Personen, daher werden denke ich beide Gruppenmitglieder alles machen müssen. Wir sind beide eher die Programmierer, jedoch habe ich etwas mehr Erfahrung in Game Design – wahrscheinlich werden sich die Rollen dementsprechend automatisch verteilen.
 
 Am meisten Spaß habe ich am Programmieren von crispem Gameplay und an Balancing. Ich erinnere mich daran, wie ich in Programmieren II mehrere Tage allein daran saß, dass der Sprung des Spielercharakters sich gut anfühlt. Da gehe ich auf.
-Was möchte ich in 10 Jahren erreichen?
+
+### Was möchte ich in 10 Jahren erreichen?
 
 Ich kann mir mehrere Dinge vorstellen, muss ich gestehen. Optimalerweise gründe ich während oder nach dem Studium ein eigenes Studio, entwickle mit guten Freunden Spiele, die uns allen gefallen, und wir verdienen genug Geld, dass ich regelmäßig was zu essen habe und meine Freunde zufrieden sind mit ihrem Einkommen. Dass diese Vorstellung utopisch ist, ist mir durchaus bewusst, aber wenn man es sich nicht als Ziel setzt, dann wird es ganz sicher keine Realität.
 
