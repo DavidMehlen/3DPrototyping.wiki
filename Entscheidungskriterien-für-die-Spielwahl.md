@@ -1,3 +1,5 @@
+![Spiele, die zur Auswahl standen](https://imgur.com/a/qXgqAuP)
+
 Gruppe G entschied sich für _Trine_.
 
 Wir schätzen uns allgemein als programmierstark ein und wollen wachsen, suchen also eine Herausforderung. Damit fiel Stufe 1 weg.
