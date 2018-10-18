@@ -88,4 +88,4 @@ Vertikales Slicing setzt auf das Konzept von "Ein Team für Alles".
 
 ![](https://agilewarrior.files.wordpress.com/2009/07/vertical.png)
 
-Hier wird der Kuchen vertikal geschnitten, es entsteht also ein kleiner Ausschnitt vom fertigen Produkt. In Spielen wäre dies Beispielsweise eine Demo: Jedes Feature ist auf grundlegende Weise vorhanden und werden, beispielsweise in einem Testlevel, vorgestellt.
+Hier wird der Kuchen vertikal geschnitten, es entsteht also ein kleiner Ausschnitt vom fertigen Produkt. In Spielen wäre dies Beispielsweise eine Demo: Jedes Feature ist auf grundlegende Weise vorhanden und wird, beispielsweise in einem Testlevel, vorgestellt.
