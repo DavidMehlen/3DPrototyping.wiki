@@ -77,6 +77,24 @@ Die Gestaltung ist jedoch unseres Erachtens nicht unmittelbar notwendig für uns
 
 # Restriktionen
 
+Restriktionen, die sich unmittelbar aus der Realität ergeben:
+
+* Zeitbegrenzung von 10 Wochen.
+* Kein Budget, nur private, freiwillige Ausgaben.
+* 3D-Prototyping ist nicht unser einziges Modul, folglich müssen wir Game Engines & Scriptung und Projektmanagement in unserer Zeitplanung berücksichtigen.
+* Ein Gruppenmitglied (Marco Stano) hat Tutorenverpflichtungen in der zweiten Hälfte des Projektzeitraums.
+* Das Modul verlangt einen dreidimensionalen Prototypen.
+
+Restriktionen, die sich aus der Aufgabenstellung ergeben:
+
+* Wir sollen Trine klonen, folglich die Essenz des Spiels identifizieren, herauskristallisieren und kopieren. Eigene Ergänzungen und Abstriche dürfen die Essenz nicht verfälschen.
+* Das Spielgenre muss eingehalten werden.
+
+Restriktionen, die sich aus persönlichen Qualifikationen ergeben:
+
+* Programmiertechnisch sind wir talentiert, jedoch unerfahren. Gefahr, sich zu überschätzen ist hoch.
+* Gestalterisch sind wir stark eingeschränkt, da kein Gruppenmitglied gestalterische Module besuchte oder Affinität zur Gestaltung mitbringt.
+
 # Horizontal-/Vertical Slice
 
 Horizontales slicing splitet das Produkt in einzelne technische Layer oder Aufgaben.
