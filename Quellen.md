@@ -1,3 +1,5 @@
 [Kim Charmie - Designing around a Core Mechanic](https://www.gamasutra.com/blogs/CharmieKim/20120612/172238/Designing_around_a_core_mechanic.php)
 
 [Unity vs. Unreal Engine vs. CryEngine](https://medium.com/@thinkwik/cryengine-vs-unreal-vs-unity-select-the-best-game-engine-eaca64c60e3e)
+
+[Knight adds nothing to this Game](https://gamefaqs.gamespot.com/boards/959287-trine/50345039)
