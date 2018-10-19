@@ -1,6 +1,6 @@
 # Entscheidungswege
 
-## Wie lösen wir schwierige Entscheidungen?
+**Wie lösen wir schwierige Entscheidungen?**
 
 Da wir nur zwei Personen sind fallen Mehrheitsentscheidungen aus. Wir kennen uns und haben bereits zusammengearbeitet, bisher konnten wir jedes Problem im Diskurs lösen. Falls es dazu kommen sollte, hat Herr Mehlen das letzte Wort in allen Dingen Programmierung, und Herr Stano in Game Design und Gestaltung.
 
