@@ -24,7 +24,7 @@ Materialien von Herrn Maltry besorgt (Stromleisten & Monitore) und eigene (White
 
 ## 18.10.2018
 
-Aufgabe 1-5 gemeinsam bis auf die persönlichen Teile der Aufgaben. Analyse, Core, Feature Set und Mind Map wurden als vorläufig markiert, da Recherche noch nicht abgeschlossen ist. Es wurde das Ziel gesetzt, bis Montag das Spiel durchgespielt und eine detailliertere Analyse des Spiels fertiggestellt zu haben. Wenn notwendig, werden Core, Feature Set und Mind Map daraufhin angepasst.
+Aufgaben 1-5 wurden gemeinsam bis auf die persönlichen Teile der Aufgaben bearbeitet. Analyse, Core, Feature Set und Mind Map wurden als vorläufig markiert, da Recherche noch nicht abgeschlossen ist. Es wurde das Ziel gesetzt, bis Montag das Spiel durchgespielt und eine detailliertere Analyse des Spiels fertiggestellt zu haben. Wenn notwendig, werden Core, Feature Set und Mind Map daraufhin angepasst.
 
 ![](https://i.imgur.com/kjRq0q0.jpg)
 
