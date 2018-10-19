@@ -32,7 +32,7 @@ Aufgabe 1-5 gemeinsam bis auf die persönlichen Teile der Aufgaben. Analyse, Cor
 
 Erhebliche Reduktion der vorläufigen Feature Set Mind Map.
 
-![](https://i.imgur.com/8RDuIz9.jpg)
+![](https://imgur.com/Wpn2PUD.jpg)
 
 # Woche 2
 
