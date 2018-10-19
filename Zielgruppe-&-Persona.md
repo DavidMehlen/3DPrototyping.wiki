@@ -13,3 +13,10 @@ Die Restlichen 40% verteilten wir gleichmäßig auf "Interacting" und "Players" 
 ## Timothy Rine
 
 ![](https://i.imgur.com/tM7bY3Q.png)
+
+Alter:      24
+Geschlecht: männlich
+
+Timothy wuchs mit einer PlayStation auf und wusste schon sehr früh, dass Jump & Run sein Genre ist. Über die Nintendo seines besten Kumpels lernte er Super Mario kennen und sie zockten in die Nacht hinein; wenn einer stirbt, ist der andere dran. 
+
+Bis heute bleibt er stolzer Gamer und er versucht neben seinem Jura-Studium so viel Zeit wie möglich zum Zocken zu finden. Er ist großer Fan von Portal, Super Mario Sunshine und The Legend of Zelda, besonders aufgrund ihrer Puzzles.
