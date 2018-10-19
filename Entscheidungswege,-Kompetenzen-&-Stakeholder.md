@@ -12,4 +12,4 @@ Herr Stano ist die Ansprechperson der Gruppe und "Gruppenleiter", insofern man b
 
 Stakeholder sind alle, denen etwas an der Entwicklung des Spiels liegt, also Angestellte, Investoren, Zulieferer, Communities, Kunden (und vielleicht die Regierung).
 
-In unserem kleinen Projekt im Rahmen des Studiums sind es unsere Zielgruppe, die Dozenten, Herr Mehlen und Herr Stano.
+In unserem kleinen Projekt im Rahmen des Studiums sind es unsere Zielgruppe, die Dozenten und wir.
