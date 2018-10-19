@@ -4,6 +4,10 @@
 
 Gruppe eingeteilt, Wiki aufgesetzt, Spiel ausgesucht, Recherche zum Spiel und Spielanalyse gemeinsam.
 
+Summary:
+
+Nach der Gruppeneinteilung, mussten wir uns für ein Spiel entscheiden. Die Tier 1 & 2 Games haben wir abgewiesen, aus dem einfachen Grund, dass wir im Team sehr ergeizig sind und uns selbst herausfordern wollen. Schlussendlich haben wir uns für Trine entschieden, weil 2 Teams schon CounterSpy sich ausgesucht haben. In diesem Modul haben wir die Möglichkeit eine 3D-Game Engine zu nutzen und deshalb schien Dark Matter auf dem ersten Blick sehr uninteressant, weil es vom codemäßigen Aufwand nicht he­r­aus­for­dernd erschien. Daher fall die Wahl auf Trine, weil wir hier eine Physik-Engine nutzen können um das Spiel zu klonen. 
+
 ## 17.10.2018
 
 Erster Betreuter Kontakt.
