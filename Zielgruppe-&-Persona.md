@@ -32,4 +32,4 @@ Bis heute bleibt er stolzer Gamer und er versucht neben seinem Jura-Studium so v
 
 * Wenn er, um ein Rätsel zu lösen, googlen muss.
 * Wenn Rätsel seinen Intellekt beleidigen.
-* Stumpfes Rumgeslashe.
+* "Stumpfes Rumgeslashe".
