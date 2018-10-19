@@ -36,5 +36,11 @@ Erhebliche Reduktion der vorläufigen Feature Set Mind Map.
 
 Übriggeblieben sind einzig und allein die Game World mit ihrer Physik und die darauf basierten Puzzles, und Character samt Fähigkeiten und Toolkitwechsel. Das Toolkit wurde verallgemeinert.
 
+### Erstellung des Papierprototypen
+
+![](https://i.imgur.com/eUSEsyk.png)
+
+Während des Durchspielens des Papierprototypen fiel uns auf, dass das Toolkit "Body" nicht mehr nötig ist, es wurde also gestrichen. Überlegungen wurden angestellt, ob der Klon dem Typ "Body" neue Funktionalität geben könnte. Recherche fand diesen Design-Flaw auch in Trine, was uns zeigte, dass wir auf dem richtigen Weg sind.
+
 # Woche 2
 
