@@ -36,6 +36,10 @@ Erhebliche Reduktion der vorläufigen Feature Set Mind Map.
 
 Übriggeblieben sind einzig und allein die Game World mit ihrer Physik und die darauf basierten Puzzles, und Character samt Fähigkeiten und Toolkitwechsel. Das Toolkit wurde verallgemeinert.
 
+Der obere Teil des Baumes wurde detaillierter ausgearbeitet und für sich reduziert.
+
+![](https://i.imgur.com/vJovq3D.png)
+
 ### Erstellung des Papierprototypen
 
 ![](https://i.imgur.com/eUSEsyk.png)
