@@ -48,5 +48,7 @@ Während des Durchspielens des Papierprototypen fiel uns auf, dass das Toolkit "
 
 Bei weiterem Durchspielen haben wir unsere Entscheidung, Gegner und Fallen (Projektile, Spikes, etc) herauszunehmen nochmal überdacht. Wir sind immer noch nicht der Meinung, dass sie essenziell für das Spiel sind, sie machen das Spiel jedoch viel interessanter. Bei Wiedereinführung müsste der Charakter auch wieder Lebenspunkte besitzen. Weitere Tests sind nötig, nach der detaillierteren Analyse werden wir uns diese Frage erneut stellen.
 
+Danach wurde die Zielgruppe nach Bartle erstellt.
+
 # Woche 2
 
