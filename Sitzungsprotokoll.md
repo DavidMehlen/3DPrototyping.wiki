@@ -34,5 +34,7 @@ Erhebliche Reduktion der vorläufigen Feature Set Mind Map.
 
 ![](https://imgur.com/Wpn2PUD.jpg)
 
+Übriggeblieben sind einzig und allein die Game World mit ihrer Physik und die darauf basierten Puzzles, und Character samt Fähigkeiten und Toolkitwechsel. Das Toolkit wurde verallgemeinert.
+
 # Woche 2
 
