@@ -20,3 +20,5 @@ Haben wir zu viel weggeschnitten?
 
 Gehen wir den sicheren Weg oder riskieren wir etwas und sind kreativ?
 
+Website selbst schreiben oder Template benutzen?
+
