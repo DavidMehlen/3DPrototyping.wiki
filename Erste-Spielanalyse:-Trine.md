@@ -74,7 +74,7 @@ Hieraus leiten wir folgende Liste von Gameplay-Eigenschaften des Games ab:
 * Tod verringert schrittweise das Toolkit des Spielers und generiert Gameplay
 * Anpassbarer Schwierigkeitsgrad
 
-Fett gedruckte Punkte zählen wir zum Core Gameplay von Trine. Mehrere wechselbare Spielercharaktere zählen wir nicht hinzu, da diese nur Medium für das Auswechseln der einzelnen Toolkits darstellen. Dieses Feature könnte beispielsweise auch durch einen einzelnen Charakter mit wechselbarer Ausrüstung realisiert werden. Mehrere Charaktere schaffen jedoch ein Alleinstellungsmerkmal. Eine genauere Begründung findet sich hier.
+Fett gedruckte Punkte zählen wir zum Core Gameplay von Trine. Mehrere wechselbare Spielercharaktere zählen wir nicht hinzu, da diese nur Medium für das Auswechseln der einzelnen Toolkits darstellen. Dieses Feature könnte beispielsweise auch durch einen einzelnen Charakter mit wechselbarer Ausrüstung realisiert werden. Mehrere Charaktere schaffen jedoch ein Alleinstellungsmerkmal. Eine genauere Begründung findet sich [hier](https://github.com/ChibiTaneki/Project_Glom/wiki/Feature-Set,-Mind-Map-&-Reduktion).
 
 # Gameart, Stil & Assets
 
