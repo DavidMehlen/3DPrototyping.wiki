@@ -1,4 +1,4 @@
-![](https://imgur.com/HAhrxya.png)
+![](https://imgur.com/eCRBXFv.png)
 
 # Task List
 
