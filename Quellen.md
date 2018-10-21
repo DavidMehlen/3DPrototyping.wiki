@@ -6,4 +6,4 @@
 
 [Trine: Game Walkthrough](https://gamefaqs.gamespot.com/pc/959287-trine/faqs/59643)
 
-[Trine Wiki](http://trine.wikia.com/wiki/Trine_Wiki)
+[Trine: Wiki](http://trine.wikia.com/wiki/Trine_Wiki)
