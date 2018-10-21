@@ -5,3 +5,5 @@
 [Knight adds nothing to this Game](https://gamefaqs.gamespot.com/boards/959287-trine/50345039)
 
 [Trine: Game Walkthrough](https://gamefaqs.gamespot.com/pc/959287-trine/faqs/59643)
+
+[Trine Wiki](http://trine.wikia.com/wiki/Trine_Wiki)
