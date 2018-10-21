@@ -1,1 +1,20 @@
 Benutzen wir eine Engine? Wenn ja, welche?
+
+Was macht Trine zu Trine? Gibt es verschiedene Meinungen?
+
+Brauchen wir Gegner und Fallen? Und damit Health?
+
+Was könnten wir besser machen?
+
+Was ist ein Klon? Was eine Kopie?
+
+Ist das Setting wichtig?
+
+Ist der Erzähler unersetzlich?
+
+Müssen es mehrere Charaktere sein oder reicht ein Charakter mit wechselbaren Toolkits?
+
+Haben wir zu viel weggeschnitten?
+
+Gehen wir den sicheren Weg oder riskieren wir etwas und sind kreativ?
+
