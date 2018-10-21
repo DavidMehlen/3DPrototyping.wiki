@@ -1,8 +1,21 @@
 # Task List
 
+- [ ] Core Gameplay Mechanik nach Kim Charmie definieren
 - [ ] Wiki mit Gruppe B abgleichen
 - [ ] Pitch vorbereiten
 - [x] Feature Set auflisten
 - [ ] Mind Map erstellen
 - [ ] Mind Map reduzieren
 - [ ] Reduktion begründen
+
+# Inhaltsverzeichnis
+
+## Pre-Production
+
+* [Erste Spielanalyse: Trine](https://github.com/ChibiTaneki/Project_Glom/wiki/Erste-Spielanalyse:-Trine)
+* [Trine: Core Gameplay Mechanik nach Kim Charmie](https://github.com/ChibiTaneki/Project_Glom/wiki/Trine:-Core-Gameplay-Mechanik-nach-Kim-Charmie)
+* [Entscheidungskriterien für die Spielwahl](https://github.com/ChibiTaneki/Project_Glom/wiki/Entscheidungskriterien-f%C3%BCr-die-Spielwahl)
+* [Machbarkeit & Potenzialanalyse](https://github.com/ChibiTaneki/Project_Glom/wiki/Machbarkeit-&-Potenzialanalyse)
+* [Feature Set, Mind Map & Reduktion](https://github.com/ChibiTaneki/Project_Glom/wiki/Feature-Set,-Mind-Map-&-Reduktion)
+* [Entscheidungswege, Kompetenzen & Stakeholder](https://github.com/ChibiTaneki/Project_Glom/wiki/Entscheidungswege,-Kompetenzen-&-Stakeholder)
+* [Zielgruppe & Persona](https://github.com/ChibiTaneki/Project_Glom/wiki/Zielgruppe-&-Persona)
