@@ -76,6 +76,56 @@ Hieraus leiten wir folgende Liste von Gameplay-Eigenschaften des Games ab:
 
 Fett gedruckte Punkte zählen wir zum Core Gameplay von Trine. Mehrere wechselbare Spielercharaktere zählen wir nicht hinzu, da diese nur Medium für das Auswechseln der einzelnen Toolkits darstellen. Dieses Feature könnte beispielsweise auch durch einen einzelnen Charakter mit wechselbarer Ausrüstung realisiert werden. Mehrere Charaktere schaffen jedoch ein Alleinstellungsmerkmal.
 
+# Gameart, Stil & Assets
 
+![](https://imgur.com/lkMM6wj.png)
 
+## Setting & Mood
 
+Das Spiel hat ein Fantasy-Mittelalter-Setting. Die Welt ist farbenfroh und lebendig. Beleuchtung und Lichteffekte sind mitunter die wichtigsten Aspekte. Der Stil ist cartoony gehalten.
+
+Die Mood soll nicht „doom and gloom“, sondern eher märchenhaft sein und an ein Kinderbuch erinnern.
+
+## Völlige Freiheit der Artists
+
+Das Art-Team hatte während der Entwicklung nahezu völlige Freiheit, nur einzelne Deadlines hatten eingehalten zu werden. Falls der Zeitplan nicht eingehalten wurde, wurde nicht gesagt, dass Hauptsache etwas da sein sollte, sondern unfertige Level wurden entweder vollständig fallen gelassen oder gekürzt. Dadurch hatten Artists die Möglichkeit, Levels nach ihrem Ermessen zu polishen – ein Gamble, der sich auszahlte.
+
+Viele Features wurden ebenfalls durch das Art-Team erdacht. Dies wurde dadurch ermöglicht, dass die Entwicklung von Trine sich eher an einer Vision orientierte als an einem strikten Design. Eines der wichtigsten Features des Art-Teams waren die intelligent anmutenden Skelette, die klettern können und dem Spieler folgen. Dieses Verhalten wurde durch den Level-Designer und den Animator mithilfe simpler Trigger implementiert.
+
+Im Spiel bewegt sich der Spieler auf einer 2D-Plane obwohl die Welt um ihn in 3D gerendert ist. Dies erschafft erstmal einen mehr realistische Welt und vereinfacht das Gameplay. Wodurch Gameplay-Elemente im 2-dimensionalen Raum eingeschränkt bleiben. Somit ist code-technisch einfacher die Charakter-Tools zu implementieren, sowie Gameobjekte mit einer „einfacheren“ Physik fungieren. 
+
+Es gibt eine Landkarte, die immer den Vorschritt des Spielers aufzeichnet. Das Spiel ist linear gestaltet, bedeutet der Spieler kann nur sich von Punkt A nach Punkt B bewegen, zusätzlich durch die nicht-präsente Hub-World, kann der Spieler von außen ein bereits gespieltes Level nicht neu spielen.
+
+# Konkurrenzanalyse
+
+Trine ist als Action-Adventure-Puzzle-Platform-Sidescroller bei weitem nicht alleine auf dem Markt. Würdige Konkurrenten sind beispielsweise:
+
+* Ori and the Blind Forest
+* Child of Light
+* Rayman Legends/Rayman Origins
+* The Swapper
+* World of Goo
+* Never Alone
+* Braid
+* Limbo
+* Deadlight
+* Machinarium
+* Wik and the Fable of Souls
+* Capsized
+* The Cave
+* …
+
+Es finden sich allein bei der Google Suche „Games like Trine“ Listen mit über 100 Einträgen, der Markt ist in diesem Genre definitiv gesättigt. Um also kein Flop zu sein, brauchen Spiele hier also ein definitives Alleinstellungsmerkmal. Trines Marketing bringt dieses hauptsächlich durch die 3 wechselbaren Charaktere auf den Punkt.
+
+# Kritiken
+
+Trines Bewertungen fallen überwiegend positiv auf.
+
+![](https://imgur.com/BHAUBUU.png)
+
+Besonders hervorgehoben wird üblicherweise Originalität und die Leistung des Art Teams. Gameplay, wenn auch meistens positiv erwähnt, wird vereinzelt als Negativpunkt aufgezählt. Wenn Programmierqualität und Optimierung angesprochen werden, sind sie meist als Negativpunkt vertreten. 
+
+# Testing
+
+Gametests wurden einige Monate vor Gold Master begonnen. Tester waren unerfahrene Teilzeit-Azubis, die (laut Gamasutra Post Mortem) einen guten Job hingelegt haben, jedoch nicht gegen die Realität der schlechten Entwicklungssituation ankämpfen konnten. Inhouse-QA wurde als wertvoller wahrgenommen als QA seitens des Publishers.
+Besonders das letzte Level erntete negatives Feedback. Als „change of pace“ sollte das Level den ultimativen Test für den Spieler darstellen, jedoch wurde der Bruch aus dem sonst gemächlichen Spieltempo des restlichen Games von der Mehrheit der Tester abgelehnt. Bedauerlich ist auch, dass nur ein Externer (und selbst dieser war Ex-Angestellter bei Frostbyte) das Level vor release getestet hat – dessen negatives Feedback wurde jedoch aufgrund seiner wenigen Spielstunden ignoriert und seine Meinung für ungültig erklärt.
