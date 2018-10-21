@@ -6,15 +6,15 @@
 * Setting
 * Plot & Storyline
 * Märchennarrative
-  * Erzähler
+  - Erzähler
 * verschiedene Locations
 * Levels
 * physikbasierte Puzzles
 * Secrets
 * 3 playable Characters
-* Wizard
-* Knight
-* Thief
+  - Wizard
+  - Knight
+  - Thief
 * chrakterspezifische Fähigkeiten
   - Schwert/Schild, Charge, Gegenstände tragen, Sturmhammer, Hindernisse zerstören
   - Bogen/Grappling Hook, Feuerpfeile
