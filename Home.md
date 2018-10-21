@@ -1,3 +1,5 @@
+![](https://imgur.com/1V7Sb6I.png)
+
 # Task List
 
 - [ ] Core Gameplay Mechanik nach Kim Charmie definieren
