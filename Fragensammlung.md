@@ -4,6 +4,8 @@ Was macht Trine zu Trine? Gibt es verschiedene Meinungen?
 
 Brauchen wir Gegner und Fallen? Und damit Health?
 
+Lassen wir Gegner auf jeden Fall weg, oder lassen wir sie uns als Option offen, wenn noch Zeit ist? Selbe Frage: Fallen?
+
 Was könnten wir besser machen?
 
 Was ist ein Klon? Was eine Kopie?
