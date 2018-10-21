@@ -23,6 +23,9 @@
     - Plank
     - Floating Platform
 * Fähigkeitenbaum mit freischaltbaren Fähigkeiten
+* Inventar
+* Stats
+* Charaktere sterben vereinzelt
 * Hazards
   - Environmental: Chasm, Crystal Formations, Darkness, Fumes, Lava, Thron Plant, Toxic Water, Water
   - Traps: Fire Pit, Flamethrower, Lockout Post, Pendulum Blade, Spike, Spikeball, Stake, Trapdoor
