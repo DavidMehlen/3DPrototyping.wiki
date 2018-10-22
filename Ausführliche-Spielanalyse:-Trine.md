@@ -388,3 +388,31 @@ Checkpoints erlauben dem Spieler, Helden wiederzubeleben und ihre Gesundheit und
 ![](https://imgur.com/ZO41wH5.png)
 
 Es existieren 33 Schatzkisten im Spiel, verteilt auf alle Level. Diese Kisten enthalten oft neue Fähigkeiten oder Verzauberungen für genannte Fähigkeiten der Charaktere. Diese Kisten sind oft gut versteckt. In Kisten sind 2 Typen von Items: Fähigkeiten in 6 Kisten und Secrets (Verzauberungen) in 26 Kisten. In der ersten Kiste findet sich das Trine.
+
+## Sammelbare Gegenstände (Collectables)
+
+![](https://imgur.com/2D0ywNE.png)
+
+Die Collectables (einmalig aufsammelbare Gegenstände) des Spiels sind:
+
+* **Artefakte:** Das Trine, gefunden in der ersten Kiste des Spiels.
+* **Fähigkeiten:** 6 neue Fähigkeiten in Metallkisten.
+* **Secrets:** 26 Items (Verzauberungen) in Holzkisten.
+* **Erfahrung:** Erfahrungspunkte an vielerlei Orten
+  * Erfahrungspunkte (Level) - 400 Erfahrungsphiolen
+  * Erfahrungspunkte (Gegner) - 275 Gegner
+
+## Inventory Items
+
+![](https://imgur.com/GMYAC7u.png)
+
+Inventory Items sind Items, die im Inventar des Spielers platziert werden. Sie sind die vielen Secret Items, die in Holzkisten gefunden werden. Sie geben den Fähigkeiten der Helden extra Verzauberungen und werden jedem der Drei Helden einzeln angelegt, indem sie in deren Inventar platziert werden.
+
+## Pickup Items
+
+![](https://imgur.com/VIgC4Tc.png) ![](https://imgur.com/k3mD1x1.png)
+
+Pickup Items können mehrmals aufgesammelt werden und werden bei Aufsammeln verbraucht. Es existieren 2 Typen:
+
+* **Gesundheitsphiolen:** Regenerieren Gesundheit.
+* **Energiephiolen:** Regenerieren Energie.
