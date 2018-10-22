@@ -414,5 +414,93 @@ Inventory Items sind Items, die im Inventar des Spielers platziert werden. Sie s
 
 Pickup Items können mehrmals aufgesammelt werden und werden bei Aufsammeln verbraucht. Es existieren 2 Typen:
 
-* **Gesundheitsphiolen:** Regenerieren Gesundheit.
-* **Energiephiolen:** Regenerieren Energie.
+* **Gesundheitsphiolen:** Regenerieren Gesundheit
+* **Energiephiolen:** Regenerieren Energie
+
+## Use Items
+
+![](https://imgur.com/eRicCbA.png)
+
+Es gibt zahlreiche Arten von nichtmagischen, benutzbaren Items im Spiel.
+
+Diese nichtmagischen Gegenstände können auf verschiedenste Arten bewegt werden, beispielsweise durch Schieben, Heben und Werfen. Einige von ihnen können ebenfalls als Waffen oder Schilde benutzt werden.
+
+**Beam:** Eine kräftiger Holzbalken, mit dem Brücken über Abgründe gebaut werden können.
+**Block (frei und angekettet):** Ein verzierter Steinblock mit Metallrahmen in verschiedenen Größen.
+**Crate (frei und angekettet):** Ein verzierter Holzkasten in verschiedenen Größen.
+**Fist:** Eine gemeißelte Steinfaust. Sie sind üblicherweise Teil eines Puzzles. Die Faust existiert in verschiedenen Größen und Typen.
+**Glowing Rock:** Eine leuchtende Steinkugel.
+**Lantern:** Eine Laterne gegen die Dunkelheit.
+**Rock:** Ein sphärischer Steinfels in verschiedenen Größen.
+**Spikeball (frei und angekettet):** Eigentlich ein Hazard, kann aber benutzt werden wie ein Use Item. Erscheint in verschiedenen Größen.
+**Torch:** Oft vorkommende Fackeln können gegen Dunkelheit angezündet werden.
+
+# Hazards (Gefahren)
+
+![](https://imgur.com/KoBZe8s.png)
+
+## Environmental Hazards (Gefahren der Umgebung)
+
+**Chasm:** Eine tiefe Schlucht, oft gefüllt mit Wasser, giftigen Gasen oder Lava.
+**Crystal:** Vielerlei Typen von Kristallformationen.
+**Darkness:** Dunkle Areale müssen beleuchtet werden, um sie zu entdecken.
+**Fumes:** Giftige Gase.
+**Lava:** Naja... Lava halt.
+**Thorn Plant:** Pflanzen mit gefährlichen Dornen.
+**Toxic Water:** Giftiges Wasser in manchen Flüssen und Seen.
+**Water:** Unterwasserareale in manchen Zonen.
+
+## Traps (Fallen)
+
+* **Fire Pit:** Spawnt Skelette.
+* **Flamethrower:** Rohre, die Feuerbälle werfen.
+* **Lookout Post:** Verteidigte Skelettbasis.
+* **Pendulum Blade:** Große, schwingende Klingen.
+* **Spike:** Metallspitzen, die aus Wänden und Böden ragen.
+* **Spikeball:** Frei rollende oder angekettete Kugeln mit Spikes.
+* **Stake:** Geschärfte Holzpflöcke.
+* **Trapdoor:** Falltüren in Decken, die Spikeballs fallen lassen.
+
+## Obstacles (Hindernisse)
+
+Hindernisse sind in sich nicht Gefährlich, aber behindern oft das Vorankommen.
+
+### Bewegliche Hindernisse
+
+* **Chariot:** Ein Vehikel auf Rädern, das sich auf Gleisen bewegt.
+* **Elevator:** Kleine Plattformen, die sich nach oben und unten bewegen.
+* **Moving Platform:** Kleine, angetriebene Plattformen, die sich auf vertikalen und horizontalen Schienen bewegen.
+
+### Schwenkende Hindernisse
+
+* **Balance:** Ein wippender Balken mit hängenden Plattformen an jedem Ende.
+* **Drawbridge:** Eine große Ziehbrücke, die in Dungeons führt.
+* **Hanging Platform:** Eine hängende Plattform.
+* **Hinged Board:** Bretter, die an einem Ende mit Drehgelenken befestigt sind.
+* **Hinged Platform:** Kleine, an Drehgelenken befestigte Plattformen.
+* **Pendulum Log:** Große, schwingende Balken.
+* **Crane:** Ein großer, schwenkender Balken mit einer hängenden Plattform an einem Ende.
+* **Swing:** Eine schwingende Plattform.
+* **Rocker:** Eine Plattform, die vor und zurück schwingt.
+
+### Rotierende Hindernisse
+
+* **Bucket Wheel:** Große, rotierende Räder mit kleinen Eimern.
+* **Cog:** Rotierende Zahnräder.
+* **Drum:** Große, rotierende Wasserräder.
+* **Spinner:** 2 oder 4 kleine Bretter an einem gemeinsamen Drehgelenk.
+* **Spinning Platform:** Eine Zahl hängender Plattformen an einem großen, rotierenden Rad.
+* **Tilting Board:** Große, rotierende Bretter jeglichen Typs und jeglicher Größe.
+
+### Stationäre Hindernisse
+
+**Barrier:** Wälle, Klippen, Bäume, etc.
+**Bridge:** Vielerlei intakte und zerstörte Brücken, die es zu Überqueren gilt.
+**Gate:** Kleine Metalltore, die geöffnet werden müssen.
+**Lever:** Hebel, die Tore öffnen.
+**Perch:** Sehr schmale Plattformen, auf denen man stehen kann.
+**Portcullis:** Große Metallstabtore, die geöffnet werden müssen.
+**Pressure Switch:** Metallene Platten, die Tore öffnen.
+**Puzzle:** Verschiedene Puzzles, wie das "Balancing Blocks Puzzle", die man lösen muss.
+**Stone Door:** Steintüren, die zerstört werden müssen.
+**Timber Grate:** Kleine, hölzerne Barrikaden, die zerstört werden können.
