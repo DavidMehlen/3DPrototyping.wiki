@@ -3,10 +3,10 @@
 # Task List
 
 - [x] Sitzungsprotokoll verfeinern
-- [ ] Core Gameplay Mechanik nach Kim Charmie definieren
+- [x] Core Gameplay Mechanik nach Kim Charmie definieren
 - [x] Wiki mit Gruppe B abgleichen
 - [ ] Pitch vorbereiten
-- [ ] ausführliche Spielanalyse
+- [ ] ausführliche Spielanalyse (Art)
 - [x] Feature Set auflisten
 - [ ] Mind Map erstellen
 - [ ] Mind Map reduzieren
