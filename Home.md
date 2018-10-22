@@ -4,7 +4,7 @@
 
 - [x] Sitzungsprotokoll verfeinern
 - [ ] Core Gameplay Mechanik nach Kim Charmie definieren
-- [ ] Wiki mit Gruppe B abgleichen
+- [x] Wiki mit Gruppe B abgleichen
 - [ ] Pitch vorbereiten
 - [ ] ausführliche Spielanalyse
 - [x] Feature Set auflisten
