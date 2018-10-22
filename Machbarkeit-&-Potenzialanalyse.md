@@ -64,6 +64,12 @@ Ich muss mich darum kümmern, dass Deadlines und Meilensteine eingehalten werden
 
 Ebenfalls muss ich mir Kenntnisse in 3D-Modelling und Sound Design aneignen. Herr Mehlen wird wahrscheinlich die technische Seite auch so stemmen können, jedoch muss das Game auch nach was aussehen und klingen. Ich denke nicht, dass wir die Kompetenzen so klar verteilen werden können oder sollten, aber ich sehe mich schon als Hauptverantwortlicher für alles, was nicht unmittelbar Technik ist.
 
+## Was kann wer besonders gut?
+
+### David Mehlen
+
+### Marco Stano
+
 # Fragestellung: Was benötigen wir für die Umsetzung?
 
 ## Technologie:
