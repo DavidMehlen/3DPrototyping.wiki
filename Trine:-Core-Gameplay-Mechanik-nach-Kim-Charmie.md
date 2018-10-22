@@ -6,40 +6,40 @@ Der Spieler soll durch Einsammeln von Power Ups / Experience aufleveln und Fähi
 
 **Core Mechanic:**
 
-Jump & Run
+* Jump & Run
 
-Interaktive Physik
+* Interaktive Physik
 
 **Secondary Mechanic:**
 
-Puzzle
+* Puzzle
 
-Fähigkeiten
+* Fähigkeiten
 
-Gegner töten
+* Gegner töten
 
-Character wechseln
+* Character wechseln
 
-Character Death/ Checkpoint
+* Character Death/ Checkpoint
 
-Collectibles (Mana/Health)
+* Collectibles (Mana/Health)
 
-Bosse
+* Bosse
 
 **Progession:**
 
-Collectibles (Power Up/Experience)
+* Collectibles (Power Up/Experience)
 
-Ende des Levels erreichen
+* Ende des Levels erreichen
 
-Aufleveln & Fähigkeiten freischalten
+* Aufleveln & Fähigkeiten freischalten
 
 **Narrative:**
 
-Das Trine 
+* Das Trine 
 
-Fantasy Mittelalter
+* Fantasy Mittelalter
 
-Untote Horden
+* Untote Horden
 
-Märchenerzählung
+* Märchenerzählung
