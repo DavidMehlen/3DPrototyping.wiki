@@ -504,3 +504,32 @@ Hindernisse sind in sich nicht Gefährlich, aber behindern oft das Vorankommen.
 * **Puzzle:** Verschiedene Puzzles, wie das "Balancing Blocks Puzzle", die man lösen muss.
 * **Stone Door:** Steintüren, die zerstört werden müssen.
 * **Timber Grate:** Kleine, hölzerne Barrikaden, die zerstört werden können.
+
+# Systemvoraussetzungen
+
+Das [Trine Manual](https://steamcdn-a.akamaihd.net/steam/apps/35700/manuals/Trine_Manual_English_v103.pdf?t=1530781124) listet folgende Systemvoraussetzungen auf:
+
+### Minimum System Requirements:
+
+* Processor: 2.0 GHz CPU
+* Operating System: Windows XP / Windows Vista
+* System Memory: 512 MB (XP), 1 GB (Vista)
+* Hard-Disk Space: 1 GB
+* Sound Card: (not required)
+* Video Card: Radeon X800 or GeForce 6800 or better
+* Other: -
+
+### Recommended System:
+
+* Processor: Dual-Core CPU or better
+* Operating System: Windows XP / Windows Vista
+* System Memory: 2 GB
+* Hard-Disk Space: 1 GB
+* Sound Card: DirectX compatible soundcard
+* Video Card: Radeon HD 3800 series or GeForce 8800 series or better
+* Other: gamepad(s) for co-op play
+
+* Does not work on Windows 2000
+* Does not work on GeForce 4 MX or integrated graphics cards, e.g. many laptop chipsets
+
+# Steam Achievements
