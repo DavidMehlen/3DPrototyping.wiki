@@ -35,7 +35,7 @@ In einer Mondnacht wird das Schicksal die drei Helden am Schrein zusammenführen
 * Die Helden müssen zum Bösen Turm reisen, um die drei Artefakte wieder zu vereinen.
 * Die Helden erklimmen den Turm, die drei Artefakte sind wieder vereint, die Helden werden vom Zauber befreit, Sarek ist besiegt und Frieden kehrt wieder in der Welt ein.
 
-##  Gameplay
+##  Gameplay-Überblick
 
 * **Charaktere:** Der Spieler kontrolliert drei Charaktere und kann spontan zwischen ihnen hin- und herwechseln.
 * **Fähigkeiten:** Jeder der drei Charaktere hat bestimmte Fähigkeiten, die ihnen dabei helfen, die Hindernisse zu überwinden, die ihnen auf ihrer Quest begegnen. Sie erhalten neue Fähigkeiten durch das Finden von 6 Schatzkisten. Sie können auch Verzauberungen erhalten, wenn sie 26 Geheimnisse finden, die ebenfalls in Schatzkisten sind.
@@ -46,6 +46,39 @@ In einer Mondnacht wird das Schicksal die drei Helden am Schrein zusammenführen
 * **Checkpoint:** In jedem Level finden sich zahlreiche Checkpoints. Hier werden Charaktere wiederbelebt und ein Teil ihrer Energie und Gesundheit wird wiederhergestellt.
 * **Gegner:** Es gibt zahlreiche Kreaturen, Monster und Bosse, die die Helden besiegen müssen.
 * **Gefahren:** Viele verschiedene Gefahren behindern die Helden auf ihrer Quest, meist in der Form von Hindernissen, Fallen oder Umweltgefahren.
+
+# Menüs
+
+## Hauptmenü
+
+![](https://imgur.com/hY8psv3.png)
+
+Im Hauptmenü stehen dem Spieler folgende Optionen zur Verfügung:
+
+* **Continue:** Lädt das Level, welches als letztes gespielt wurde.
+* **Neues Spiel:** Startet ein neues Spiel. Hier kann die Schwerigkeitsstufe eingestellt werden (leicht, mittel, schwer). Die Schwierigkeitsstufe steuert, wie viel Leben an Checkpoints wiederhergestellt wird und wie viel Schaden Gegner verursachen. Die Schwierigkeitsstufe "sehr schwer" wird freigeschaltet, wenn das Spiel auf einer beliebigen anderen Schwierigkeitsstufe durchgespielt wurde.
+* **Level auswählen:** Der Spieler kann sich ein Level zum Spielen aussuchen, insofern er es bereits freigeschaltet hat.
+* **Optionen:** Hier kann der Spieler einige Gameplayoptionen und Einstellungen ändern, z.B. Lautstärken und Sprache. Die Steuerung kann personalisiert werden.
+* **Credits:** Wechselt in den Credit Screen.
+* **Quit:** Wechselt zurück zum Betriebssystem.
+
+## Optionen
+
+Im Optionsmenü können Lautstärken und Bildschirmgamma eingestellt werden. Die meisten Grafikoptionen können in der Launcher Utility gefunden werden, nicht hier.
+
+### Steuerung anpassen
+
+Die Standardsteuerung kann hier nach persönlichen Vorlieben angepasst werden. Trine wurde für Keyboard & Maus und Gamepadsteuerung designed. Gamepads werden für Coop-Spiele empfohlen.
+
+In diesem Menü findet sich eine Liste mit Controls, die angeklickt und nach Belieben neu belegt werden können. Mit "Reset to defaults" können die Standardeinstellungen wiederhergestellt werden.
+
+Das letzte Level wird interessanterweise an dieser Stelle im Manual erwähnt und es wird empfohlen, bei Frustration auf eine einfachere Schwierigkeitsstufe zu wechseln.
+
+# User Interface
+
+![](https://imgur.com/6kW8gS9.png)
+
+Die Charaktere werden am rechten oberen Bildschirmrand angezeigt. Stirbt ein Charakter, ist das Bild abgedunkelt. Der momentan ausgewählte Charakter wird größer dargestellt (hier: der Ritter).
 
 # Levels
 
@@ -529,8 +562,8 @@ Das [Trine Manual](https://steamcdn-a.akamaihd.net/steam/apps/35700/manuals/Trin
 * Video Card: Radeon HD 3800 series or GeForce 8800 series or better
 * Other: gamepad(s) for co-op play
 
-Does not work on Windows 2000
+**Does not work on Windows 2000.**
 
-Does not work on GeForce 4 MX or integrated graphics cards, e.g. many laptop chipsets
+**Does not work on GeForce 4 MX or integrated graphics cards, e.g. many laptop chipsets.**
 
 # Steam Achievements
