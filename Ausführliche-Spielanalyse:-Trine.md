@@ -37,12 +37,12 @@ In einer Mondnacht wird das Schicksal die drei Helden am Schrein zusammenführen
 
 ##  Gameplay
 
-* **Charaktere:** Der Spieler kontrolliert drei Charaktere und kann on the fly zwischen ihnen hin- und herwechseln.
+* **Charaktere:** Der Spieler kontrolliert drei Charaktere und kann spontan zwischen ihnen hin- und herwechseln.
 * **Fähigkeiten:** Jeder der drei Charaktere hat bestimmte Fähigkeiten, die ihnen dabei helfen, die Hindernisse zu überwinden, die ihnen auf ihrer Quest begegnen. Sie erhalten neue Fähigkeiten durch das Finden von 6 Schatzkisten. Sie können auch Verzauberungen erhalten, wenn sie 26 Geheimnisse finden, die ebenfalls in Schatzkisten sind.
 * **Erfahrung:** Es gibt 2 Typen von Erfahrungspunkten, die die drei Charaktere finden können. Durch sie können ihre Fähigkeiten aufgewertet werden.
 * **Pickup Items:** Diese Items erlauben den Helden, ihre Energie und Gesundheit wiederherzustellen. Jeder Charakter hat einen eigenen Energie- und Gesundheitsbalken. Pickup Items erlauben dem Spieler auch, Erfahrungspunkte zu sammeln.
 * **Inventar:** Zeigt den momentanen Status der Helden, ihrer Fähigkeiten, Upgrades und Verzauberungen.
 * **Game Over Menü:** Sterben alle drei Helden, findet sich der Spieler im Game Over Menü wieder und hat hier einige Optionen.
 * **Checkpoint:** In jedem Level finden sich zahlreiche Checkpoints. Hier werden Charaktere wiederbelebt und ein Teil ihrer Energie und Gesundheit wird wiederhergestellt.
-* **Gegner:** Es gibt zahlreiche Kreaturen, Monster und Bosse, die die Helden besiegen werden müssen.
+* **Gegner:** Es gibt zahlreiche Kreaturen, Monster und Bosse, die die Helden besiegen müssen.
 * **Gefahren:** Viele verschiedene Gefahren behindern die Helden auf ihrer Quest, meist in der Form von Hindernissen, Fallen oder Umweltgefahren.
