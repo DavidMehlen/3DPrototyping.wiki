@@ -106,3 +106,35 @@ Alle interaktiven Charaktere, die nicht spielbare Charaktere sind, sind Gegner. 
 * Firebreather Skeleton
 * Regular Skeleton
 * Shield Skeleton
+
+### Kreaturen
+
+* Bats
+* Spiders
+
+## Nicht-interaktive Charaktere
+
+Es gibt einen nicht-interaktiven Charakter im Spiel, den Main Boss.
+
+### Main Boss:
+
+![](https://imgur.com/vP7Bmbj.png)
+
+* Sarek the Skeleton Wizard (auch bekannt als "Old King")
+
+##  Storyline Charaktere
+
+Diese Charaktere sind nicht direkt Teil des Spiels, sondern werden nur in der Narrative erwähnt oder sind Teil von Cutscenes.
+
+* Captain of the King's Men
+* Kings
+* King's Men
+* Knights
+* Margaret
+* The Guardians
+* The Narrator
+* The New King
+* The Old King
+* The Perished
+* The Triplets
+* Wizards
