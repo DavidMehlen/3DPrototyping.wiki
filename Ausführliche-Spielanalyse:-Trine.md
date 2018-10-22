@@ -367,3 +367,24 @@ Sarek hat keine Schwächen und kann nicht verletzt werden, bis die Artefakte auf
 
 # Items
 
+## Fähigkeiten
+
+Das Finden, Benutzen und Upgraden der Fähigkeiten der Drei Helden ist wichtiger Teil des Games.
+
+Die Helden können weitere Fähigkeiten freischalten, indem sie sie in versteckten Schatzkisten finden. Diese Fähigkeiten können im Spiel in der Charaktertabelle eingesehen werden.
+
+Verzauberungen für diese Fähigkeiten können ebenfalls in Schatzkisten gefunden werden. Diese Verzauberungen können im Inventar eingesehen werden.
+
+Upgrades für Fähigkeiten können durch das Sammeln von Erfahrung freigeschaltet werden.
+
+## Checkpoints
+
+![](https://imgur.com/5epRq50.png)
+
+Checkpoints erlauben dem Spieler, Helden wiederzubeleben und ihre Gesundheit und Energie wiederherzustellen. Der Spieler kann zum letzten Checkpoint zurückkehren, falls alle drei Charaktere gestorben sind.
+
+## Schatzkisten
+
+![](https://imgur.com/ZO41wH5.png)
+
+Es existieren 33 Schatzkisten im Spiel, verteilt auf alle Level. Diese Kisten enthalten oft neue Fähigkeiten oder Verzauberungen für genannte Fähigkeiten der Charaktere. Diese Kisten sind oft gut versteckt. In Kisten sind 2 Typen von Items: Fähigkeiten in 6 Kisten und Secrets (Verzauberungen) in 26 Kisten. In der ersten Kiste findet sich das Trine.
