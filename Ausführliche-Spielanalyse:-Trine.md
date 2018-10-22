@@ -612,9 +612,23 @@ Das Art-Team hatte während der Entwicklung nahezu völlige Freiheit, nur einzel
 
 Viele Features wurden ebenfalls durch das Art-Team erdacht. Dies wurde dadurch ermöglicht, dass die Entwicklung von Trine sich eher an einer Vision orientierte als an einem strikten Design. Eines der wichtigsten Features des Art-Teams waren die intelligent anmutenden Skelette, die klettern können und dem Spieler folgen. Dieses Verhalten wurde durch den Level-Designer und den Animator mithilfe simpler Trigger implementiert.
 
-Im Spiel bewegt sich der Spieler auf einer 2D-Plane obwohl die Welt um ihn in 3D gerendert ist. Dies erschafft erstmal einen mehr realistische Welt und vereinfacht das Gameplay. Wodurch Gameplay-Elemente im 2-dimensionalen Raum eingeschränkt bleiben. Somit ist code-technisch einfacher die Charakter-Tools zu implementieren, sowie Gameobjekte mit einer „einfacheren“ Physik fungieren.
+# Creative Design, oder: Wie sieht die Welt aus?
 
-Es gibt eine Landkarte, die immer den Vorschritt des Spielers aufzeichnet. Das Spiel ist linear gestaltet, bedeutet der Spieler kann nur sich von Punkt A nach Punkt B bewegen, zusätzlich durch die nicht-präsente Hub-World, kann der Spieler von außen ein bereits gespieltes Level nicht neu spielen.
+![](https://imgur.com/4ABvgV2.png)
+
+Trine wird einer Märchengeschichte nachempfunden. Danach richtet sich ebenfalls die Arbeit des Art-Teams. Anstelle von "doom and gloom" begrüßen den Spieler saturierte, lebendige Farben. Der cartoonähnliche Style erinnert an Kinderbuchillustrationen und untermalt die Erzählung des Narrators, der einem Großvater, der die Geschichte seinen Enkelkindern erzählt, nachempfunden ist, gekonnt. 
+
+![](https://imgur.com/mEcnsCo.png)
+
+Dieses Gefühl, der Held eines märchenhaften Abenteuers zu sein, wird besonders zwischen den Leveln forciert. Durch eine handgezeichnete Landkarte und die Erzählungen des Narrators werden die einzelnen Level narrativ miteinander verwoben.
+
+![](https://imgur.com/jsLrLzt.png)
+
+Licht spiegelt sich dynamisch an Wasseroberflächen, Lava taucht einen ansonsten dunklen Raum in ein tiefes Orange, der Mond erhellt einen dunklen Wald, bläulich leuchtende Pflanzen stellen sich gegen das Abendrot... In jedem Level spielen Licht und Kontrast die wichtigsten Rollen in der Generierung der Mood. Jedes Level hat eine andere Grundfarbe, ein anderes Gefühl - allein durch seine Farbkomposition lässt sich ein Level vom nächsten unterscheiden.
+
+![](https://imgur.com/Ji0nfW5.png)
+
+
 
 # Konkurrenzanalyse
 
