@@ -13,3 +13,11 @@ Herr Stano ist die Ansprechperson der Gruppe und "Gruppenleiter", insofern man b
 Stakeholder sind alle, denen etwas an der Entwicklung des Spiels liegt, also Angestellte, Investoren, Zulieferer, Communities, Kunden (und vielleicht die Regierung).
 
 In unserem kleinen Projekt im Rahmen des Studiums sind es unsere Zielgruppe (Communities/Kunden), die Dozenten (Investoren/Zulieferer) und wir als Entwickler.
+
+* Entwickler
+  * * Marco Stano
+  * * David Mehlen
+
+* betreuende Dozenten
+  * * Prof. Michael Hebel MA
+  * * Prof. DR.-Ing. Daniel Görlich
