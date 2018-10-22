@@ -10,13 +10,21 @@ Documentation:
 
 Nach der Gruppeneinteilung, mussten wir uns für ein Spiel entscheiden. Die Tier 1 & 2 Games haben wir abgewiesen, aus dem einfachen Grund, dass wir im Team sehr ergeizig sind und uns selbst herausfordern wollen. Schlussendlich haben wir uns für Trine entschieden, weil 2 Teams schon CounterSpy sich ausgesucht haben. In diesem Modul haben wir die Möglichkeit eine 3D-Game Engine zu nutzen und deshalb schien Dark Matter auf dem ersten Blick sehr uninteressant, weil es vom codemäßigen Aufwand nicht he­r­aus­for­dernd erschien. Daher fiel die Wahl auf Trine, weil wir hier eine Physik-Engine nutzen können um das Spiel zu klonen. 
 
-Wir kauften uns auf Steam die Trine Enchanted Edition, welches die Remastered und das Original beinhaltet.
+Nachdem wir uns für Trine entschieden hatten, hatten wir uns die Trine Enchanted Edition auf Steam besorgt. Diese Edition beinhaltete einmal die Remastered Version des Spiels, welche die Trine 2 Engine nutzte und die Original Version des Spiels von 2009.
+Erste Eindrücke des Spiels nach den ersten +-20min Gameplay:
 
-Erster Eindruck des Spiels nach dem Tutorial Level:
+Das Spiel fängt grundsätzlich mit Cutscenes und Narration an um den Spieler in die Welt von Trine einzubinden.
+Der Schritt des Spiels wird über eine Weltkarte aufgezeichnet, aber diese Weltkarte fungiert nicht als Hub-World. Desweitern gibt es nichts im Spiel was als Hub-World fungiert, sodass ein Replay eines Levels nicht möglich wäre ohne den Spielstand zu löschen. Diese Designentscheidung macht jedoch Sinn, wenn man im Kopf behält das dieses Spiel ein Märchen ist, sodass das Wiederspielen eines Levels narrativ unsinnig wäre.
 
-Das Spiel fängt mit Cutscenes mit einem Erzähler an, womit man versucht den Spieler in die Welt von Trine einzubinden.
-Der Progress des Spiels wird durch 
-Das Spiel hat eine sehr leichte Steuerung, die das ganze Gameplay des Spiels umfasst. 
+Die Steuerung des Spiels ist sehr simple und nicht alt zu komplex. Da es sich um einen Jump & Run handelt, kann der Spieler sich links und rechts bewegen. Mit den Tasten 1,2,3 werden die Charaktere immer gewechselt und mit Left- und Rightclick die Fähigkeiten des jeweiligen Charakters ausgeführt. Die UI hat einen recht simpleres Design, welches die Health- und Manabar von allen Charakter gleichzeitig anzeigt und highlightet mit welchem Charakter gespielt wird.
+
+Intuitiv versteht man welche Rolle jeder Charakter im Spiel haben soll. Der Fighter ist der Charakter, der sich um den Hack & Slash Aspekte des Spiels kümmern soll. Der Wizard beeinflusst die Welt mit seinen Fähigkeiten und der Thief ist ein mobiler Charakter mit Angriff.
+
+Die Gegner sind für die Abwechselung zum Puzzle Element des Spiels da. Man merkt das in den ersten Leveln der Hack & Slash Part des Spiels umgehen kann, indem man an einfach durch das Level durchsprintet. Wodurch der Hack & Slash in den ersten Level vielleicht unnötig sind.  
+
+Man hat aber das Gefühl, dass am Gameplay etwas fehlt oder eher unvollständig ist.
+Nach weiterer Recherche konnten wir ein Postmortem, welches die ganze Entwicklung des Spiels als chaotisch beschreibt, gefunden. 
+
 
 ## 17.10.2018
 
@@ -42,7 +50,19 @@ Quick Summary:
 
 Aufgaben 1-5 wurden gemeinsam bis auf die persönlichen Teile der Aufgaben bearbeitet. Analyse, Core, Feature Set und Mind Map wurden als vorläufig markiert, da Recherche noch nicht abgeschlossen ist. Es wurde das Ziel gesetzt, bis Montag das Spiel durchgespielt und eine detailliertere Analyse des Spiels fertiggestellt zu haben. Wenn notwendig, werden Core, Feature Set und Mind Map daraufhin angepasst.
 
-Doc:
+Documentation:
+Wir erstellten eine erste Version des Kim Charmie Schalenmodell, indem wir der Meinung sind, dass die Core Mechanik die Jump&Run und Physik Aspekte des Spiels sind. Fähigkeiten, Puzzle, Gegner töten (Hack&Slash), Charakter wechseln, Charakter Death/Checkpoint, Collectibles in Form von Mana/Health und Bosse nur sekundäre Mechaniks wären. Einen Progress im Spiel erlangt man nur, indem man das Ende der Level erreicht, Collectibles in Form von PowerUps oder Erfahrungspunkte einsammelt oder sich auflevelt und Fähigkeiten freischaltet. Das Narrative in dem Spiel wäre eine Märchengeschichte, die in einem Fantasy-Mittelalter Setting abläuft. In welches 3 Helden im Trine gefangen sind und versuche durch eine Horde von Untoten durchzukämpfen mit dem Ziel das Trine zu lösen.
+
+Wir stellten uns die Frage wie wir als Team brauchen um eine Klonumsetzung des Spiel Trine umzusetzen. Dies unterteilen wir in 3 große Punkte, die wir benötigt, damit die Umsetzung wäre. Die Punkte sind in dem Fall Technologie, Kreation und Gestaltung. Bei Technologie haben wir 3 Engines verglichen und argumentiert warum wir uns für Unity entschieden.
+
+Mit dem Schalenmodell von Kim Charmie haben wir zusammengefasst, aus welchen Mechaniken Trine besteht und stellten uns die Frage was Trine überhaupt zu Trine macht. Daher sind wir der Meinung, dass die Core Mechanik sowie der die Puzzles und Fähigkeiten Trine zu Trine machen. 
+
+Im Gestaltungsteil haben wir nochmal bewusst erläutert, dass das Spiel für unsere Art Fähigkeiten schon sehr ist, jedoch sind wir der Meinung, dass die Essenz des Spiels auch ohne hohe Qualität der Assets erreicht werden können. 
+
+Desweitern entschieden wir uns für einen Vertical Slice, da wir für den Klon jedes notwendige Feature in einer Demo einbauen wollen, die Trine als Trine ausmacht. Das ist nur mit dem Vertical Slice möglich wenn wir Gameplay, Art, usw… in Form von einer Demo darstellen wollen.
+
+Für die erste Mind Map Version haben wir eine simplere Version zusammengesetzt, damit wir die wichtigsten Hauptpunkte schon zusammenhaben und die Beziehungen zwischen den wichtigsten Haupt- und Unterpunkten darstellen können. Gefolgt von einer Reduktion der Map Mind, wo nach unserer Interpretation Trine immer noch Trine ist, wenn der Hack & Slash Aspekt des Spiels mit allen beziehenden Hack & Slash beziehende Elemente (Mana,Exp,PowerUp,Inventory,usw) komplett wegfallen. Diese Mind Map wird in den kommenden Tagen noch verändert und erweitert.
+
 
 
 
@@ -58,9 +78,35 @@ Erhebliche Reduktion der vorläufigen Feature Set Mind Map.
 
 Der obere Teil des Baumes wurde detaillierter ausgearbeitet und für sich reduziert.
 
+Documentation:
+
+Die Reduktion Mind Map vom letzten Tag wurde nochmal erweitert, indem wir mal die Charakter durch ihre Funktion im Spiel ersetzt haben. Der Fighter ist im Grunde der Charakter im Spiel, der die Angriffe tanken soll mit seinem Schild und dementsprechend leben soll. Der Thief ist dementsprechend für die schnelle Mobility im Level zuständig und der Wizard für die Game World Manipulation. Mit der neuen Definition von dem Toolkit haben wir Trine so runtergebrochen, dass was Trine ausmacht eigentlich nur das physikbasierte Puzzle, 2.5D Slidescroller Jump&Runner und das Medium mit den unterschiedlichen Toolkits ist. 
+
+Mehrere Levels sind nur notwendig für das Abenteuer der Story. Die Anzahl der Levels machen Trine nicht zu einem anderen Spiel, sondern dienen nur Progress Punkte im Spiel, in welches der Spieler mit der Zeit immer mehr Fähigkeiten bekommt für ein mehr abwechslungsreiches Gameplay. Aber ob der Spieler am Anfang alle Fähigkeiten oder erst im Laufe des Spiels freischaltet, macht keinen Unterschied in den Aspekt, da Trine im Grunde ein Spiel ist, wo der Spieler ein Medium kontrolliert mit unterschiedlichen Fähigkeiten. 
+
+Wenn man das Spiel spielt wird man sofort in die Märchennarrative eingebunden, jedoch ist der sense of wonder Effekt zu der Welt das wichtigere, was Trine interessant macht. Die Narrative ist nur oberflächlich und unterstützt nur dieses sense of wonder.
+Da wir die Gegner sowie die Fallen rausgenommen haben, ist es nicht mehr essensiel für die Charaktere eine Healthbar zu haben, weil ein Charakter-Death nicht mehr möglich wäre.
+
+
+
 ![](https://i.imgur.com/vJovq3D.png)
 
+Physik/Puzzle wurde detaillierter unterbrochen und dazu wurde wieder eine Reduktion gemacht.
+
+Zu allererst haben wir Physik in 3 Punkte unterteilt; Gravity, Mass und Velocity. Gravity ist offensichtlich, da dies ein physikbasierendes Spiel ist, wirkt auf jedes Objekt die Schwerkraft. Masse und Geschwindigkeit sind vom Game World Manipulation Toolkit/Gravity erkennbar. Die Objekte haben eine Trägheit wenn die manipuliert werden mit dem Wizard Charakter.
+
+Da wir vorhin festgestellt haben, dass der Wizard im Grunde der Charakter für die Game World Manipulation verantwortlich ist, ist es für das Spiel nicht wichtig ob man eigene Objekte beschwört oder nicht. Der wichtige Punkt dabei ist es, dass der Spieler mit dem Charakter Objekte in der Welt manipulieren kann. Ein Objekt in die Welt zu setzen und manipulieren oder ein Objekt in die Welt zu beschwören macht in der Hinsicht kein Unterschied für das Gameplay und Trine aus.
+
+Objekt Typen von Door oder ein Objekt zerstörbar ist oder nicht, sind in einem physikbasierten Spiel semi-wichtig. Jedoch benutzt Trine dieses Doors um das Puzzle nur ein bisschen abwechslungsreicher zu machen. Die sind jedoch nur ein Teil des Puzzles und beinhalten in der Hinsicht nichts Neues/Außergewöhnliches, die das Puzzle in Trine interessanter oder spezieller machen. 
+
+Es gibt verschieden Oberflächen, die die Mobility des Thief einschränken, weil der Grappling Hook die Oberfläche nicht greifen kann. Aber da der Thief als Mobility runtergebrochen wurde, aber die Mobility muss nicht so definiert sein wie in Trine. Man kann die Mobility anders implementieren und einschränken ohne die Oberfläche dazu verwendet werden müssen um den Spieler an seiner Mobility einzuschränken.
+
+Schlussendlich sind nicht jedes bewegliche Objekt notwendig, weil Planks sowie Karussell durch einfachere Objekte wie Cubes und Waagen ersetzt werden können ohne das Gefühl an Trine zu ändern.
+
+
 ### Erstellung des Papierprototypen
+
+Wir haben einen ersten Papier-Prototypen erstellt, der unser Mind Map simulieren soll. In dieser Version ist es gibt es nur physikbasierende Puzzles mit den Toolkits und versuchen zu schauen ob dieser Prototype ein Trine-Feeling von sich gibt.
 
 ![](https://i.imgur.com/eUSEsyk.png)
 
