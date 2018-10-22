@@ -70,3 +70,5 @@ In Trine gibt es 15 Level, die es zu durchqueren gilt:
 * Tower of Sarek
 * Path to New Dawn (Enchanted Edition)
 
+# Characters
+
