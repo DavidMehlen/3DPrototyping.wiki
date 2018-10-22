@@ -2,7 +2,7 @@
 
 # Task List
 
-- [ ] Sitzungsprotokoll verfeinern
+- [x] Sitzungsprotokoll verfeinern
 - [ ] Core Gameplay Mechanik nach Kim Charmie definieren
 - [ ] Wiki mit Gruppe B abgleichen
 - [ ] Pitch vorbereiten
