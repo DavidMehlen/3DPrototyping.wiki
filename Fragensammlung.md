@@ -23,3 +23,5 @@ Gehen wir den sicheren Weg oder riskieren wir etwas und sind kreativ?
 Website selbst schreiben oder Template benutzen?
 
 Fühlt sich das Papier-Prototyp nach Trine an?
+
+Wie kriegen wir dieses "Märchengefühl" mit unserem niedrigen gestalterischen Niveau hin?
