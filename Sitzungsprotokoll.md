@@ -123,5 +123,7 @@ Danach wurde die Zielgruppe nach Bartle erstellt.
 
 ## 22.10.2018
 
+### Spielanalyse:
+
 Für die detaillierte Spielanalyse haben wir uns gefragt ob wir die einfach Information aus Wiki übernehmen können, indem wir das Wiki verlinken oder es "abschreiben" sollen. 
 Wir haben uns dazu entschieden die Kerninformation runterzuschreiben und daraus die Featureliste zu erweitern.
