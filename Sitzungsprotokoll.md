@@ -11,6 +11,7 @@ Documentation:
 Nach der Gruppeneinteilung, mussten wir uns für ein Spiel entscheiden. Die Tier 1 & 2 Games haben wir abgewiesen, aus dem einfachen Grund, dass wir im Team sehr ergeizig sind und uns selbst herausfordern wollen. Schlussendlich haben wir uns für Trine entschieden, weil 2 Teams schon CounterSpy sich ausgesucht haben. In diesem Modul haben wir die Möglichkeit eine 3D-Game Engine zu nutzen und deshalb schien Dark Matter auf dem ersten Blick sehr uninteressant, weil es vom codemäßigen Aufwand nicht he­r­aus­for­dernd erschien. Daher fiel die Wahl auf Trine, weil wir hier eine Physik-Engine nutzen können um das Spiel zu klonen. 
 
 Nachdem wir uns für Trine entschieden hatten, hatten wir uns die Trine Enchanted Edition auf Steam besorgt. Diese Edition beinhaltete einmal die Remastered Version des Spiels, welche die Trine 2 Engine nutzte und die Original Version des Spiels von 2009.
+
 Erste Eindrücke des Spiels nach den ersten +-20min Gameplay:
 
 Das Spiel fängt grundsätzlich mit Cutscenes und Narration an um den Spieler in die Welt von Trine einzubinden.
