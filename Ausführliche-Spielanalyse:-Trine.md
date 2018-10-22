@@ -90,14 +90,10 @@ Alle interaktiven Charaktere, die nicht spielbare Charaktere sind, sind Gegner. 
 
 ### Minibosse:
 
-![](https://imgur.com/vUdYY89.png)
-
 * Big Skeleton
 * Glowback
 
 ### Skelette:
-
-![](https://imgur.com/uLDhJ4h.png)
 
 * Archer Skeleton
 * Armored Archer Skeleton
@@ -117,8 +113,6 @@ Alle interaktiven Charaktere, die nicht spielbare Charaktere sind, sind Gegner. 
 Es gibt einen nicht-interaktiven Charakter im Spiel, den Main Boss.
 
 ### Main Boss:
-
-![](https://imgur.com/vP7Bmbj.png)
 
 * Sarek the Skeleton Wizard (auch bekannt als "Old King")
 
@@ -332,3 +326,44 @@ Skelette erscheinen in 3 Haupttypen:
   * Armored Shield Skeleton
   * Regular Skeleton
   * Armored Regular Skeleton
+
+## Monster (Minibosse)
+
+### Big Skeleton
+
+![](https://imgur.com/ge5QlAn.png) 
+
+Das "Big Skeleton" ist ein Monster aus Knochen und Staub, welches entstand als die Artefakte von Körper und Geist mit Sarek, dem Skeleton Wizard, gepaart wurden.
+
+Dieses Skelett findet sich in dunklen, gruseligen Gebieten des Königreiches, z.B. Grabmäler oder Dungeons. Es bewegt sich nicht sonderlich schnell, ist jedoch äußerst geradlinig gestrickt und greift an, bis es niedergestreckt wird. Vor ihm kann nicht geflohen und es kann nicht umgangen werden, da es seine Opfer immer in geschlossenen Räumen einsperrt.
+
+Es trägt ein massives Schwert, hat enorme Reichweite und ist daher schwer auf kurze und mittlere Distanz zu besiegen. Es ist schwer gepanzert. Nur der Kopf und die Oberschenkel sind ungeschützt und die einzigen Angriffspunkte, die ihm Schaden zufügen.
+
+![](https://imgur.com/Wzsjwdo.png)
+
+### Glowback
+
+![](https://imgur.com/WbffKWj.png)
+
+Der "Glowback" ist der zweite Miniboss, auf den der Spieler trifft. Er ist ein großes, trollartiges Monster mit einem großen Kopf und großen Augen. Es besitzt muskulöse, starke Arme und Beine, Hände und Füße sind bestückt mit Klauen. Auf dem Rücken wachsen bläulich leuchtende Kristalle.
+
+Üblicherweise schlendert es langsam seine Patrouillenroute entlang, jedoch kann es auch schnell sein, wenn es muss. Sein Hauptangriff ist ein kräftiger Schwinger mit seinen Armen und Klauen. Seine Reichweite ist überraschend hoch und der Angriff kann schnell tödlich werden, wenn man zu nahe ist. Glowbacks präferieren es, ihre Beute einzukesseln und zu Tode zu prügeln.
+
+Da es eigentlich recht langsam ist, ist es möglich, den Glowback auf Distanz zu halten, über es drüber zu springen oder unter seinen Beinen durch zu laufen, um zu fliehen. Besonders von Vorne kann es viel Schaden einstecken, jedoch ist es an den Kristallen auf seinem Rücken besonders empfindlich.
+
+![](https://imgur.com/JkcteQd.png)
+
+### Sarek, der Skeleton Wizard
+
+![](https://imgur.com/i631OwM.png)
+
+Sarek ist der letzte und schwerste Boss des Spiels. Er ist ein großes, fliegendes Skelett mit langen, zerrissenen Roben. Er lebt im Bösen Turm, den er nie verlässt und sendet seine Untoten Diener aus, um Unheil durch das Königreich zu tragen.
+
+Sarek kann die Lava im Turm ansteigen lassen. Er kann Böse Boxen, Böse Planken und Böse Spikeballs heraufbeschwören und sie dem Spieler in den Weg werfen, während er vor der steigenden Lava in Sicherheit klettert. Er fliegt immer außer Reichweite und kann nicht verletzt werden.
+
+Sarek hat keine Schwächen und kann nicht verletzt werden, bis die Artefakte auf der Turmspitze zusammengeführt werden.
+
+![](https://imgur.com/cFbh3ty.png)
+
+# Items
+
