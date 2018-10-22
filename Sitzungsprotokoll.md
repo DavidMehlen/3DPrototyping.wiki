@@ -53,13 +53,13 @@ Aufgaben 1-5 wurden gemeinsam bis auf die persönlichen Teile der Aufgaben bearb
 
 ### Dokumentation:
 
-Wir erstellten eine erste Version des Kim Charmie Schalenmodell, indem wir der Meinung sind, dass die Core Mechanik die Jump&Run und Physik Aspekte des Spiels sind. Fähigkeiten, Puzzle, Gegner töten (Hack&Slash), Charakter wechseln, Charakter Death/Checkpoint, Collectibles in Form von Mana/Health und Bosse nur sekundäre Mechaniks wären. Einen Progress im Spiel erlangt man nur, indem man das Ende der Level erreicht, Collectibles in Form von PowerUps oder Erfahrungspunkte einsammelt oder sich auflevelt und Fähigkeiten freischaltet.
+Wir erstellten eine erste Version des Kim Charmie Schalenmodell, indem wir der Meinung sind, dass die Core Mechanik die Jump&Run, Physik und Puzzle Aspekte des Spiels sind. Fähigkeiten, Gegner töten (Hack&Slash), Charakter wechseln, Charakter Death/Checkpoint, Collectibles in Form von Mana/Health und Bosse nur sekundäre Mechaniks wären. Einen Progress im Spiel erlangt man nur, indem man das Ende der Level erreicht, Collectibles in Form von PowerUps oder Erfahrungspunkte einsammelt oder sich auflevelt und Fähigkeiten freischaltet.
 
 Das Narrative in dem Spiel wäre eine Märchengeschichte, die in einem Fantasy-Mittelalter Setting abläuft. In welches 3 Helden im Trine gefangen sind und versuche durch eine Horde von Untoten durchzukämpfen mit dem Ziel das Trine zu lösen.
 
 Wir stellten uns die Frage wie wir als Team brauchen um eine Klonumsetzung des Spiel Trine umzusetzen. Dies unterteilen wir in 3 große Punkte, die wir benötigt, damit die Umsetzung wäre. Die Punkte sind in dem Fall Technologie, Kreation und Gestaltung. Bei Technologie haben wir 3 Engines verglichen und argumentiert warum wir uns für Unity entschieden.
 
-Mit dem Schalenmodell von Kim Charmie haben wir zusammengefasst, aus welchen Mechaniken Trine besteht und stellten uns die Frage was Trine überhaupt zu Trine macht. Daher sind wir der Meinung, dass die Core Mechanik sowie der die Puzzles und Fähigkeiten Trine zu Trine machen. 
+Mit dem Schalenmodell von Kim Charmie haben wir zusammengefasst, aus welchen Mechaniken Trine besteht und stellten uns die Frage was Trine überhaupt zu Trine macht. 
 
 Im Gestaltungsteil haben wir nochmal bewusst erläutert, dass das Spiel für unsere Art Fähigkeiten schon sehr ist, jedoch sind wir der Meinung, dass die Essenz des Spiels auch ohne hohe Qualität der Assets erreicht werden können. 
 
