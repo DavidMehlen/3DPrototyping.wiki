@@ -318,7 +318,9 @@ Diese großen, giftigen Kreaturen schießen Gift aus der Distanz und bewegen sic
 
 ![](https://imgur.com/kzjtUJs.png) ![](https://imgur.com/qJ9RYq1.png) ![](https://imgur.com/MC5uZF2.png) ![](https://imgur.com/b1TniNH.png)
 
-Skelette sind die am häufigsten vorkommenden Gegner. Sie sind Teil der Untoten Armee. Skelette haben eine grundlegende KI und sind verwundbar durch Fallen und andere Gefahren der Spielwelt. Sie können dazu gebracht werden, in Fallen zu tappen oder durch die Waffen der Helden getötet werden. Es gibt viele verschiedene Versionen von Skeletten, die in der Schwierigkeit sie zu töten variieren. Skelette erscheinen in 3 Haupttypen:
+Skelette sind die am häufigsten vorkommenden Gegner. Sie sind Teil der Untoten Armee. Skelette haben eine grundlegende KI und sind verwundbar durch Fallen und andere Gefahren der Spielwelt. Sie können dazu gebracht werden, in Fallen zu tappen oder durch die Waffen der Helden getötet werden. Es gibt viele verschiedene Versionen von Skeletten, die in der Schwierigkeit sie zu töten variieren. 
+
+Skelette erscheinen in 3 Haupttypen:
 
 * **Lange Distanz:**
   * Archer Skeleton
