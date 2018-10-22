@@ -157,7 +157,40 @@ Zoya ist eine talentierte Diebin und hat eine Schwäche für alles, was glänzt 
 
 Zoya ist eine talentierte Bogenschützin. Ihre Attacken sind großartig, um Feinde aus großer Distanz auszuschalten. Im Nahkampf ist sie nicht zu gebrauchen. Sie trägt ebenfalls einen Enterhaken, den sie an Holzoberflächen befestigen kann. Mit ihm kann sie sich über Hindernisse hinweg schwingen, klettern oder sich abseilen.
 
-**Grapple Hook:** Ein langes Seil mit einem Haken, das sie an Holzoberflächen befestigen kann. 
+**Grapple Hook** 
+
+![](https://imgur.com/7ynQpuD.png)
+
+Ein langes Seil mit einem Haken, das sie an Holzoberflächen befestigen kann. Sie kann sich mit dem Seil schwingen und daran herauf- und herabklettern. Besonders nützlich ist die Fähigkeit, sich mit einer Kombination von Klettern, Schwingen und Springen auf eine Plattform zu befördern, die sich direkt über ihr befindet. Sie kann auch "multigrapplen", also ihren Hook auswerfen, während sie bereits an ihrem Seil hängt oder schwingt.
+
+Der Grapple Hook kann auch als Waffe benutzt werden. Schwingt sich Zoya mit genügend Geschwindigkeit gegen einen Gegner, wird dieser besiegt. Unter Wasser kann sie ihren Hook nicht benutzen.
+
+**Bogen**
+
+![](https://imgur.com/F5T8LFp.png)
+
+Der Bogen kann dazu benutzt werden, entfernte Ziele zu treffen, beispielsweise Switches oder Gegner.
+
+* _Erstes Upgrade:_ Der Bogen schießt 2 Pfeile auf einmal.
+* _Zweites Upgrade:_ Der Bogen schießt 3 Pfeile auf einmal.
+
+**Feuerbogen**
+
+![](https://imgur.com/klYGJQ8.png)
+
+Der Feuerbogen kann Objekte zerstören und anzünden, z.B. Torches. Er verbraucht Energie.
+
+* _Erstes Upgrade:_ Feuerschaden erhöht.
+* _Zweites Upgrade:_ Feuerpfeil verursacht Gebietsschaden, wenn er das Ziel verfehlt.
+
+**Schnellziehköcher**
+
+![](https://imgur.com/DbCFOne.png)
+
+Der Schnellziehköcher erlaubt der Diebin ihren Bogen schneller aufzuladen.
+
+* _Erstes Upgrade:_ Die Diebin lädt ihren Bogen schneller auf.
+* _Zweites Upgrade:_ Die Diebin lädt ihren Bogen beinahe sofort.
 
 ### Trivia
 
@@ -178,3 +211,122 @@ Normalerweise graduieren Wizards in Amadeus' Alter die Akademie und verlassen si
 ### Fähigkeiten
 
 Obwohl er nie gelernt hat, einen Feuerball zu beschwören, kennt Amadeus einige nützliche Spells. Er kann eine handvoll Objekte herbeizaubern, insbesondere Boxen und Bretter. Er kann Objekte auch levitieren und, mit etwas Übung, auch neue Objekte in größeren Mengen manifestieren. Er kann auch "Wizard Surfing" betreiben, eine fortgeschrittene Game Technik.
+
+**Conjuration**
+
+Der Wizard kann magische Objekte herbeibeschwören.
+
+**Levitation**
+
+Der Wizard kann Objekte auf magische Weise bewegen.
+
+**Box**
+
+![](https://imgur.com/Mpk28mt.png)
+
+Der Wizard kann eine Box in die Welt beschwören. Er kann die Größe der Box bestimmen.
+
+* _Erstes Upgrade:_ Zwei Boxen können gleichzeitig existieren.
+* _Zweites Upgrade:_ Vier Boxen können gleichzeitig existieren.
+
+**Plank**
+
+![](https://imgur.com/F6WFBaf.png)
+
+Der Wizard kann eine Planke in die Welt beschwören. Er kann die Größe der Planke bestimmen.
+
+* _Erstes Upgrade:_ Zwei Planken können gleichzeitig existieren.
+* _Zweites Upgrade:_ Vier Planken können gleichzeitig existieren.
+
+**Floating Platform**
+
+![](https://imgur.com/OXpEZtQ.png)
+
+Der Wizard kann eine schwebende Plattform in die Welt beschwören.
+
+* _Erstes Upgrade:_ Die Diebin kann ihren Grapple Hook unten an der Plattform befestigen.
+* _Zweites Upgrade:_ Die Plattform kann angezündet werden, woraufhin sie explodiert.
+
+## Pontius, der Ritter
+
+![](https://imgur.com/Ew7Yclf.png)
+
+### Geschichte
+
+Pontius ist ein Ritter... in seinen Tagträumen. Er will der Armee des Königs beitreten und sieht keinen besseren Weg dafür, als sich im Kampf gegen die Untote Armee zu beweisen. Das Problem ist, dass Pontius nicht wirklich weiß, was "untot" bedeutet und er als einziger im Schloss zurückbleibt, um es zu verteidigen... jedenfalls auf den ersten Blick...
+
+### Charakter
+
+Pontius ist ein Bär und freut sich auf eine gesunde Dosis Fleisch pro Stunde. Er ist ein freundlicher, glücklicher Geselle und sieht das Gute in Allem - außer, er ist hungrig. Pontius ist etwas langsam - er ist immer der eine, der den Witz nicht versteht und das Konzept der Magie war ihm schon immer zu hoch. Aber das hält ihn nicht auf, denn er will ein Held sein und das Königreich retten.
+
+### Fähigkeiten
+
+Pontius hat ein beeindruckendes Arsenal von Nahkampfwaffen, die sich positiv auf sein Selbstbewusstsein auswirken. Wirft man einen Blick auf die Bücherei der Astralen Akademie nach seinen Übungen, so weiß man, dass Pontius, wenn auch sonst nichts, großes Chaos anrichten kann. Seine Stärke kommt auch immer dann gelegen, wenn man schwere Dinge durch die Gegend tragen muss - oder diese in Gegner werfen will. Pontius hat ebenfalls ein Schild, mit dem er Attacken blocken kann. Er kann aufgrund seiner Rüstung nicht schwimmen, springt unter Wasser aber höher.
+
+**Schwert und Schild**
+
+![](https://imgur.com/oqAKryy.png) ![](https://imgur.com/J4XxdJz.png) ![](https://imgur.com/mXCriZJ.png)
+
+Der Ritter hat Schwert, Schild und das rote Cape eines Captains! Er ist bereit, die Untote Armee zu bekämpfen.
+
+* _Erstes Upgrade:_ Der Ritter hat eine 5%ige Chance auf kritische Treffer, die dreifachen Schaden verursachen.
+* _Zweites Upgrade:_ Flammenschwert! Es verursacht mehr Schaden als das Standardschwert und kann Objekte anzünden, z.B. Torches.
+
+**Stärke der Titanen**
+
+![](https://imgur.com/ncAgEDK.png)
+
+Mit der Stärke der Titanen erreichen die Fähigkeiten des Ritters noch größere Höhen.
+
+* _Erstes Upgrade:_ Der Ritter kann große Objekte liften und durch die Gegend tragen. Verbraucht Energie.
+* _Zweites Upgrade:_ Crushing Charge: Der Ritter hat unmenschliche Geschwindigkeit und richtet diese gegen seine Feinde. Schwächere Gegner werden sofort getötet.
+
+**Sturmhammer**
+
+![](https://imgur.com/s0II2s0.png)
+
+Der Sturmhammer, gesegnet durch den Gott des Donners, ist ein zweihändiger Unheilbringer, der beinahe alles zerstören kann - egal ob Holz, Eisen oder Knochen. Verbraucht Energie.
+
+* _Erstes Upgrade:_ Sekundärattacke, die enormen Schaden verursacht.
+* _Zweites Upgrade:_ Tod von oben! Der Knight kann die Sekundärattacke in der Luft aktivieren.
+
+## Zusammenfassung
+
+![](https://imgur.com/garn5pM.png)
+
+# Gegner
+
+Gegner sind Kreaturen, Monster, Skelette, Bosse und Minibosse.
+
+## Kreaturen
+
+### Fledermäuse
+
+![](https://imgur.com/YKs706i.png)
+
+Fledermäuse greifen in Gruppen an, meist in höchst unglücklichen Momenten. Nach ihrem Angriff fliegen sie oft in Sicherheit, um kurz danach wieder angreifen zu können. Man findet sie oft in Höhlen und Wäldern.
+
+### Spinnen
+
+![](https://imgur.com/5F8aV4j.png)
+
+Diese großen, giftigen Kreaturen schießen Gift aus der Distanz und bewegen sich auf ihren Netzen. Sie greifen oft an, bevor man sie sieht. Sie jagen in kleinen Gruppen und erklimmen Bäume, was es schwer macht, sie zu töten. Des öfteren greifen Spinnen versteckt von Orten an, an denen sie nicht besiegbar sind.
+
+## Die Untote Armee
+
+### Skelette
+
+![](https://imgur.com/kzjtUJs.png) ![](https://imgur.com/qJ9RYq1.png) ![](https://imgur.com/MC5uZF2.png) ![](https://imgur.com/b1TniNH.png)
+
+Skelette sind die am häufigsten vorkommenden Gegner. Sie sind Teil der Untoten Armee. Skelette haben eine grundlegende KI und sind verwundbar durch Fallen und andere Gefahren der Spielwelt. Sie können dazu gebracht werden, in Fallen zu tappen oder durch die Waffen der Helden getötet werden. Es gibt viele verschiedene Versionen von Skeletten, die in der Schwierigkeit sie zu töten variieren. Skelette erscheinen in 3 Haupttypen:
+
+* **Lange Distanz:**
+  * Archer Skeleton
+  * Armored Archer Skeleton
+* **Mittlere Distanz:**
+  * Firebreather Skeleton
+* **Kurze Distanz:**
+  * Shield Skeleton
+  * Armored Shield Skeleton
+  * Regular Skeleton
+  * Armored Regular Skeleton
