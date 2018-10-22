@@ -135,7 +135,7 @@ Die Core Gameplay Mechanik nach Kim Charmie definiert und begründet warum jewei
 
 Pitch geschrieben:
 
-Trine erzählt ein Märchen – von drei Helden, gefangen in einem Körper, auf ihrer Quest ihr Königreich aus den Klauen der Untoten zu befreien, das Gleichgewicht von Gut und Böse wiederherzustellen und den Zauber zu brechen, der ihre Seelen miteinander verbindet. Um diese Quest zu erfüllen müsst ihr als Spieler alle drei Helden steuern und ihre unterschiedlichen Fähigkeiten dazu benutzen, nicht nur um Zombies mit purer Gewalt zu zerkloppen, sondern auch um mit Hirn die völlig physikbasierten Rätsel auf möglichst kreative Weise zu lösen. Schwingt ihr euch mit einem Enterhaken wie Spiderman über die Schlucht? Beschwört ihr eine Brücke mit eurer Magie oder türmt ihr so viele untote Leichen darin auf, bis ihr einfach drüberlaufen könnt? Jede Lösung ist legitim, sucht euch eure aus.
+_Trine erzählt ein Märchen – von drei Helden, gefangen in einem Körper, auf ihrer Quest ihr Königreich aus den Klauen der Untoten zu befreien, das Gleichgewicht von Gut und Böse wiederherzustellen und den Zauber zu brechen, der ihre Seelen miteinander verbindet. Um diese Quest zu erfüllen müsst ihr als Spieler alle drei Helden steuern und ihre unterschiedlichen Fähigkeiten dazu benutzen, nicht nur um Zombies mit purer Gewalt zu zerkloppen, sondern auch um mit Hirn die völlig physikbasierten Rätsel auf möglichst kreative Weise zu lösen. Schwingt ihr euch mit einem Enterhaken wie Spiderman über die Schlucht? Beschwört ihr eine Brücke mit eurer Magie oder türmt ihr so viele untote Leichen darin auf, bis ihr einfach drüberlaufen könnt? Jede Lösung ist legitim, sucht euch eure aus._
 
 
 
