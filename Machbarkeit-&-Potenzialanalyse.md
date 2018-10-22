@@ -2,6 +2,33 @@
 
 ## David Mehlen
 
+### Was möchte ich an diesem Projekt für Erfahrungszuwachs sammeln?
+
+Während diesem Projekt, habe ich vor meine Kenntnisse mit der 3D-Programmierung zu erweitern, weil im Studium ich nur Projekte/Spiele programmiert habe, die 2D basiert sind. Desweitern werde ich meine erste Erfahrung mit einer 3D Game-Engine haben. Der Hauptfokus wäre das Erlernen und die Handhabung der Game-Engine.
+ Trine ist ein 3D gerendertes Spiel, welches eine 2D Spieleebene nutzt. Deswegen wäre es gut, wenn ich im Laufe des Projekts ein Basiswissen an 3D Modellierung aneignen kann um für unseren Klon „zufriedenstellende“ Model zu erstellen, die wir auch nutzen.
+
+### Welche Rolle möchte ich gerne übernehmen?
+
+Aufgrund meiner bisherigen Erfahrung in diesem Studium möchte ich gerne meine Rolle in den Programmier- sowie Techbereich setzen. Da dank den Modulen Prog1 und Prog2, viel Spaß mit programmieren entwickelt habe. Dadurch möchte ich gerne meine aktuellen Programmierfähigkeiten vertiefen und ausweiten. Somit bekomme eine gute Übersicht über den Code-Progress des Projektes und kann mich dem entsprechend gut organisieren.
+
+Obwohl ich eine gute Übersicht und Organisation haben möchte, möchte ich gerne eine Leader-Rolle vermeiden. Da ich es niemals gut hinbekomme eine komplette Übersicht über alle Mitglieder zu behalten ohne die komplette Orientierung zu verlieren. Ich weiß aus Erfahrung, dass mein Teammitglied die Rolle gut ausführen kann.
+Deswegen will ich meinen Fokus neben der Programmierung auch auf das Game Design und Modellierung setzen, aber prinzipiell müssen wir alle Aufgaben gemeinsam durcharbeiten.
+
+### Was möchte ich in 10 Jahren erreichen?
+
+Bevorzugend arbeite ich gemeinsam mit Freunden in einem Studio, in welches wir dann unsere Spiele entwickeln. Jedoch bin ich mir sehr bewusst, dass so ein Ziel sehr wünschenswert ist und nicht der Realität entspricht. Weswegen man sein Fokus auf dieses Ziel nur setzen soll, wenn man bereit ist in die Richtung hinzu arbeiten.
+
+Da ich während dem Studium mich immer mehr für den programmiertechnischen Bereich hinarbeite, welches meine Programmiererfähigkeiten und Kenntnisse ausweiten. Weswegen ich hoffentlich in ein Studium eingestellt werden könnte, welches aber dann nicht mit Freunden selbst gegründet werde.
+
+### Was muss ich eigentlich alles tun, um dieses Spiel umsetzen?
+
+Als Programmierer, soll ich die Mechaniken und das Gameplay-Feeling des Spiels kennen und verstehen. Erst nach dem Verstehen der möglichen Umsetzung wird eine Implementierung der Features begonnen, die dann das Gameplay-Feeling von Trine wiedergibt. Jedoch muss man erst analysieren was das Gameplay-Feeling von Trine ist und verstehen was Trine eigentlich zu Trine macht. 
+
+Ich werde dann dafür verantwortlich, dass unser Code so sauber, benutzerfreundlich, bugfrei und vor allem ausführbar bleibt, klarerweise mit dem Ziel ein Trine Klone zu coden.
+Die Problematik in diesem Spiel wird und bleibt der Art- und Modellierungsbereich. In dem Bereich können wir uns nicht aufteilen, wer was macht. Hier müssen wir uns gemeinsam das Wissen aneignen. Obwohl unser Fokus eher auf das Programmieren liegt, müssen wir dafür sorgen, dass das Art und Modellierung zu einem akzeptablen Zustand abgegeben wird. Dafür müssen wir die nichtexistierende Kompetenz aufarbeiten.
+
+Desweitern möchte ich während dem gesamten Projekt als Protokollführer fungieren, damit ich jeden Schritt, die unsere Gruppe ausführt, aufzeichnen kann.
+
 ## Marco Stano
 
 ### Was möchte ich an diesem Projekt für Erfahrungszuwachs sammeln?
