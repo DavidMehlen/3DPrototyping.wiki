@@ -76,9 +76,33 @@ Charaktere sind alle interaktiven oder nicht-interaktiven Entities im Spiel.
 
 ## Spielbare Charaktere
 
+![](https://imgur.com/Qh6dKzL.png)
+
 Es gibt drei spielbare Hauptcharaktere, die Drei Helden. Sie sind die Protagonisten des Spiels. Jeder Held hat eine eigene Persönlichkeit und einzigartige Fähigkeiten.
 
 * Amadeus, der **Wizard**
 * Pontius, der **Ritter**
 * Zoya, die **Diebin**
 
+## Interaktive Charaktere
+
+Alle interaktiven Charaktere, die nicht spielbare Charaktere sind, sind Gegner. Alle Gegner versuchen, die Helden zu töten. Die Helden müssen diese Gegner entweder besiegen oder umgehen.
+
+### Minibosse:
+
+![](https://imgur.com/vUdYY89.png)
+
+* Big Skeleton
+* Glowback
+
+### Skelette:
+
+![](https://imgur.com/uLDhJ4h.png)
+
+* Archer Skeleton
+* Armored Archer Skeleton
+* Armored Regular Skeleton
+* Armored Shield Skeleton
+* Firebreather Skeleton
+* Regular Skeleton
+* Shield Skeleton
