@@ -122,7 +122,7 @@ Es gibt einen nicht-interaktiven Charakter im Spiel, den Main Boss.
 
 * Sarek the Skeleton Wizard (auch bekannt als "Old King")
 
-##  Storyline Charaktere
+##  Storylinecharaktere
 
 Diese Charaktere sind nicht direkt Teil des Spiels, sondern werden nur in der Narrative erwähnt oder sind Teil von Cutscenes.
 
@@ -138,3 +138,43 @@ Diese Charaktere sind nicht direkt Teil des Spiels, sondern werden nur in der Na
 * The Perished
 * The Triplets
 * Wizards
+
+# Die Drei Helden
+
+## Zoya, die Diebin
+
+![](https://imgur.com/zCqPiaw.png)
+
+### Geschichte
+
+Zoya Mistr ist eine Diebin und kommt aus einem fernen Land. Sie hörte von einem uralten Objekt von enormem Wert. Die untote Armee, die langsam Richtung Schloss vorrückt, hat die hälfte ihrer Arbeit bereits erledigt - das Schloss wurde verlassen und niemand ist mehr dort, um den Schatz zu bewachen. Die Zeit ist reif.
+
+### Charakter
+
+Zoya ist eine talentierte Diebin und hat eine Schwäche für alles, was glänzt - ansonsten ist nicht viel über sie bekannt. Sie spielt ihre Karten oft verdeckt und läd niemanden dazu ein, Fragen zu stellen. Sie hat noch nie Geheimnisse preisgegeben.
+
+### Fähigkeiten
+
+Zoya ist eine talentierte Bogenschützin. Ihre Attacken sind großartig, um Feinde aus großer Distanz auszuschalten. Im Nahkampf ist sie nicht zu gebrauchen. Sie trägt ebenfalls einen Enterhaken, den sie an Holzoberflächen befestigen kann. Mit ihm kann sie sich über Hindernisse hinweg schwingen, klettern oder sich abseilen.
+
+**Grapple Hook:** Ein langes Seil mit einem Haken, das sie an Holzoberflächen befestigen kann. 
+
+### Trivia
+
+Der Writer der Trine-Serie sagte über Zoya, dass sie "eine Diebin, eine Heldin und ein Mysterium" sei. Sie sei eine eigennützige Diebin, aber ihre heroische Natur liesse einen grübeln.
+
+## Amadeus, der Wizard
+
+![](https://imgur.com/26gr2De.png)
+
+### Geschichte
+
+Amadeus ist ein alter Zauberer, der noch an der Astralen Akademie "studiert". Durch eine Reihe von Zufällen wurde er im Schloss zurückgelassen. Er sieht die Untote Armee nahen und ist fest entschlossen, nicht zu sterben. Er flieht in die Tiefen der Akademie.
+
+### Character
+
+Normalerweise graduieren Wizards in Amadeus' Alter die Akademie und verlassen sie. Amadeus konnte die Wizardprüfung leider nie bestehen. Er lernte beispielsweise nie den Feuerballzauber, da er immer interessierter daran war, Mädchen aufzureißen und so zu tun, als wäre er ein großartiger Wizard. Normalerweise sorgt das nur für kritische Misserfolge.
+
+### Fähigkeiten
+
+Obwohl er nie gelernt hat, einen Feuerball zu beschwören, kennt Amadeus einige nützliche Spells. Er kann eine handvoll Objekte herbeizaubern, insbesondere Boxen und Bretter. Er kann Objekte auch levitieren und, mit etwas Übung, auch neue Objekte in größeren Mengen manifestieren. Er kann auch "Wizard Surfing" betreiben, eine fortgeschrittene Game Technik.
