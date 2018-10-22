@@ -6,7 +6,7 @@
 - [x] Core Gameplay Mechanik nach Kim Charmie definieren
 - [x] Wiki mit Gruppe B abgleichen
 - [ ] Pitch vorbereiten
-- [ ] ausführliche Spielanalyse (Art)
+- [x] ausführliche Spielanalyse
 - [x] Feature Set auflisten
 - [ ] Mind Map erstellen
 - [ ] Mind Map reduzieren
