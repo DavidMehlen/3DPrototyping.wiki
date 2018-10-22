@@ -425,15 +425,15 @@ Es gibt zahlreiche Arten von nichtmagischen, benutzbaren Items im Spiel.
 
 Diese nichtmagischen Gegenstände können auf verschiedenste Arten bewegt werden, beispielsweise durch Schieben, Heben und Werfen. Einige von ihnen können ebenfalls als Waffen oder Schilde benutzt werden.
 
-**Beam:** Eine kräftiger Holzbalken, mit dem Brücken über Abgründe gebaut werden können.
-**Block (frei und angekettet):** Ein verzierter Steinblock mit Metallrahmen in verschiedenen Größen.
-**Crate (frei und angekettet):** Ein verzierter Holzkasten in verschiedenen Größen.
-**Fist:** Eine gemeißelte Steinfaust. Sie sind üblicherweise Teil eines Puzzles. Die Faust existiert in verschiedenen Größen und Typen.
-**Glowing Rock:** Eine leuchtende Steinkugel.
-**Lantern:** Eine Laterne gegen die Dunkelheit.
-**Rock:** Ein sphärischer Steinfels in verschiedenen Größen.
-**Spikeball (frei und angekettet):** Eigentlich ein Hazard, kann aber benutzt werden wie ein Use Item. Erscheint in verschiedenen Größen.
-**Torch:** Oft vorkommende Fackeln können gegen Dunkelheit angezündet werden.
+* **Beam:** Eine kräftiger Holzbalken, mit dem Brücken über Abgründe gebaut werden können.
+* **Block (frei und angekettet):** Ein verzierter Steinblock mit Metallrahmen in verschiedenen Größen.
+* **Crate (frei und angekettet):** Ein verzierter Holzkasten in verschiedenen Größen.
+* **Fist:** Eine gemeißelte Steinfaust. Sie sind üblicherweise Teil eines Puzzles. Die Faust existiert in verschiedenen Größen und Typen.
+* **Glowing Rock:** Eine leuchtende Steinkugel.
+* **Lantern:** Eine Laterne gegen die Dunkelheit.
+* **Rock:** Ein sphärischer Steinfels in verschiedenen Größen.
+* **Spikeball (frei und angekettet):** Eigentlich ein Hazard, kann aber benutzt werden wie ein Use Item. Erscheint in verschiedenen Größen.
+* **Torch:** Oft vorkommende Fackeln können gegen Dunkelheit angezündet werden.
 
 # Hazards (Gefahren)
 
@@ -441,14 +441,14 @@ Diese nichtmagischen Gegenstände können auf verschiedenste Arten bewegt werden
 
 ## Environmental Hazards (Gefahren der Umgebung)
 
-**Chasm:** Eine tiefe Schlucht, oft gefüllt mit Wasser, giftigen Gasen oder Lava.
-**Crystal:** Vielerlei Typen von Kristallformationen.
-**Darkness:** Dunkle Areale müssen beleuchtet werden, um sie zu entdecken.
-**Fumes:** Giftige Gase.
-**Lava:** Naja... Lava halt.
-**Thorn Plant:** Pflanzen mit gefährlichen Dornen.
-**Toxic Water:** Giftiges Wasser in manchen Flüssen und Seen.
-**Water:** Unterwasserareale in manchen Zonen.
+* **Chasm:** Eine tiefe Schlucht, oft gefüllt mit Wasser, giftigen Gasen oder Lava.
+* **Crystal:** Vielerlei Typen von Kristallformationen.
+* **Darkness:** Dunkle Areale müssen beleuchtet werden, um sie zu entdecken.
+* **Fumes:** Giftige Gase.
+* **Lava:** Naja... Lava halt.
+* **Thorn Plant:** Pflanzen mit gefährlichen Dornen.
+* **Toxic Water:** Giftiges Wasser in manchen Flüssen und Seen.
+* **Water:** Unterwasserareale in manchen Zonen.
 
 ## Traps (Fallen)
 
