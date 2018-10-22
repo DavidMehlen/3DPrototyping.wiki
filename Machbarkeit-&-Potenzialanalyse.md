@@ -70,6 +70,12 @@ Ebenfalls muss ich mir Kenntnisse in 3D-Modelling und Sound Design aneignen. Her
 
 ### Marco Stano
 
+## Was kann wer nicht?
+
+### David Mehlen
+
+### Marco Stano
+
 # Fragestellung: Was benötigen wir für die Umsetzung?
 
 ## Technologie:
