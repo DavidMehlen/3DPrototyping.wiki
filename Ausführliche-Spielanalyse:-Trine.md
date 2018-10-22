@@ -624,7 +624,7 @@ Dieses Gefühl, der Held eines märchenhaften Abenteuers zu sein, wird besonders
 
 ![](https://imgur.com/jsLrLzt.png)
 
-Licht spiegelt sich dynamisch an Wasseroberflächen, Lava taucht einen ansonsten dunklen Raum in ein tiefes Orange, der Mond erhellt einen dunklen Wald, bläulich leuchtende Pflanzen stellen sich gegen das Abendrot... In jedem Level spielen Licht und Kontrast die wichtigsten Rollen in der Generierung der Mood. Jedes Level hat eine andere Grundfarbe, ein anderes Gefühl - allein durch seine Farbkomposition lässt sich ein Level vom nächsten unterscheiden.
+Licht spiegelt sich dynamisch an Wasseroberflächen, Lava taucht einen ansonsten dunklen Raum in ein tiefes Orange, der Mond erhellt einen dunklen Wald, bläulich leuchtende Pflanzen stellen sich gegen das Abendrot... In jedem Level spielen Licht und Kontrast die wichtigsten Rollen in der Generierung der Mood. Jedes Level hat eine andere Grundfarbe, ein anderes Gefühl - allein durch seine Farbkomposition lässt sich ein Level vom nächsten unterscheiden. Das oben genannte Gamble, dem Art-Team völlige Freiheit während der Entwicklung einzugestehen, macht sich hier bemerkbar.
 
 ![](https://imgur.com/Ji0nfW5.png)
 
