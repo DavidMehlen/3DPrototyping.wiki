@@ -46,7 +46,7 @@
   - Collectables (Experience, Secrets, Abilities, Artifacts)
   - Experience
   - Inventory Items 
-  - Pickup Items (HP, Energy, Experience)
+  - Pickup Items (HP, Energy)
 * Use Items (Objekte)
   - Beam
   - Block (frei und angekettet)
@@ -57,7 +57,6 @@
   - Rock
   - Spikeball (frei und angekettet)
   - Torch
-* verschiedene Waffen
 
 
 
