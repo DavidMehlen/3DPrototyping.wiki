@@ -11,6 +11,7 @@
 - [ ] Mind Map erstellen
 - [ ] Mind Map reduzieren
 - [ ] Reduktion begründen
+- [ ] Zielgruppe erweitern
 
 # Inhaltsverzeichnis
 
