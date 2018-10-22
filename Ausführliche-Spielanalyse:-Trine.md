@@ -643,7 +643,13 @@ Trines Bewertungen fallen überwiegend positiv auf.
 
 ![](https://imgur.com/BHAUBUU.png)
 
-Besonders hervorgehoben wird üblicherweise Originalität und die Leistung des Art Teams. Gameplay, wenn auch meistens positiv erwähnt, wird vereinzelt als Negativpunkt aufgezählt. Wenn Programmierqualität und Optimierung angesprochen werden, sind sie meist als Negativpunkt vertreten. 
+Besonders hervorgehoben wird üblicherweise Originalität und die Leistung des Art Teams. Gameplay, wenn auch meistens positiv erwähnt, wird vereinzelt als Negativpunkt aufgezählt. Wenn Programmierqualität und Optimierung angesprochen werden, sind sie meist als Negativpunkt vertreten.
+
+Eine frequente Kritik der Community ist, dass der Charakter des Ritters für das Spiel völlig unnötig ist, da seine Rolle von den Tools des Wizards und der Diebin mehr als abgedeckt wird. Er ist grundsätzlich ein Body, der die Gegner ausschalten soll, jedoch ist der Bogen der Diebin mit Upgrades besser dafür geeignet. Er ist in seiner Angriffsanimation verwundbar und verliert bei direkter Konfrontation oft Gesundheit - ein Problem, das die Diebin aufgrund ihrer Distanz zum Gegner nicht teilt.
+
+Ebenfalls wird angemerkt, dass die Puzzles zu einfach seien. Trine wurde so designed, dass man das gesamte Spiel mit einem einzigen Charakter durchspielen kann. Während der Eingewöhnungsphase sorgen die vielen Tools von drei Charakteren - zwei mehr, als man eigentlich braucht - für Frustrationsfreiheit und kreative Lösungen und das sorgt für enormen Spielspaß. Hat man sich jedoch an die Tools gewöhnt, erkennt man in den Puzzles schnell Patterns und der aus dem Designparadigma hervorgerufene niedrige Schwierigkeitsgrad der Puzzles sorgt für Langeweile.
+
+Trines Stärke und Kern liegt nichtsdestotrotz in der vollständig interaktiven Physik und den darauf basierten Puzzles. Die Gegner, die sich den Helden in den Weg stellen, sorgen bestenfalls für milde Abwechslung, schlimmstenfalls für Frustration oder sie ziehen das Spiel unnötig in die Länge. Die Gegner können an seltenen Stellen als Timing- und Gefahrenelement der Physikpuzzles interpretiert werden (wobei die Fallen diesen Job weitaus besser erfüllen), jedoch beschränkt sich das Gameplay in den meisten Fällen darauf, schnell die Gegner aus dem Weg zu räumen und sich dann über die Puzzles des Raums Gedanken zu machen.
 
 # Testing
 
