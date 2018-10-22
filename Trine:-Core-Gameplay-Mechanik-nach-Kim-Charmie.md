@@ -1,47 +1,42 @@
 ![](https://imgur.com/WdpALgu.png)
 
-Bei Trine handelt es sich um eine Märchenerzählung, die die Geschichte von 3 Helden erzählt, die von dem Zauber des Trine brechen wollen. Dabei begeben sich die Helden auf einer Reise durch eine Fantasie-Mittelalter-Setting um gegen die untoten Horde mit dem Ziel das Trine, das die Helden in einem Medium gefangen hält, zu brechen und die Welt vom Bösen zu befreien.
+# Gameplay Mechanics
 
-Der Spieler soll durch Einsammeln von Power Ups / Experience aufleveln und Fähigkeiten freischalten um das Ende jedes Level zu erreichen. Beim Durchqueren der Levels muss der Spieler sich der Herausforderung stellen die puzzle und gegnergefüllte Levels zu bezwingen, indem sie die Charaktere wechseln um die unterschiedlichen Toolkits zu verwenden. Das Gameplay basiert auf interaktive Physik und Jump & Run Elemente – das Toolkit der Charakter kann dazu verwendet werden, Hindernisse auf unterschiedlicher Art und Weise zu überwinden.
+"Trine ist ein physikbasiertes Jump'n'Run Game von Frozenbyte. Es handelt von drei Charakteren auf ihrer Quest, das Fantasiekönigreich von dem Bösen zu befreien. Um den Zauber des Trines zu brechen, der sie in einem einzigen Körper gefangen hält, müssen die drei Helden die Herausforderungen, die die Welt ihnen in Form von lebensgefährlichen Puzzles und untoten Horden stellt, auf clevere Weise meistern. Das Gameplay basiert auf interaktiver Physik - jede Fähigkeit jedes Charakters kann dazu benutzt werden, neue Möglichkeiten zu erfinden, Hindernisse zu überwinden und das Königreich zu retten."
 
-**Core Mechanic:**
+Dies ist die Tagline von Trine. Aus ihr und den wichtigsten Punkten aus der [ausführlichen Spielanalyse](https://github.com/ChibiTaneki/3DPrototyping/wiki/Ausf%C3%BChrliche-Spielanalyse:-Trine) leiten wir folgende Core Gameplay Mechaniken ab:
 
-* Jump & Run
+## Core Mechanic
 
-* Interaktive Physik
+* 2,5D-Sidescroller
+* Jump'n'Run
+* vollständig interaktive Physik
 
-**Secondary Mechanic:**
+## Secondary Mechanics (sortiert nach Wichtigkeit)
 
-* Puzzle
+1. Puzzles
+2. Fähigkeiten
+3. Character wechseln
+4. Hazards
+5. Gegner töten
+6. Character Death/ Checkpoint
+7. Collectibles (Mana/Health)
+8. Bosse
 
-* Fähigkeiten
-
-* Gegner töten
-
-* Character wechseln
-
-* Character Death/ Checkpoint
-
-* Hazard
-
-* Collectibles (Mana/Health)
-
-* Bosse
-
-**Progession:**
+## Progession
 
 * Collectibles (Power Up/Experience)
-
 * Ende des Levels erreichen
-
 * Aufleveln & Fähigkeiten freischalten
 
-**Narrative:**
+## Narrative
 
 * Das Trine 
-
 * Fantasy Mittelalter
-
 * Untote Horden
+* Märchenerzählung/Erzähler
 
-* Märchenerzählung
+# Begründung
+
+
+
