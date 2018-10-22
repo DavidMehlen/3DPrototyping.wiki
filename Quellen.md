@@ -7,3 +7,5 @@
 [Trine: Game Walkthrough](https://gamefaqs.gamespot.com/pc/959287-trine/faqs/59643)
 
 [Trine: Wiki](http://trine.wikia.com/wiki/Trine_Wiki)
+
+[Trine: Manual](https://steamcdn-a.akamaihd.net/steam/apps/35700/manuals/Trine_Manual_English_v103.pdf?t=1530781124)
