@@ -22,6 +22,8 @@ Der Spieler soll durch Einsammeln von Power Ups / Experience aufleveln und Fähi
 
 * Character Death/ Checkpoint
 
+* Hazard
+
 * Collectibles (Mana/Health)
 
 * Bosse
