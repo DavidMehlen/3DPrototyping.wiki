@@ -15,9 +15,9 @@ Stakeholder sind alle, denen etwas an der Entwicklung des Spiels liegt, also Ang
 In unserem kleinen Projekt im Rahmen des Studiums sind es unsere Zielgruppe (Communities/Kunden), die Dozenten (Investoren/Zulieferer) und wir als Entwickler.
 
 * Entwickler
-  * * Marco Stano
-  * * David Mehlen
+  *  Marco Stano
+  *  David Mehlen
 
 * betreuende Dozenten
-  * * Prof. Michael Hebel MA
-  * * Prof. DR.-Ing. Daniel Görlich
+  *  Prof. Michael Hebel MA
+  *  Prof. DR.-Ing. Daniel Görlich
