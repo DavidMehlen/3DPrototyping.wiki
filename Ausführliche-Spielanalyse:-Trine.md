@@ -459,7 +459,7 @@ Die Collectables (einmalig aufsammelbare Gegenstände) des Spiels sind:
 
 ## Inventory Items
 
-![](https://imgur.com/GMYAC7u.png) ![](https://imgur.com/dCI1xUc.png) ![](https://imgur.com/HyLFn27.png)
+![](https://imgur.com/GMYAC7u.png) ![](https://imgur.com/dCI1xUc.png) ![](https://imgur.com/HyLFn27.png) ![](https://imgur.com/ndJ7OGy.png)
 
 Inventory Items sind Items, die im Inventar des Spielers platziert werden. Sie sind die vielen Secret Items, die in Holzkisten gefunden werden. Sie geben den Fähigkeiten der Helden extra Verzauberungen und werden jedem der Drei Helden einzeln angelegt, indem sie in deren Inventar platziert werden.
 
