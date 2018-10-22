@@ -74,7 +74,7 @@ In diesem Menü findet sich eine Liste mit Controls, die angeklickt und nach Bel
 
 Das letzte Level wird interessanterweise an dieser Stelle im Manual erwähnt und es wird empfohlen, bei Frustration auf eine einfachere Schwierigkeitsstufe zu wechseln.
 
-# User Interface
+## User Interface
 
 ![](https://imgur.com/6kW8gS9.png)
 
@@ -589,3 +589,5 @@ Das [Trine Manual](https://steamcdn-a.akamaihd.net/steam/apps/35700/manuals/Trin
 **Does not work on GeForce 4 MX or integrated graphics cards, e.g. many laptop chipsets.**
 
 # Steam Achievements
+
+Mit dem Release auf Steam wurden Steam-eigene Achievements eingeführt.
