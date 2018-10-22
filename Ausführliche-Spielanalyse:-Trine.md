@@ -70,5 +70,15 @@ In Trine gibt es 15 Level, die es zu durchqueren gilt:
 * Tower of Sarek
 * Path to New Dawn (Enchanted Edition)
 
-# Characters
+# Charaktere
+
+Charaktere sind alle interaktiven oder nicht-interaktiven Entities im Spiel.
+
+## Spielbare Charaktere
+
+Es gibt drei spielbare Hauptcharaktere, die Drei Helden. Sie sind die Protagonisten des Spiels. Jeder Held hat eine eigene Persönlichkeit und einzigartige Fähigkeiten.
+
+* Amadeus, der **Wizard**
+* Pontius, der **Ritter**
+* Zoya, die **Diebin**
 
