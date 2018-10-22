@@ -494,13 +494,13 @@ Hindernisse sind in sich nicht Gefährlich, aber behindern oft das Vorankommen.
 
 ### Stationäre Hindernisse
 
-**Barrier:** Wälle, Klippen, Bäume, etc.
-**Bridge:** Vielerlei intakte und zerstörte Brücken, die es zu Überqueren gilt.
-**Gate:** Kleine Metalltore, die geöffnet werden müssen.
-**Lever:** Hebel, die Tore öffnen.
-**Perch:** Sehr schmale Plattformen, auf denen man stehen kann.
-**Portcullis:** Große Metallstabtore, die geöffnet werden müssen.
-**Pressure Switch:** Metallene Platten, die Tore öffnen.
-**Puzzle:** Verschiedene Puzzles, wie das "Balancing Blocks Puzzle", die man lösen muss.
-**Stone Door:** Steintüren, die zerstört werden müssen.
-**Timber Grate:** Kleine, hölzerne Barrikaden, die zerstört werden können.
+* **Barrier:** Wälle, Klippen, Bäume, etc.
+* **Bridge:** Vielerlei intakte und zerstörte Brücken, die es zu Überqueren gilt.
+* **Gate:** Kleine Metalltore, die geöffnet werden müssen.
+* **Lever:** Hebel, die Tore öffnen.
+* **Perch:** Sehr schmale Plattformen, auf denen man stehen kann.
+* **Portcullis:** Große Metallstabtore, die geöffnet werden müssen.
+* **Pressure Switch:** Metallene Platten, die Tore öffnen.
+* **Puzzle:** Verschiedene Puzzles, wie das "Balancing Blocks Puzzle", die man lösen muss.
+* **Stone Door:** Steintüren, die zerstört werden müssen.
+* **Timber Grate:** Kleine, hölzerne Barrikaden, die zerstört werden können.
