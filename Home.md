@@ -31,3 +31,7 @@
 * [Feature Set, Mind Map & Reduktion](https://github.com/ChibiTaneki/Project_Glom/wiki/Feature-Set,-Mind-Map-&-Reduktion)
 * [Entscheidungswege, Kompetenzen & Stakeholder](https://github.com/ChibiTaneki/Project_Glom/wiki/Entscheidungswege,-Kompetenzen-&-Stakeholder)
 * [Zielgruppe & Persona](https://github.com/ChibiTaneki/Project_Glom/wiki/Zielgruppe-&-Persona)
+
+### Woche 2
+
+
