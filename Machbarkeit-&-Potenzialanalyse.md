@@ -97,22 +97,15 @@ Unser Spiel wird grafisch nicht aufwendig sein, daher sind die stärkeren Grafik
 
 ## Kreation:
 
-![](https://i.imgur.com/XgEJkoq.png)
-
-Im Core findet sich das Genre und die Physikbasiertheit des Spiels. Die zwei wichtigsten Sekundärmechaniken, physikbasierte Puzzles und Fähigkeiten, mit denen man diese löst, machen zudem Trine erst zu Trine. Hier liegt der Fokus, das müssen wir machen. Wahlweise könnten diese Sekundärmechaniken sogar dem Core zugeordnet werden.
-
-### Wir brauchen also:
-Seitliche Bewegung nach links und rechts, Jumps und physikbasierte Fähigkeiten und Puzzles, sowie die USP (wechselbare Charaktere).
-
-Alles weitere, also der Hack&Slash-Teil oder Bosskämpfe sorgen zwar für Abwechslung, sind jedoch nicht wichtig für unseren Prototypen.
-
-Unsere erste Überlegung bis jetzt ist, dass wir die Core Mechanik und wichtigsten Sekundärmechaniken in einem einzelnen Level umsetzen.
+Gemäß der Aufgabenstellung ist das Game Design fest vorgegeben. Finden wir jedoch Design Flaws, behalten wir uns vor, zu versuchen, diese begründet zu beheben.
 
 ## Gestaltung:
 
 Art ist der Aspekt des Games der uns Anfangs am meisten Sorgen bereitete. Die Qualität der Assets ist hoch, besonders die dynamische Belichtung der Modelle.
 
 Die Gestaltung ist jedoch unseres Erachtens nicht unmittelbar notwendig für unseren Prototypen. Wir uns in der Lage, die Essenz des Spiels mit simplistischen Assets einfangen zu können, selbst erstellt oder - im Notfall - durch Unitys Asset Store.
+
+Wir müssen uns Hilfe von Kommilitonen einholen, die 3D-Module besucht haben und zumindest einen Crashkurs in den von Gruppe B benutzten Programmen für 3D-Modellierung besuchen, da wir sie als direkte Ansprachpartner für dieses Thema gewinnen können.
 
 # Restriktionen
 
