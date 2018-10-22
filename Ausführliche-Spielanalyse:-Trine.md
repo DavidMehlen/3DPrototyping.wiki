@@ -529,7 +529,8 @@ Das [Trine Manual](https://steamcdn-a.akamaihd.net/steam/apps/35700/manuals/Trin
 * Video Card: Radeon HD 3800 series or GeForce 8800 series or better
 * Other: gamepad(s) for co-op play
 
-* Does not work on Windows 2000
-* Does not work on GeForce 4 MX or integrated graphics cards, e.g. many laptop chipsets
+Does not work on Windows 2000
+
+Does not work on GeForce 4 MX or integrated graphics cards, e.g. many laptop chipsets
 
 # Steam Achievements
