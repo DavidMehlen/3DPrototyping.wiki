@@ -1,5 +1,6 @@
 # Überblick
 
+![](https://imgur.com/4PRsZ6Y.png)
 ![](https://imgur.com/3uz5DfQ.png)
 
 Trine ist ein physikbasiertes Jump'n'Run Game von Frozenbyte. Es featured drei Charaktere auf ihrer Quest, das Fantasiekönigreich von dem Bösen zu befreien. Um den Zauber des Trines zu brechen, der sie in einem einzigen Körper gefangen hält, müssen die drei Helden die Herausforderungen, die die Welt ihnen in Form von lebensgefährlichen Puzzles und untoten Horden stellt, auf clevere Weise meistern. Das Gameplay basiert auf interaktiver Physik - jede Fähigkeit jedes Charakters kann dazu benutzt werden, neue Möglichkeiten zu erfinden, Hindernisse zu überwinden und das Königreich zu retten.
