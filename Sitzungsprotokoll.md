@@ -128,3 +128,7 @@ Danach wurde die Zielgruppe nach Bartle erstellt.
 
 Für die detaillierte Spielanalyse haben wir uns gefragt ob wir die einfach Information aus Wiki übernehmen können, indem wir das Wiki verlinken oder es "abschreiben" sollen. 
 Wir haben uns dazu entschieden die Kerninformation runterzuschreiben und daraus die Featureliste zu erweitern, Mind Map dementsprechend anpassen falls nötig.
+
+Die Core Gameplay Mechanik nach Kim Charmie definiert und begründet warum jeweilige Features in den jeweiligen Bereichen befinden.
+
+
