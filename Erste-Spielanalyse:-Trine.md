@@ -1,5 +1,7 @@
 ![](https://imgur.com/2NCrkfy.png)
 
+Diese Analyse ist als erster, grober Überblick gedacht und wurde innerhalb eines Abends erstellt. Eine detailliertere Analyse des Spiels findet sich hier.
+
 # Historischer Kontext
 
 * **Developer:**	Frozenbyte
