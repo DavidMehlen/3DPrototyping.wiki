@@ -2,17 +2,17 @@
 
 ## 16.10.2018
 
-**Quick Summary:**
+### Quick Summary:
 
 Gruppe eingeteilt, Wiki aufgesetzt, Spiel ausgesucht, Recherche zum Spiel und Spielanalyse gemeinsam.
 
-**Documentation:**
+### Dokumentation:
 
 Nach der Gruppeneinteilung, mussten wir uns für ein Spiel entscheiden. Die Tier 1 & 2 Games haben wir abgewiesen, aus dem einfachen Grund, dass wir im Team sehr ergeizig sind und uns selbst herausfordern wollen. Schlussendlich haben wir uns für Trine entschieden, weil 2 Teams schon CounterSpy sich ausgesucht haben. In diesem Modul haben wir die Möglichkeit eine 3D-Game Engine zu nutzen und deshalb schien Dark Matter auf dem ersten Blick sehr uninteressant, weil es vom codemäßigen Aufwand nicht he­r­aus­for­dernd erschien. Daher fiel die Wahl auf Trine, weil wir hier eine Physik-Engine nutzen können um das Spiel zu klonen. 
 
 Nachdem wir uns für Trine entschieden hatten, hatten wir uns die Trine Enchanted Edition auf Steam besorgt. Diese Edition beinhaltete einmal die Remastered Version des Spiels, welche die Trine 2 Engine nutzte und die Original Version des Spiels von 2009.
 
-**Erste Eindrücke des Spiels nach den ersten +-20min Gameplay:**
+### Erste Eindrücke des Spiels nach den ersten +-20min Gameplay:
 
 Das Spiel fängt grundsätzlich mit Cutscenes und Narration an um den Spieler in die Welt von Trine einzubinden.
 Der Schritt des Spiels wird über eine Weltkarte aufgezeichnet, aber diese Weltkarte fungiert nicht als Hub-World. Desweitern gibt es nichts im Spiel was als Hub-World fungiert, sodass ein Replay eines Levels nicht möglich wäre ohne den Spielstand zu löschen. Diese Designentscheidung macht jedoch Sinn, wenn man im Kopf behält das dieses Spiel ein Märchen ist, sodass das Wiederspielen eines Levels narrativ unsinnig wäre.
@@ -31,7 +31,7 @@ Nach weiterer Recherche konnten wir ein Postmortem, welches die ganze Entwicklun
 
 Erster Betreuter Kontakt.
 
-**Folgende Aufgabenstellung erhalten:**
+### Folgende Aufgabenstellung erhalten:
 
 1. Analyse verfeinern & schriftlich
 2. Core Gameplay Mechanik nach Kim Charmie zu definieren (Zwiebel) 18.10.
@@ -47,11 +47,11 @@ Materialien von Herrn Maltry besorgt (Stromleisten & Monitore) und eigene (White
 
 ## 18.10.2018
 
-**Quick Summary:**
+### Quick Summary:
 
 Aufgaben 1-5 wurden gemeinsam bis auf die persönlichen Teile der Aufgaben bearbeitet. Analyse, Core, Feature Set und Mind Map wurden als vorläufig markiert, da Recherche noch nicht abgeschlossen ist. Es wurde das Ziel gesetzt, bis Montag das Spiel durchgespielt und eine detailliertere Analyse des Spiels fertiggestellt zu haben. Wenn notwendig, werden Core, Feature Set und Mind Map daraufhin angepasst.
 
-**Documentation:**
+### Dokumentation:
 
 Wir erstellten eine erste Version des Kim Charmie Schalenmodell, indem wir der Meinung sind, dass die Core Mechanik die Jump&Run und Physik Aspekte des Spiels sind. Fähigkeiten, Puzzle, Gegner töten (Hack&Slash), Charakter wechseln, Charakter Death/Checkpoint, Collectibles in Form von Mana/Health und Bosse nur sekundäre Mechaniks wären. Einen Progress im Spiel erlangt man nur, indem man das Ende der Level erreicht, Collectibles in Form von PowerUps oder Erfahrungspunkte einsammelt oder sich auflevelt und Fähigkeiten freischaltet.
 
@@ -82,7 +82,7 @@ Erhebliche Reduktion der vorläufigen Feature Set Mind Map.
 
 Der obere Teil des Baumes wurde detaillierter ausgearbeitet und für sich reduziert.
 
-**Documentation:**
+### Dokumentation:
 
 Die Reduktion Mind Map vom letzten Tag wurde nochmal erweitert, indem wir mal die Charakter durch ihre Funktion im Spiel ersetzt haben. Der Fighter ist im Grunde der Charakter im Spiel, der die Angriffe tanken soll mit seinem Schild und dementsprechend leben soll. Der Thief ist dementsprechend für die schnelle Mobility im Level zuständig und der Wizard für die Game World Manipulation. Mit der neuen Definition von dem Toolkit haben wir Trine so runtergebrochen, dass was Trine ausmacht eigentlich nur das physikbasierte Puzzle, 2.5D Slidescroller Jump&Runner und das Medium mit den unterschiedlichen Toolkits ist. 
 
@@ -124,7 +124,7 @@ Danach wurde die Zielgruppe nach Bartle erstellt.
 
 ## 22.10.2018
 
-**Spielanalyse:**
+### Spielanalyse:
 
 Für die detaillierte Spielanalyse haben wir uns gefragt ob wir die einfach Information aus Wiki übernehmen können, indem wir das Wiki verlinken oder es "abschreiben" sollen. 
 Wir haben uns dazu entschieden die Kerninformation runterzuschreiben und daraus die Featureliste zu erweitern, Mind Map dementsprechend anpassen falls nötig und tiefere Spielanalyse zu haben.
