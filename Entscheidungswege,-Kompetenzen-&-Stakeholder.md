@@ -1,8 +1,20 @@
-# Entscheidungswege
+# Entscheidungswege, Teamstruktur und Organisation
 
 **Wie lösen wir schwierige Entscheidungen?**
 
 Da wir nur zwei Personen sind fallen Mehrheitsentscheidungen aus. Wir kennen uns und haben bereits zusammengearbeitet, bisher konnten wir jedes Problem im Diskurs lösen. Falls es dazu kommen sollte, hat Herr Mehlen das letzte Wort in allen Dingen Programmierung, und Herr Stano in Game Design und Gestaltung.
+
+**Was sind unsere Kommunikationskanäle?**
+
+   * direkter und persönlicher Kontakt im Atelier der Kurfürstenanlage
+   * private Zuhause
+   * Discord
+   * WhatsApp / WhatsApp Web
+
+**Wie wird der Forschritt des Projektes festgehalten?**
+
+  * Auf der Wiki wird die Dokumentation festgehalten
+
 
 # Kompetenzen
 
@@ -14,10 +26,11 @@ Stakeholder sind alle, denen etwas an der Entwicklung des Spiels liegt, also Ang
 
 In unserem kleinen Projekt im Rahmen des Studiums sind es unsere Zielgruppe (Communities/Kunden), die Dozenten (Investoren/Zulieferer) und wir als Entwickler.
 
-* Entwickler
+**Entwickler**
   *  Marco Stano
   *  David Mehlen
 
-* betreuende Dozenten
+**betreuende Dozenten**
   *  Prof. Michael Hebel MA
   *  Prof. DR.-Ing. Daniel Görlich
+
