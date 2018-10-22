@@ -14,9 +14,9 @@ Die Restlichen 40% verteilten wir gleichmäßig auf "Interacting" und "Players" 
 
 ![](https://i.imgur.com/tM7bY3Q.png)
 
-Alter:      24
+**Alter:**      24
 
-Geschlecht: männlich
+**Geschlecht:** männlich
 
 Timothy wuchs mit einer PlayStation auf und wusste schon sehr früh, dass Jump & Run sein Genre ist. Über die Nintendo seines besten Kumpels lernte er Super Mario kennen und sie zockten in die Nacht hinein; wenn einer stirbt, ist der andere dran. 
 
