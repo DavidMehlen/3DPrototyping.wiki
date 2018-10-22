@@ -591,3 +591,61 @@ Das [Trine Manual](https://steamcdn-a.akamaihd.net/steam/apps/35700/manuals/Trin
 # Steam Achievements
 
 Mit dem Release auf Steam wurden Steam-eigene Achievements eingeführt.
+
+# Historischer Kontext
+
+* **Developer:**	Frozenbyte
+* **Publisher:** Nobilis
+* **Release:** 2009 (Microsoft Windows), später Ports auf Linux, OS X, PlayStation Network
+
+War zuallererst ein Ein-Mann-Projekt von Jukka Kokkonen, Senior Programmer bei Frozenbyte. Rest des Teams arbeitete an einem AAA-Titel, jedoch wurde dieses aufgrund von Publisher- und finanziellen Problemen eingestellt. Frozenbyte entschied sich stattdessen, Trine zu entwickeln.
+
+Vor dieser Entscheidung war Trine bereits unter anderem Namen circa 2 Jahre in Entwicklung. Durch die Neuverteilung von Frozenbytes Ressourcen wurde das Originalkonzept ambitionierter neu aufgesetzt – von ein paar Dutzend Mannmonaten und 30.000€ auf mehrere Hunderte Mannmonate. Das Budget wuchs mit der Zeit von 300.000€ auf bis zu 800.000€.
+
+Frozenbyte legte seine Zukunft in die Hände von Trine. Der Entwicklungsprozess war chaotisch und ungenügend durchgeplant. Frozenbyte neigte aufgrund ihres Erfolges mit Shadowgrounds zur Selbstüberschätzung – Trine war keine Ausnahme. Der Scope wuchs stetig und die Bereitschaft, ihn zu verringern war aufgrund persönlicher Investitionen materieller und emotionaler Art nicht vorhanden. Durch den wachsenden Scope wurden immer mehr Personen eingestellt – ein Fehlverhalten, das glücklicherweise durch das mittlerweile leere Bankkonto Frozenbytes gebremst wurde.
+
+Im Mai 2009, einen Monat vor Gold Master, wurde diese Situation endlich vollständig wahrgenommen und Features und Content wurden gescrapped. Die Entwicklung war Mitte Juni mehr oder weniger abgeschlossen, im Juli wurde die PC-Version released. Die PS3-Version wurde jedoch aufgrund von nicht bestandener QA und fehlender Erfahrung des Publishers stark verzögert, welches sich negativ auf die bis dahin positive Wahrnehmung Frozenbytes durch die Community auswirkte. 2014 wurde Trine: Enchanted Edition released. In diesem Remake wurde Trine auf die Trine 2 Engine geportet und Online Multiplayer eingeführt; ein Feature, dass Frozenbyte eigentlich schon 2009 implementieren wollte.
+
+## Völlige Freiheit der Artists
+
+Das Art-Team hatte während der Entwicklung nahezu völlige Freiheit, nur einzelne Deadlines hatten eingehalten zu werden. Falls der Zeitplan nicht eingehalten wurde, wurde nicht gesagt, dass Hauptsache etwas da sein sollte, sondern unfertige Level wurden entweder vollständig fallen gelassen oder gekürzt. Dadurch hatten Artists die Möglichkeit, Levels nach ihrem Ermessen zu polishen – ein Gamble, der sich auszahlte.
+
+Viele Features wurden ebenfalls durch das Art-Team erdacht. Dies wurde dadurch ermöglicht, dass die Entwicklung von Trine sich eher an einer Vision orientierte als an einem strikten Design. Eines der wichtigsten Features des Art-Teams waren die intelligent anmutenden Skelette, die klettern können und dem Spieler folgen. Dieses Verhalten wurde durch den Level-Designer und den Animator mithilfe simpler Trigger implementiert.
+
+Im Spiel bewegt sich der Spieler auf einer 2D-Plane obwohl die Welt um ihn in 3D gerendert ist. Dies erschafft erstmal einen mehr realistische Welt und vereinfacht das Gameplay. Wodurch Gameplay-Elemente im 2-dimensionalen Raum eingeschränkt bleiben. Somit ist code-technisch einfacher die Charakter-Tools zu implementieren, sowie Gameobjekte mit einer „einfacheren“ Physik fungieren.
+
+Es gibt eine Landkarte, die immer den Vorschritt des Spielers aufzeichnet. Das Spiel ist linear gestaltet, bedeutet der Spieler kann nur sich von Punkt A nach Punkt B bewegen, zusätzlich durch die nicht-präsente Hub-World, kann der Spieler von außen ein bereits gespieltes Level nicht neu spielen.
+
+# Konkurrenzanalyse
+
+Trine ist als Action-Adventure-Puzzle-Platform-Sidescroller bei weitem nicht alleine auf dem Markt. Würdige Konkurrenten sind beispielsweise:
+
+* Ori and the Blind Forest
+* Child of Light
+* Rayman Legends/Rayman Origins
+* The Swapper
+* World of Goo
+* Never Alone
+* Braid
+* Limbo
+* Deadlight
+* Machinarium
+* Wik and the Fable of Souls
+* Capsized
+* The Cave
+* …
+
+Es finden sich allein bei der Google Suche „Games like Trine“ Listen mit über 100 Einträgen, der Markt ist in diesem Genre definitiv gesättigt. Um also kein Flop zu sein, brauchen Spiele hier also ein definitives Alleinstellungsmerkmal. Trines Marketing bringt dieses hauptsächlich durch die 3 wechselbaren Charaktere auf den Punkt.
+
+# Kritiken
+
+Trines Bewertungen fallen überwiegend positiv auf.
+
+![](https://imgur.com/BHAUBUU.png)
+
+Besonders hervorgehoben wird üblicherweise Originalität und die Leistung des Art Teams. Gameplay, wenn auch meistens positiv erwähnt, wird vereinzelt als Negativpunkt aufgezählt. Wenn Programmierqualität und Optimierung angesprochen werden, sind sie meist als Negativpunkt vertreten. 
+
+# Testing
+
+Gametests wurden einige Monate vor Gold Master begonnen. Tester waren unerfahrene Teilzeit-Azubis, die (laut Gamasutra Post Mortem) einen guten Job hingelegt haben, jedoch nicht gegen die Realität der schlechten Entwicklungssituation ankämpfen konnten. Inhouse-QA wurde als wertvoller wahrgenommen als QA seitens des Publishers.
+Besonders das letzte Level erntete negatives Feedback. Als „change of pace“ sollte das Level den ultimativen Test für den Spieler darstellen, jedoch wurde der Bruch aus dem sonst gemächlichen Spieltempo des restlichen Games von der Mehrheit der Tester abgelehnt. Bedauerlich ist auch, dass nur ein Externer (und selbst dieser war Ex-Angestellter bei Frostbyte) das Level vor release getestet hat – dessen negatives Feedback wurde jedoch aufgrund seiner wenigen Spielstunden ignoriert und seine Meinung für ungültig erklärt.
