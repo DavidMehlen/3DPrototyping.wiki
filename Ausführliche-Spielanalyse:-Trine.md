@@ -6,7 +6,7 @@ Trine ist ein physikbasiertes Jump'n'Run Game von Frozenbyte. Es handelt von dre
 
 ## Plot
 
-Die Storyline des Plots wird nach und nach durch den Erzähler offenbart.
+Die Storyline wird nach und nach durch den Erzähler offenbart.
 
 ### Auftakt
 
