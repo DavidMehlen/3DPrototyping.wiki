@@ -46,3 +46,27 @@ In einer Mondnacht wird das Schicksal die drei Helden am Schrein zusammenführen
 * **Checkpoint:** In jedem Level finden sich zahlreiche Checkpoints. Hier werden Charaktere wiederbelebt und ein Teil ihrer Energie und Gesundheit wird wiederhergestellt.
 * **Gegner:** Es gibt zahlreiche Kreaturen, Monster und Bosse, die die Helden besiegen müssen.
 * **Gefahren:** Viele verschiedene Gefahren behindern die Helden auf ihrer Quest, meist in der Form von Hindernissen, Fallen oder Umweltgefahren.
+
+# Levels
+
+![](https://imgur.com/M6wI1Vc.png)
+
+In Trine gibt es 15 Level, die es zu durchqueren gilt:
+
+* Astral Academy
+* Academy Hallways
+* Wolvercote Catacombs
+* Dragon Graveyard
+* Crystal Caverns
+* Crypt of the Damned
+* Forsaken Dungeons
+* Throne of the Lost King
+* Fangle Forest
+* Shadowthorn Thicket
+* Ruins of the Perished
+* Heartlands Mines
+* Bramblestoke Village
+* Iron Forge
+* Tower of Sarek
+* Path to New Dawn (Enchanted Edition)
+
