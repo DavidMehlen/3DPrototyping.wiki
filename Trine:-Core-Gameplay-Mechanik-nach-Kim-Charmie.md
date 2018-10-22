@@ -1,4 +1,4 @@
-![](https://i.imgur.com/XgEJkoq.png)
+![](https://imgur.com/WdpALgu.png)
 
 Bei Trine handelt es sich um eine Märchenerzählung, die die Geschichte von 3 Helden erzählt, die von dem Zauber des Trine brechen wollen. Dabei begeben sich die Helden auf einer Reise durch eine Fantasie-Mittelalter-Setting um gegen die untoten Horde mit dem Ziel das Trine, das die Helden in einem Medium gefangen hält, zu brechen und die Welt vom Bösen zu befreien.
 
