@@ -97,7 +97,7 @@ Unser Spiel wird grafisch nicht aufwendig sein, daher sind die stärkeren Grafik
 
 ## Kreation:
 
-Gemäß der Aufgabenstellung ist das Game Design fest vorgegeben. Finden wir jedoch Design Flaws, behalten wir uns vor, zu versuchen, diese begründet zu beheben.
+Gemäß der Aufgabenstellung ist das Game Design fest vorgegeben. Finden wir jedoch Designflaws, behalten wir uns den Versuch vor, diese zu beheben.
 
 ## Gestaltung:
 
