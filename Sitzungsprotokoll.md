@@ -53,7 +53,9 @@ Aufgaben 1-5 wurden gemeinsam bis auf die persönlichen Teile der Aufgaben bearb
 
 ### Dokumentation:
 
-Wir erstellten eine erste Version des Kim Charmie Schalenmodell, indem wir der Meinung sind, dass die Core Mechanik die Jump&Run, Physik und Puzzle Aspekte des Spiels sind. Fähigkeiten, Gegner töten (Hack&Slash), Charakter wechseln, Charakter Death/Checkpoint, Collectibles in Form von Mana/Health und Bosse nur sekundäre Mechaniks wären. Einen Progress im Spiel erlangt man nur, indem man das Ende der Level erreicht, Collectibles in Form von PowerUps oder Erfahrungspunkte einsammelt oder sich auflevelt und Fähigkeiten freischaltet.
+Wir erstellten eine erste Version des Kim Charmie Schalenmodells, indem wir der Meinung sind, dass die Core Mechanik die Jump&Run, Physik und Puzzle Aspekte des Spiels sind. Fähigkeiten, Gegner töten (Hack&Slash), Charakter wechseln, Charakter Death/Checkpoint, Collectibles in Form von Mana/Health und Bosse nur sekundäre Mechaniks wären. Einen Progress im Spiel erlangt man nur, indem man das Ende der Level erreicht, Collectibles in Form von PowerUps oder Erfahrungspunkte einsammelt oder sich auflevelt und Fähigkeiten freischaltet.
+
+![](https://imgur.com/uwTyuWz.png)
 
 Das Narrative in dem Spiel wäre eine Märchengeschichte, die in einem Fantasy-Mittelalter Setting abläuft. In welches 3 Helden im Trine gefangen sind und versuche durch eine Horde von Untoten durchzukämpfen mit dem Ziel das Trine zu lösen.
 
