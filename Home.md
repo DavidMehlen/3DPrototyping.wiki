@@ -25,8 +25,8 @@
 
 ### Woche 1
 
-* [Erste Spielanalyse: Trine](https://github.com/ChibiTaneki/Project_Glom/wiki/Erste-Spielanalyse:-Trine)
-* [Ausführliche Spielanalyse: Trine](https://github.com/ChibiTaneki/Project_Glom/wiki/Ausf%C3%BChrliche-Spielanalyse:-Trine)
+* [Trine: Erste Spielanalyse](https://github.com/ChibiTaneki/Project_Glom/wiki/Erste-Spielanalyse:-Trine)
+* [Trine: Ausführliche Spielanalyse](https://github.com/ChibiTaneki/Project_Glom/wiki/Ausf%C3%BChrliche-Spielanalyse:-Trine)
 * [Trine: Core Gameplay Mechanik nach Kim Charmie](https://github.com/ChibiTaneki/Project_Glom/wiki/Trine:-Core-Gameplay-Mechanik-nach-Kim-Charmie)
 * [Entscheidungskriterien für die Spielwahl](https://github.com/ChibiTaneki/Project_Glom/wiki/Entscheidungskriterien-f%C3%BCr-die-Spielwahl)
 * [Machbarkeit & Potenzialanalyse](https://github.com/ChibiTaneki/Project_Glom/wiki/Machbarkeit-&-Potenzialanalyse)
