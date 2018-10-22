@@ -80,6 +80,28 @@ Das letzte Level wird interessanterweise an dieser Stelle im Manual erwähnt und
 
 Die Charaktere werden am rechten oberen Bildschirmrand angezeigt. Stirbt ein Charakter, ist das Bild abgedunkelt. Der momentan ausgewählte Charakter wird größer dargestellt (hier: der Ritter).
 
+Unter den Charakterportraits sind ihre jeweiligen Gesundheits- und Energiebalken. Nimmt ein Charakter Schaden durch Gegner oder Hazards, schrumpft der Gesundheitsbalken. Schrumpft er auf 0, stirbt der Charakter. Tote Charaktere können an Checkpoints wiederbelebt werden. Sterben alle Charaktere, hat der Spieler die Option, das Level vom letzten Checkpoint aus wieder zu starten.
+
+Der Energiebalken zeigt wie viel Energie dem Charakter zur Verfügung steht. Der Wizard braucht Energie für alle seine Spells und einige Waffen, wie der Feuerbogen der Diebin oder der Sturmhammer des Ritters benötigen ebenfalls Energie. Ist der Balken leer, muss der Spieler Energiephiolen oder einen Checkpoint finden, um seine Energie wieder aufzuladen.
+
+## Das Inventar
+
+![](https://imgur.com/IpS9OFZ.png)
+
+Jeder Charakter hat drei Skills mit je zwei Upgrades. Zu Beginn steht jedem Charakter nur ein Skill zur Verfügung. Neue Skills können im Laufe des Spiels gefunden werden. Monster töten und Gegenstände einsammeln gibt Erfahrung und wenn die Erfahrung ein neues Level erreicht können Upgrades für Skills gekauft werden, die man besitzt.
+
+Items, die im Laufe des Spiels gefunden werden, können in diesem Menü angelegt und unter Charakteren ausgetauscht werden.
+
+## Spiel speichern
+
+Trine speichert automatisch zwischen Leveln. Wird ein Level abgeschlossen, wird das Spiel gespeichert und das Level kann über das Hauptmenü erneut gespielt werden. Es gibt keine manuelle Speicheroption.
+
+## CO-OP Game
+
+Trine kann mit bis zu drei Spielern im Coop gespielt werden. Hierzu wird das Spiel wie gewohnt gestartet und die zusätzlichen Spieler joinen im Pausemenü.
+
+In der Original Edition von Trine gibt es weder Online noch LAN Multiplayer. Online Multiplayer wurde mit der Enchanted Edition 2014 implementiert.
+
 # Levels
 
 ![](https://imgur.com/M6wI1Vc.png)
