@@ -142,8 +142,11 @@ Schlussendlich wurde ein Pitch zu Trine verfasst.
 
 ### Pitch (IST):
 
-_Trine erzählt ein Märchen – von drei Helden, gefangen in einem Körper, auf ihrer Quest ihr Königreich aus den Klauen der Untoten zu befreien, das Gleichgewicht von Gut und Böse wiederherzustellen und den Zauber zu brechen, der ihre Seelen miteinander verbindet. Um diese Quest zu erfüllen müsst ihr als Spieler alle drei Helden steuern und ihre unterschiedlichen Fähigkeiten dazu benutzen, nicht nur um Zombies mit purer Gewalt zu zerkloppen, sondern auch um mit Hirn die völlig physikbasierten Rätsel auf möglichst kreative Weise zu lösen. Schwingt ihr euch mit einem Enterhaken wie Spiderman über die Schlucht? Beschwört ihr eine Brücke mit eurer Magie oder türmt ihr so viele untote Leichen darin auf, bis ihr einfach drüberlaufen könnt? Jede Lösung ist legitim, sucht euch eure aus._
+_Trine erzählt ein Märchen – von drei Helden, auf magische Weise gefangen in einem Körper, auf ihrer Quest ihr Königreich aus den Fängen der Untoten Armee zu befreien, das Gleichgewicht von Gut und Böse wiederherzustellen und den Zauber zu brechen, der ihre Seelen miteinander verbindet. Um diese Quest zu erfüllen müsst ihr als Spieler alle drei Helden steuern und ihre unterschiedlichen Fähigkeiten dazu benutzen, nicht nur um Skelette und Monster mit purer Gewalt zu zerkloppen, sondern auch um mit Hirn die völlig physikbasierten Rätsel auf möglichst kreative Weise zu lösen. Schwingt ihr euch mit einem Enterhaken wie Spiderman über die Schlucht, beschwört ihr eine Brücke mit eurer Magie oder rennt ihr in voller Rüstung mit dem Kopf durch die Wand? Die Wahl steht euch frei, tobt euch aus._
 
+### Pitch (SOLL):
+
+_Unser Spiel erzählt eine Geschichte – von Helden, auf magische Weise gefangen in einem Körper, auf ihrer Quest den Zauber zu brechen, der ihre Seelen miteinander verbindet. Um diese Quest zu erfüllen müsst ihr als Spieler alle Helden steuern und ihre unterschiedlichen Fähigkeiten dazu benutzen, die völlig physikbasierten Rätsel auf möglichst kreative Weise zu lösen. Schwingt ihr euch mit einem Enterhaken wie Spiderman über die Schlucht, beschwört ihr eine Brücke mit eurer Magie oder rennt ihr in voller Rüstung mit dem Kopf durch die Wand? Die Wahl steht euch frei, tobt euch aus._
 
 ## 23.10.2018
 
