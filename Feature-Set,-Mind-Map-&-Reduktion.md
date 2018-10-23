@@ -5,6 +5,7 @@
 * 2,5D
 * Setting
 * Plot & Storyline
+* Fantasy-Mittelalter
 * Märchennarrative
   - Erzähler
 * verschiedene Locations
