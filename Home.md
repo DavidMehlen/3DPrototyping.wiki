@@ -8,7 +8,7 @@
 - [x] Pitch vorbereiten
 - [x] ausführliche Spielanalyse
 - [x] Feature Set auflisten
-- [ ] Mind Map erstellen
+- [x] Mind Map erstellen
 - [ ] Mind Map reduzieren
 - [ ] Reduktion begründen
 - [x] Zielgruppe erweitern
