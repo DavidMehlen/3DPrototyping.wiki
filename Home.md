@@ -11,8 +11,8 @@
 - [ ] Mind Map erstellen
 - [ ] Mind Map reduzieren
 - [ ] Reduktion begründen
-- [ ] Zielgruppe erweitern
-- [ ] genauere Steuerung
+- [x] Zielgruppe erweitern
+- [x] genauere Steuerung
 - [ ] Durchdringung der Aufgabenstellung
 - [ ] Wiki nach DDD-Muster neu aufziehen
 
