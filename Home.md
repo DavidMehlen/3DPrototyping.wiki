@@ -21,7 +21,7 @@
 - [ ] Artikel zu Designdokumentation lesen
 - [ ] Erweiterung der Logline zur Tagline
 - [ ] Name (Unternehmen und unser Spiel) und Slogan
-- [ ] Vision
+- [ ] Vision - Ziele (auch persönliche) und Maßnahmen
 - [ ] PBS/WBS erstellen
 - [ ] Zeitschätzung
 - [ ] Priorisierung
