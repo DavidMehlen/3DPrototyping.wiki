@@ -169,5 +169,7 @@ Die ausführliche Analyse wurde erweitert, indem die Computer Steuerung von Trin
 
 Der Artikel zur Zielgruppe wurde ergänzt, aber wir uns entschieden, dass wir das Bartle Model nochmal neu anpassen mussten, weil es sinnvoller ist, dass der Explorer-Typ mehr eingebunden wird. Der Grund bezieht sich auf den Aspekt, dass der Spieler mit der Welt in mehreren Möglichkeiten interagieren kann (z.B. Puzzles mit verschiedenen Methoden erfolgreich meistern).
 
-Die Mind Map wird mithilfe von yEd erstellt und nachher ins Wiki eingetragen.
+Die Mind Map wird mithilfe von yEd erstellt und nachher ins Wiki eingetragen. 
+ 
+
 
