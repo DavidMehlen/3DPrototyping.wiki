@@ -146,7 +146,7 @@ _Trine erzählt ein Märchen – von drei Helden, auf magische Weise gefangen in
 
 ### Pitch (SOLL):
 
-_Unser Spiel erzählt eine Geschichte – von Helden, auf magische Weise gefangen in einem Körper, auf ihrer Quest den Zauber zu brechen, der ihre Seelen miteinander verbindet. Um diese Quest zu erfüllen müsst ihr als Spieler alle Helden steuern und ihre unterschiedlichen Fähigkeiten dazu benutzen, die völlig physikbasierten Rätsel auf möglichst kreative Weise zu lösen. Schwingt ihr euch mit einem Enterhaken wie Spiderman über die Schlucht, beschwört ihr eine Brücke mit eurer Magie oder rennt ihr in voller Rüstung mit dem Kopf durch die Wand? Die Wahl steht euch frei, tobt euch aus._
+_Unser Spiel erzählt ein Märchen – von Helden, auf magische Weise gefangen in einem Körper, auf ihrer Quest den Zauber zu brechen, der ihre Seelen miteinander verbindet. Um diese Quest zu erfüllen müsst ihr als Spieler alle Helden steuern und ihre unterschiedlichen Fähigkeiten dazu benutzen, die völlig physikbasierten Rätsel auf möglichst kreative Weise zu lösen. Schwingt ihr euch mit einem Enterhaken wie Spiderman über die Schlucht, beschwört ihr eine Brücke mit eurer Magie oder rennt ihr in voller Rüstung mit dem Kopf durch die Wand? Die Wahl steht euch frei, tobt euch aus._
 
 ## 23.10.2018
 
