@@ -4,9 +4,9 @@
 
 Die 200% des Bartle-Diagramms verteilten wir wie folgt:
 
-Den Achsen "Acting" und "World" gaben wir 60%, da das Bestehen von Herausforderungen, die die Welt dem Spieler stellt, den Hauptteil des Spiels ausmacht.
+Den Achsen "Acting", "Interacting" und "World" gaben wir 60%, da das Bestehen von Herausforderungen, die die Welt dem Spieler stellt, den Hauptteil des Spiels ausmacht.
 
-Die Restlichen 20% verteilten wir gleichmäßig auf "Interacting" und "Players" aufgrund des lokalen Multiplayers und der daraus folgenden Interaktion mit den Spielern untereinander.
+Die Restlichen 20% verteilten wir gleichmäßig auf "Players" aufgrund des lokalen Multiplayers und der daraus folgenden Interaktion mit den Spielern untereinander.
 
 # Persona(s)
 
