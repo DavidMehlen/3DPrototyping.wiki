@@ -9,3 +9,5 @@
 [Trine: Wiki](http://trine.wikia.com/wiki/Trine_Wiki)
 
 [Trine: Manual](https://steamcdn-a.akamaihd.net/steam/apps/35700/manuals/Trine_Manual_English_v103.pdf?t=1530781124)
+
+[MakingGames So funktioniert Desgindokumentation](http://www.makinggames.biz/entwicklung/so-funktioniert-designdokumentation-teil-1,2648.html)
