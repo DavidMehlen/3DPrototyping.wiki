@@ -59,6 +59,8 @@
   - Spikeball (frei und angekettet)
   - Torch
 
+# Mind Map
 
+![](https://imgur.com/u0RQHFY.png)
 
-
+# Reduktion
