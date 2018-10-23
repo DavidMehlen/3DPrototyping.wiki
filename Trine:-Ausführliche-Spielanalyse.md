@@ -74,6 +74,58 @@ In diesem Menü findet sich eine Liste mit Controls, die angeklickt und nach Bel
 
 Das letzte Level wird interessanterweise an dieser Stelle im Manual erwähnt und es wird empfohlen, bei Frustration auf eine einfachere Schwierigkeitsstufe zu wechseln.
 
+### Standardsteuerung
+
+**General:**
+
+* Up: W
+* Down: S
+* Left: A
+* Right: D
+* Jump: W
+* Alt.Jump: SPACE
+* Use: E
+* Zum Magier wechseln: 1
+* Zum Dieb wechseln: 2
+* Zum Ritter wechseln: 3
+* nächster Charakter: V
+* vorherige Charakter: C
+* Skills Menu: TAB
+* Inventory: X
+* Close Chat: esc
+* Send and close chat: Enter
+* Take Screenshot: F11
+* Alt. take Screenshot: prt sc
+* Toogle Pause: P
+
+**Wizard:**
+
+* Zauber: Linke Maustaste
+* Schweben: Rechte Maustaste
+* Zerstöre beschwörendes Objekt: Doppelter Linksklick, Q
+
+**Dieb:**
+
+* Bogen: Linke Maustaste
+* Enterhaken: Rechte Maustaste
+* Waffe wechseln:	Mausrad
+* Seilsprung: SPACE
+* Seilwickeln
+  * Hoch: W
+  * Runter: S
+* Seilschwung
+  * Links: A
+  * Rechts: D
+
+Ritter:
+
+* Schwert: Linke Maustaste
+* Schild: Rechte Maustaste
+* Waffe wechseln: Mausrad
+* Hammer: Linke Maustaste
+* Stürmen: Shift
+* Gravitationsschild: F
+
 ## User Interface
 
 ![](https://imgur.com/6kW8gS9.png)
@@ -661,7 +713,7 @@ Eine frequente Kritik der Community ist, dass der Charakter des Ritters für das
 
 Ebenfalls wird angemerkt, dass die Puzzles zu einfach seien. Trine wurde so designed, dass man das gesamte Spiel mit einem einzigen Charakter durchspielen kann. Während der Eingewöhnungsphase sorgen die vielen Tools von drei Charakteren - zwei mehr, als man eigentlich braucht - für Frustrationsfreiheit und kreative Lösungen und das sorgt für enormen Spielspaß. Hat man sich jedoch an die Tools gewöhnt, erkennt man in den Puzzles schnell Patterns und der aus dem Designparadigma hervorgerufene niedrige Schwierigkeitsgrad der Puzzles sorgt für Langeweile.
 
-Trines Stärke und Kern liegt nichtsdestotrotz in der vollständig interaktiven Physik und den darauf basierten Puzzles. Die Gegner, die sich den Helden in den Weg stellen, sorgen bestenfalls für milde Abwechslung, schlimmstenfalls für Frustration oder sie ziehen das Spiel unnötig in die Länge. Die Gegner können an seltenen Stellen als Timing- und Gefahrenelement der Physikpuzzles interpretiert werden (wobei die Fallen diesen Job weitaus besser erfüllen), jedoch beschränkt sich das Gameplay in den meisten Fällen darauf, schnell die Gegner aus dem Weg zu räumen und sich dann über die Puzzles des Raums Gedanken zu machen.
+Trines Stärke und Kern liegt nichtsdestotrotz in der vollständig interaktiven Physik und den darauf basierten Puzzles. Die Gegner, die sich den Helden in den Weg stellen, sorgen bestenfalls für milde Abwechslung, schlimmstenfalls für Frustration oder sie ziehen das Spiel unnötig in die Länge. Die Gegner können an seltenen Stellen als Timing- und Gefahrenelement der Physikpuzzles interpretiert werden (wobei die Fallen diesen Job weitaus besser erfüllen), jedoch beschränkt sich das Gameplay in den meisten Fällen darauf, schnell die Gegner aus dem Weg zu räumen und sich dann über die Puzzles des Raums Gedanken zu machen. Das gemächliche Spieltempo wird oft als Positivpunkt angemerkt. Stress induzierende Gegner oder Mechaniken stießen auf eher negative Kritik.
 
 # Testing
 
