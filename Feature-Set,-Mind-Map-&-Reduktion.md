@@ -13,9 +13,9 @@
 * physikbasierte Puzzles
 * Secrets
 * 3 playable Characters
-  - Wizard
-  - Knight
-  - Thief
+  - Wizard (Intelligence, Magic, World Manipulation)
+  - Knight (Strength, Body & Brawl, Raw Power)
+  - Thief (Agility, Acrobatics, Ranged Combat)
 * chrakterspezifische Fähigkeiten
   - Schwert/Schild, Charge, Gegenstände tragen, Sturmhammer, Hindernisse zerstören
   - Bogen/Grappling Hook, Feuerpfeile
