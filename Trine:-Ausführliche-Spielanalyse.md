@@ -117,7 +117,7 @@ Das letzte Level wird interessanterweise an dieser Stelle im Manual erwähnt und
   * Links: A
   * Rechts: D
 
-Ritter:
+**Ritter:**
 
 * Schwert: Linke Maustaste
 * Schild: Rechte Maustaste
