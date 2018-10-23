@@ -14,7 +14,6 @@
 - [x] Zielgruppe erweitern
 - [x] genauere Steuerung
 - [ ] Durchdringung der Aufgabenstellung
-- [ ] Wiki nach DDD-Muster neu aufziehen
 
 **Aufgaben von heute**
 
