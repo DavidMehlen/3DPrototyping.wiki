@@ -68,39 +68,39 @@ Ebenfalls muss ich mir Kenntnisse in 3D-Modelling und Sound Design aneignen. Her
 
 ### David Mehlen
 
-Programmierung (Websites, C#, C++)
-Hohe Arbeitsbereitschaft, hoher Ehrgeiz
-Schnelles Lernen
-Vorstudium: Physik
-Französisch
+* Programmierung (Websites, C#, C++)
+* Hohe Arbeitsbereitschaft, hoher Ehrgeiz
+* Schnelles Lernen
+* Vorstudium: Physik
+* Französisch
 
 ### Marco Stano
 
-Redegewandtheit
-Planung & Leitung durch Vorerfahrung bei Bundeswehr
-Dokumente ausgestalten durch berufliche Vorerfahrung und familieneigene Druckerei
-gute Deutschkenntnisse
-Programmierung (C++, C#, Python, Pascal), am liebsten Gameplay und Balancing
-Schnelles Lernen
-Vorerfahrungen in hobbymäßigem Game Development (Sound Design, Sprite Art)
+* Redegewandtheit
+* Planung & Leitung durch Vorerfahrung bei Bundeswehr
+* Dokumente ausgestalten durch berufliche Vorerfahrung und familieneigene Druckerei
+* gute Deutschkenntnisse
+* Programmierung (C++, C#, Python, Pascal), am liebsten Gameplay und Balancing
+* Schnelles Lernen
+* Vorerfahrungen in hobbymäßigem Game Development (Sound Design, Sprite Art)
 
 ## Was kann wer nicht?
 
 ### David Mehlen
 
-keine gestalterischen Module besucht
-3D-Modellierung
-Art Design
-Sound Design
-Präsentationen/Pitches
-Deutschkenntnisse
+* keine gestalterischen Module besucht
+* 3D-Modellierung
+* Art Design
+* Sound Design
+* Präsentationen/Pitches
+* Deutschkenntnisse
 
 ### Marco Stano
 
-3D-Modellierung
-keine gestalterischen Module besucht
-Websites programmieren
-keine Vorerfahrungen in agilen Gruppenarbeiten
+* 3D-Modellierung
+* keine gestalterischen Module besucht
+* Websites programmieren
+* keine Vorerfahrungen in agilen Gruppenarbeiten
 
 # Fragestellung: Was benötigen wir für die Umsetzung?
 
