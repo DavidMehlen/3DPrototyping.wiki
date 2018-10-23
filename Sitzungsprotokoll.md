@@ -152,10 +152,20 @@ _Trine erzählt ein Märchen – von drei Helden, gefangen in einem Körper, auf
 In der Vorlesung wurde 2 Arten von Pitches präsentiert:
 
 Pitch (IST)
-
-     * Ein Pitch, welches die Core Mechanik des Original Spiels preisgeben soll
+* Ein Pitch, welches die Core Mechanik des Original Spiels preisgeben soll
 
 Pitch (SOLL)
+* Ein Pitch, welches die Essenz des Original Spiels in einem Klon wiedergeben soll.
 
-     * Ein Pitch, welches die Essenz des Original Spiels in einem Klon wiedergeben soll.
+### Aufgaben von heute
+1. Erweiterung von Logline zu Tagline
+2. Unternehmen Namen, Slogan und Game Namen festsetzen
+3. Vision (persönliche Wünsche) -> Ziele + Massnahmen
+4. PBS + WBS erstellen
+5. Zeitschätzung ("Aus dem Bauch")
+6. Priorisierung nach MosSCow
+
+Die ausführliche Analyse wurde erweitert, indem die Computer Steuerung von Trine hinzugefügt wurde.
+
+Der Artikel zur Zielgruppe wurde ergänzt, aber wir uns entschieden, dass wir das Bartle Model nochmal neu anpassen mussten, weil es sinnvoller ist, dass der Explorer-Typ mehr eingebunden wird. Der Grund bezieht sich auf den Aspekt, dass der Spieler mit der Welt in mehreren Möglichkeiten interagieren kann (z.B. Puzzles mit verschiedenen Methoden erfolgreich meistern).
 
