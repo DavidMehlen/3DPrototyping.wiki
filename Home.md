@@ -13,7 +13,6 @@
 - [ ] Reduktion begründen
 - [x] Zielgruppe erweitern
 - [x] genauere Steuerung
-- [ ] Durchdringung der Aufgabenstellung
 
 **Aufgaben von heute**
 
