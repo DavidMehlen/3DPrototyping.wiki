@@ -11,8 +11,21 @@
 - [ ] Mind Map erstellen
 - [ ] Mind Map reduzieren
 - [ ] Reduktion begründen
+- [ ] Projektmanagement an der Mind Map erstellen (PBS/WBS)
 - [ ] Zielgruppe erweitern
 - [ ] genauere Steuerung
+- [ ] Durchdringung der Aufgabenstellung
+- [ ] Vision
+
+Spezifische Unterlagen für Spieleentwicklung:
+
+- [ ] World Guide
+- [ ] Style Guide
+- [ ] Production Artbook (Contentplanung)
+- [ ] Recherchebereich
+- [ ] GD/CD/TD
+- [ ] Projektmanagement
+- [ ] Dateiablage
 
 # Inhaltsverzeichnis
 
