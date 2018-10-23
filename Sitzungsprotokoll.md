@@ -147,3 +147,15 @@ _Trine erzählt ein Märchen – von drei Helden, gefangen in einem Körper, auf
 
 ## 23.10.2018
 
+### Vorlesung
+
+In der Vorlesung wurde 2 Arten von Pitches präsentiert:
+
+Pitch (IST)
+
+     * Ein Pitch, welches die Core Mechanik des Original Spiels preisgeben soll
+
+Pitch (SOLL)
+
+     * Ein Pitch, welches die Essenz des Original Spiels in einem Klon wiedergeben soll.
+
