@@ -10,4 +10,6 @@
 
 [Trine: Manual](https://steamcdn-a.akamaihd.net/steam/apps/35700/manuals/Trine_Manual_English_v103.pdf?t=1530781124)
 
-[MakingGames So funktioniert Desgindokumentation](http://www.makinggames.biz/entwicklung/so-funktioniert-designdokumentation-teil-1,2648.html)
+[MakingGames So funktioniert Desgindokumentation Teil 1](http://www.makinggames.biz/entwicklung/so-funktioniert-designdokumentation-teil-1,2648.html)
+
+[MakingGames So funktioniert Designdokumentation Teil 2](http://www.makinggames.biz/entwicklung/so-funktioniert-designdokumentation-teil-2,2651.html)
