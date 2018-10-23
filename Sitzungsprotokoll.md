@@ -131,9 +131,12 @@ Danach wurde die Zielgruppe nach Bartle erstellt.
 Für die detaillierte Spielanalyse haben wir uns gefragt ob wir die einfach Information aus Wiki übernehmen können, indem wir das Wiki verlinken oder es "abschreiben" sollen. 
 Wir haben uns dazu entschieden die Kerninformation runterzuschreiben und daraus die Featureliste zu erweitern, Mind Map dementsprechend anpassen falls nötig und tiefere Spielanalyse zu haben.
 
+***
+
+
 Nachdem das Wiki von Trine für die ausführliche Analyse verwendet wurde, haben wir ein Trine Manual gefunden was dieses Analyse nochmal ergänzt. Mit dieser ausführlichen Analyse haben wir dann die Featureliste erweitern bzw. ergänzt und unser Kim Charmie Schalenmodell nochmal bearbeitet, weil uns auffiel dass Hazard komplett fehlen. Und daraus konnten wir endlich die Begründungen verfassen, warum einzelne Punkte in den Bereichen liegen.
 
-Währenddessen wurde das Anfangsdesign einer Webseite schon erstellt, welche mit der unser Wiki-Seite verbinden ist und es kam zum Informationsaustausch zwischen unser Gruppe mit der Gruppe B
+Währenddessen wurde das Anfangsdesign einer Webseite schon erstellt, welche mit der unser Wiki-Seite verbinden ist und es kam zum Informationsaustausch zwischen unser Gruppe mit der Gruppe B.
 
 Schlussendlich wurde ein Pitch zu Trine verfasst
 
