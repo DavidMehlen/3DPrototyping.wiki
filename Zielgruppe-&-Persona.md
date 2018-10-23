@@ -8,6 +8,13 @@ Den Achsen "Acting", "Interacting" und "World" gaben wir 60%, da das Bestehen vo
 
 Die Restlichen 20% verteilten wir gleichmäßig auf "Players" aufgrund des lokalen Multiplayers und der daraus folgenden Interaktion mit den Spielern untereinander.
 
+Die Spieler, dessen Fokus auf Puzzle lösen bezieht, gehören zu unserer Zielgruppe. Zudem ist die Welt mit vielen Tools versehen, sodass Der Puzzlespieler wird die Möglichkeit verleiht seine Levels in vielen kreativen Weise zu meistern. Desweitern werden auch Spieler des Typs Explorers eingebunden, die mit den verschiedenen Tools die Level immer wieder neu und auf einer kreativen Weise angehen können.
+
+ Der Fokus des Spiels liegt nicht im Multiplayer, obwohl die Option auch angeboten wird. Die Spieler können miteinander agieren und verändern, damit das Gameplay-Erlebnis, aber darauf wird nicht viel Wert daraufgesetzt.
+
+ Schlussendlich können Leute sich austoben, wenn man Lust auf Gegner verkloppen hat, aber die Vielfalt und Abwechselung im Gameplay hält sich im Grenzen, sodass nur Leute angesprochen werden, die zu ihren alltäglichen Puzzle lösen eine kleine Abwechselung wollen.
+
+
 # Persona(s)
 
 ## Timothy Rine
