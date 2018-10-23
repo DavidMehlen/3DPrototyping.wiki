@@ -20,6 +20,18 @@ Da wir nur zwei Personen sind fallen Mehrheitsentscheidungen aus. Wir kennen uns
 
 Herr Stano ist die Ansprechperson der Gruppe und "Gruppenleiter", insofern man bei zwei Personen von einem Leiter sprechen kann. Er übernimmt die Präsentation der Gruppe nach Außen. Herr Mehlen hat das letzte Wort in allen Dingen Programmierung, und Herr Stano in Game Design und Gestaltung.
 
+**Nachtrag:** Nach einer Woche der Zusammenarbeit entscheiden wir uns für folgende Verantwortungsbereiche:
+
+* **Wiki pflegen & Korrekturlesen:** Marco Stano
+* **Dokumentation führen:** David Mehlen
+* **Website aufsetzen:** David Mehlen
+* **Website Design:** Marco Stano
+* **Programmierung des Klons:** David Mehlen
+* **Grafische Gestaltung/3D-Modelling:** Marco Stano
+* **Game Design:** Marco Stano
+
+Verantwortungsbereich heißt nicht, dass das jeweils andere Gruppenmitglied keine Mitarbeit in diesem Bereich leistet.
+
 # Stakeholder
 
 Stakeholder sind alle, denen etwas an der Entwicklung des Spiels liegt, also Angestellte, Investoren, Zulieferer, Communities, Kunden (und vielleicht die Regierung).
