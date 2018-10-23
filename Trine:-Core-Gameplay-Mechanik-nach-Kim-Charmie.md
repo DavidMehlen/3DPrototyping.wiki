@@ -35,6 +35,12 @@ Dies ist die Tagline von Trine. Aus ihr und den wichtigsten Punkten aus der [aus
 * Untote
 * Märchenerzählung/Erzähler
 
+## Was ist die USP?
+
+* Das Wechseln der 3 Charakteren
+
+
+
 # Begründung
 
 "Was kann man nicht rausnehmen, weil sonst das Spiel nicht mehr funktioniert?" - dies ist die Frage, die man sich bei der Definition der Core Mechanic stellen sollte. Trine ist ein 2,5D-Sidescroller. Wir haben nur "Sidescroller" als Core definiert, da der 2,5D-Aspekt sich einzig und allein auf die 3D-Assets bezieht. Die Spielebene ist 2D, auf technischer Ebene ist das Spiel also absolut in 2D umsetzbar. Das Genre ist Jump'n'Run - ohne Jump und/oder Run würde das Spiel ebenfalls nicht funktionieren. Die vollständig interaktive Physik und die darauf basierten Puzzles machen Trine jedoch erst zu Trine - interessanterweise ist das weder der USP (Unique Selling Point), noch zentraler Punkt des Marketings; dazu später mehr.
