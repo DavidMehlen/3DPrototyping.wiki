@@ -131,9 +131,13 @@ Danach wurde die Zielgruppe nach Bartle erstellt.
 Für die detaillierte Spielanalyse haben wir uns gefragt ob wir die einfach Information aus Wiki übernehmen können, indem wir das Wiki verlinken oder es "abschreiben" sollen. 
 Wir haben uns dazu entschieden die Kerninformation runterzuschreiben und daraus die Featureliste zu erweitern, Mind Map dementsprechend anpassen falls nötig und tiefere Spielanalyse zu haben.
 
-Die Core Gameplay Mechanik nach Kim Charmie definiert und begründet warum jeweilige Features in den jeweiligen Bereichen befinden.
+Nachdem das Wiki von Trine für die ausführliche Analyse verwendet wurde, haben wir ein Trine Manual gefunden was dieses Analyse nochmal ergänzt. Mit dieser ausführlichen Analyse haben wir dann die Featureliste erweitern bzw. ergänzt und unser Kim Charmie Schalenmodell nochmal bearbeitet, weil uns auffiel dass Hazard komplett fehlen. Und daraus konnten wir endlich die Begründungen verfassen, warum einzelne Punkte in den Bereichen liegen.
 
-Pitch geschrieben:
+Währenddessen wurde das Anfangsdesign einer Webseite schon erstellt, welche mit der unser Wiki-Seite verbinden ist und es kam zum Informationsaustausch zwischen unser Gruppe mit der Gruppe B
+
+Schlussendlich wurde ein Pitch zu Trine verfasst
+
+### Pitch geschrieben:
 
 _Trine erzählt ein Märchen – von drei Helden, gefangen in einem Körper, auf ihrer Quest ihr Königreich aus den Klauen der Untoten zu befreien, das Gleichgewicht von Gut und Böse wiederherzustellen und den Zauber zu brechen, der ihre Seelen miteinander verbindet. Um diese Quest zu erfüllen müsst ihr als Spieler alle drei Helden steuern und ihre unterschiedlichen Fähigkeiten dazu benutzen, nicht nur um Zombies mit purer Gewalt zu zerkloppen, sondern auch um mit Hirn die völlig physikbasierten Rätsel auf möglichst kreative Weise zu lösen. Schwingt ihr euch mit einem Enterhaken wie Spiderman über die Schlucht? Beschwört ihr eine Brücke mit eurer Magie oder türmt ihr so viele untote Leichen darin auf, bis ihr einfach drüberlaufen könnt? Jede Lösung ist legitim, sucht euch eure aus._
 
