@@ -4,9 +4,9 @@
 
 Die 200% des Bartle-Diagramms verteilten wir wie folgt:
 
-Den Achsen "Acting", "Interacting" und "World" gaben wir 80%, da das Bestehen von Herausforderungen, die die Welt dem Spieler stellt, den Hauptteil des Spiels ausmacht.
+Den Achsen "Acting" und "World" gaben wir 80%, da das Bestehen von Herausforderungen, die die Welt dem Spieler stellt, den Hauptteil des Spiels ausmacht.
 
-Die Restlichen 20% verteilten wir gleichmäßig auf "Players" aufgrund des lokalen Multiplayers und der daraus folgenden Interaktion mit den Spielern untereinander.
+Die Restlichen 20% verteilten wir gleichmäßig auf "Players" und  "Interacting" aufgrund des lokalen Multiplayers und der daraus folgenden Interaktion mit den Spielern untereinander.
 
 Die Spieler, dessen Fokus auf Puzzle lösen bezieht, gehören zu unserer Zielgruppe. Zudem ist die Welt mit vielen Tools versehen, sodass Der Puzzlespieler wird die Möglichkeit verleiht seine Levels in vielen kreativen Weise zu meistern. Desweitern werden auch Spieler des Typs Explorers eingebunden, die mit den verschiedenen Tools die Level immer wieder neu und auf einer kreativen Weise angehen können.
 
