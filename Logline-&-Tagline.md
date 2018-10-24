@@ -16,9 +16,9 @@ _The gameplay is based on fully interactive physics - each character's different
 
 ### Features
 
-* _Action and platforming in a fantasy fairytale world, featuring 15 breathtaking levels full of dangerous enemies, hazards, and physics-based puzzles_
-* _Local co-op with up to three players_
-* _Origin story for the three heroes – Amadeus the Wizard, Pontius the Knight, and Zoya the Thief, each with their own skills and unique abilities_
+* _Action and platforming in a fantasy fairytale world, featuring 15 breathtaking levels full of dangerous enemies, hazards, and physics-based puzzles._
+* _Local co-op with up to three players._
+* _Origin story for the three heroes – Amadeus the Wizard, Pontius the Knight, and Zoya the Thief, each with their own skills and unique abilities._
 * _Solve challenges and puzzles in many different ways by combining the characters' abilities, and come up with creative solutions never seen before!_
 
 **Quelle:** Offizielles Trine Enchanted Edition Press Kit.
