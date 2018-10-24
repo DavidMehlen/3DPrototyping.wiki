@@ -13,7 +13,7 @@
 - [x] Reduktion begründen
 - [x] Zielgruppe erweitern
 - [x] genauere Steuerung
-- [ ] Obiges Korrekturlesen
+- [ ] Obiges korrekturlesen
 
 **Aufgaben von heute**
 
