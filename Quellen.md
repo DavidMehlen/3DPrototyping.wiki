@@ -1,6 +1,8 @@
 **Wikis anderer Gruppen:**
 * [Gruppe B (CounterSpy)](https://github.com/PartyIngo/Prototyping/wiki)
 
+***
+
 **Making Games: So funktioniert Designdokumentation**
 * [Teil 1](http://www.makinggames.biz/entwicklung/so-funktioniert-designdokumentation-teil-1,2648.html)
 * [Teil 2](http://www.makinggames.biz/entwicklung/so-funktioniert-designdokumentation-teil-2,2651.html)
