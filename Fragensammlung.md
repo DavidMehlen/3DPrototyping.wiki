@@ -33,3 +33,5 @@ Für welche Plattform Zielgruppe entwickeln wir?
 Ist Cola vegan?
 
 Potentielles Icon Schild+Zauberstab+Steinschleuder?
+
+Screenshot aus dem original Spiel um Prototype Argumente zu begründen!
