@@ -56,4 +56,4 @@
 ## Woche 2
 
 * [Logline & Tagline](https://github.com/ChibiTaneki/3DPrototyping/wiki/Logline-&-Tagline)
-* [Namensgebung & Slogan](https://github.com/ChibiTaneki/3DPrototyping/wiki/Namensgebung-(Unternehmen-&-Spiel)-und-Slogan)
+* [Namensgebung & Slogan](https://github.com/ChibiTaneki/3DPrototyping/wiki/Namensgebung-&-Slogan)
