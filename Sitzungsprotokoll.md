@@ -177,6 +177,14 @@ Die Mind Map wird mithilfe von yEd erstellt und nachher ins Wiki eingetragen.
 
 ## 24.10.2018
 
+In der Gruppensitzung wurde unsere Feature Liste anhand von der Mind Map präsentiert. Dabei wurde uns hingewiesen, dass die Obstacles keine Unterklasse von Hazards sind. Sondern ein eigener Ast, der von Puzzle abgeleitet wird, ist. Desweitern müssen Punkte wie Action, 2.5D Sidescroller usw. (Genre) aus der Mind Map entfernt werden, weil Genres keine Features sind.
+
+Obstacles wurde in den einzelnen Teilen wie Moving, Stationary, Rotating und Pivoting untergebrochen. Jedoch der wichtigere Punkt, der in der Mind Map fehlt, sind die unterschiedlichen Puzzletypen. Die Unterteilung in Moving, Stationary, Rotating und Pivoting ist schön und gut, aber darunter kann man sich kein Puzzle vorstellen.
+
+Zielgruppe/Persona Analyse muss nochmal bearbeitet werden, da wir den Fehler begangen einen Persona erstellten ohne jedliche Begründung/Quellen, die unsere Aussagen nachweisen. Desweitern müssen wir die Plattform betrachten, für welche Trine entwickelt wurde und warum wir für eine gewisse Plattform entwickeln wollen.
+
+Erstellen unserer Vision
+
 ### Vision
 
 Unsere Absicht ist es, ein Spiel zu kreieren, welches unser Wachstum als Game Developer während der Entwicklung antreibt und danach im persönlichen Portfolio als Meilenstein dokumentiert. 
