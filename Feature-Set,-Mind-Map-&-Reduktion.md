@@ -153,7 +153,7 @@ Es existieren nur 3 bewegliche Hindernisse: "Moving Platform", "Elevator" und "C
 
 "Barrier" hat außerhalb von Verzögerung keine Funktion und wird daher gestrichen.
 
-## CO-OP
+## Co-op
 
 Co-op Play hat keine Bedeutung für unseren Prototypen und kann daher gestrichen werden.
 
