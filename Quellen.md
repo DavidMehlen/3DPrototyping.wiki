@@ -16,8 +16,8 @@
 [Trine Enchanted Edition: Press Kit](http://press.frozenbyte.com/sheet.php?p=trine_enchanted_edition)
 
 **Trine Taglines:**
-* PS3
-* PC CD (Steam)
+* [PS3](https://img00.deviantart.net/a283/i/2015/177/6/e/trine_ps3_by_chedonjohn-d8ytr4d.jpg)
+* [PC CD (Steam)](http://vgboxart.com/boxes/PC/36161-trine-full.jpg?t=1268661622)
 
 **Making Games: So funktioniert Designdokumentation**
 * [Teil 1](http://www.makinggames.biz/entwicklung/so-funktioniert-designdokumentation-teil-1,2648.html)
