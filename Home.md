@@ -20,8 +20,9 @@
 - [ ] Mind Map Rätseltypen
 - [ ] Zielgruppe Before/After
 - [ ] Zielgruppe Plattform Analyse
-- [ ] Persona herleiten
+- [ ] Persona herleiten (Polaritätsprofile)
 - [ ] Begründung warum wir kein Sinusmilieu benutzen
+- [ ] Bartle Modell nach Trine-Genre anpassen
 
 **bis 30.10.:**
 
