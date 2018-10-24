@@ -30,5 +30,3 @@ Der Unterschied zur Original Edition sind die Portierung auf die Trine 2 Engine,
 ![](https://imgur.com/auDo6UW.png)
 
 ![](https://imgur.com/jgfBU4o.png)
-
-![](https://imgur.com/BYR0MuC.png)
