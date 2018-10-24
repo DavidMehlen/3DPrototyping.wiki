@@ -12,12 +12,13 @@
 
 [Trine Enchanted Edition: Press Kit](http://press.frozenbyte.com/sheet.php?p=trine_enchanted_edition)
 
-Trine Taglines:
+**Trine Taglines:**
 * PS3
 * PC CD (Steam)
 
-Making Games: So funktioniert Designdokumentation
+**Making Games: So funktioniert Designdokumentation**
 * [Teil 1](http://www.makinggames.biz/entwicklung/so-funktioniert-designdokumentation-teil-1,2648.html)
 * [Teil 2](http://www.makinggames.biz/entwicklung/so-funktioniert-designdokumentation-teil-2,2651.html)
 
-[Wiki von Gruppe B (CounterSpy)](https://github.com/PartyIngo/Prototyping/wiki)
+**Wikis anderer Gruppen:**
+* [Gruppe B (CounterSpy)](https://github.com/PartyIngo/Prototyping/wiki)
