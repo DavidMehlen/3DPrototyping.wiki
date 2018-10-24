@@ -32,3 +32,4 @@ Für welche Plattform Zielgruppe entwickeln wir?
 
 Ist Cola vegan?
 
+Potentielles Icon Schild+Zauberstab+Steinschleuder?
