@@ -55,4 +55,4 @@
 
 ## Woche 2
 
-[Logline& Tagline](https://github.com/ChibiTaneki/3DPrototyping/wiki/Logline-&-Tagline)
+* [Logline& Tagline](https://github.com/ChibiTaneki/3DPrototyping/wiki/Logline-&-Tagline)
