@@ -4,7 +4,7 @@
 
 _Trine is a physics-based jump’n’run game that features three characters in a quest to save the fantasy kingdom from evil. To break the spell of Trine, the three heroes must find clever solutions to challenges presented by hazardous puzzles and threatening enemies. The gameplay is based on fully interactive physics – each character’s different abilities and tactics can be used to invent new ways to overcome obstacles and save the kingdom!_
 
-**Quelle:** Offizielles Trine Manual.
+**Quelle:** [Offizielles Trine Manual](https://steamcdn-a.akamaihd.net/steam/apps/35700/manuals/Trine_Manual_English_v103.pdf?t=1530781124).
 
 ## Tagline
 
@@ -21,7 +21,7 @@ _The gameplay is based on fully interactive physics - each character's different
 * _Origin story for the three heroes – Amadeus the Wizard, Pontius the Knight, and Zoya the Thief, each with their own skills and unique abilities._
 * _Solve challenges and puzzles in many different ways by combining the characters' abilities, and come up with creative solutions never seen before!_
 
-**Quelle:** Offizielles Trine Enchanted Edition Press Kit.
+**Quelle:** [Offizielles Trine "Enchanted Edition" Press Kit](http://press.frozenbyte.com/sheet.php?p=trine_enchanted_edition).
 
 Der Unterschied zur Original Edition sind die Portierung auf die Trine 2 Engine, Online Multiplayer und, dass sicher der Thief, während er seinen Bogen auflädt, bewegen kann. Ansonsten sind die Editionen identisch. Nichtsdestotrotz war dieses Press Kit die beste Quelle einer vollständigen Tagline. 
 
