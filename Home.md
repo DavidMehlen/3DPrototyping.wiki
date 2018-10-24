@@ -13,6 +13,7 @@
 - [x] Reduktion begründen
 - [x] Zielgruppe erweitern
 - [x] genauere Steuerung
+- [ ] Durchdringung der Aufgabenstellung
 - [ ] Obiges korrekturlesen
 
 **bis 30.10.:**
