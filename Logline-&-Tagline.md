@@ -27,8 +27,10 @@ _Trine Enchanted Edition has dazzling new visual effects, includes online multip
 
 Der Unterschied zur Original Edition sind die Portierung auf die Trine 2 Engine, Online Multiplayer und, dass sicher der Thief, während er seinen Bogen auflädt, bewegen kann. Ansonsten sind die Editionen identisch. Nichtsdestotrotz war dieses Press Kit die beste Quelle einer vollständigen Tagline. 
 
-Weitere Quellen waren:
+**Weitere Quellen waren:**
 
 ![](https://imgur.com/auDo6UW.png)
 
-![](https://imgur.com/jgfBU4o)
+![](https://imgur.com/jgfBU4o.png)
+
+![](https://imgur.com/BYR0MuC.png)
