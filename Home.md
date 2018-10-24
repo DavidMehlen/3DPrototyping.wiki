@@ -33,14 +33,6 @@
 - [ ] PBS/WBS erstellen
 - [ ] Zeitschätzung
 - [ ] Priorisierung
-- [ ] 
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
 
 # Inhaltsverzeichnis
 
