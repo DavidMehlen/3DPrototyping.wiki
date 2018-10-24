@@ -1,5 +1,29 @@
 ![](https://imgur.com/eCRBXFv.png)
 
+# Inhaltsverzeichnis
+
+* [Mitschrieb der Vorlesung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Mitschrieb-der-Vorlesung)
+* [Sitzungsprotokoll](https://github.com/ChibiTaneki/Project_Glom/wiki/Sitzungsprotokoll)
+* [Fragensammlung](https://github.com/ChibiTaneki/Project_Glom/wiki/Fragensammlung)
+* [Quellen](https://github.com/ChibiTaneki/Project_Glom/wiki/Quellen)
+
+## Woche 1
+
+* [Durchdringung der Aufgabenstellung](https://github.com/ChibiTaneki/3DPrototyping/wiki/_new)
+* [Trine: Erste Spielanalyse](https://github.com/ChibiTaneki/Project_Glom/wiki/Erste-Spielanalyse:-Trine)
+* [Trine: Ausführliche Spielanalyse](https://github.com/ChibiTaneki/Project_Glom/wiki/Ausf%C3%BChrliche-Spielanalyse:-Trine)
+* [Trine: Core Gameplay Mechanik nach Kim Charmie](https://github.com/ChibiTaneki/Project_Glom/wiki/Trine:-Core-Gameplay-Mechanik-nach-Kim-Charmie)
+* [Entscheidungskriterien für die Spielwahl](https://github.com/ChibiTaneki/Project_Glom/wiki/Entscheidungskriterien-f%C3%BCr-die-Spielwahl)
+* [Machbarkeit & Potenzialanalyse](https://github.com/ChibiTaneki/Project_Glom/wiki/Machbarkeit-&-Potenzialanalyse)
+* [Feature Set, Mind Map & Reduktion](https://github.com/ChibiTaneki/Project_Glom/wiki/Feature-Set,-Mind-Map-&-Reduktion)
+* [Entscheidungswege, Kompetenzen & Stakeholder](https://github.com/ChibiTaneki/Project_Glom/wiki/Entscheidungswege,-Kompetenzen-&-Stakeholder)
+* [Zielgruppe & Persona](https://github.com/ChibiTaneki/Project_Glom/wiki/Zielgruppe-&-Persona)
+
+## Woche 2
+
+* [Logline & Tagline](https://github.com/ChibiTaneki/3DPrototyping/wiki/Logline-&-Tagline)
+* [Namensgebung & Slogan](https://github.com/ChibiTaneki/3DPrototyping/wiki/Namensgebung-&-Slogan)
+
 # Task List
 
 - [x] Sitzungsprotokoll verfeinern
@@ -32,27 +56,3 @@
 - [ ] PBS/WBS erstellen
 - [ ] Zeitschätzung
 - [ ] Priorisierung
-
-# Inhaltsverzeichnis
-
-* [Mitschrieb der Vorlesung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Mitschrieb-der-Vorlesung)
-* [Sitzungsprotokoll](https://github.com/ChibiTaneki/Project_Glom/wiki/Sitzungsprotokoll)
-* [Fragensammlung](https://github.com/ChibiTaneki/Project_Glom/wiki/Fragensammlung)
-* [Quellen](https://github.com/ChibiTaneki/Project_Glom/wiki/Quellen)
-
-## Woche 1
-
-* [Durchdringung der Aufgabenstellung](https://github.com/ChibiTaneki/3DPrototyping/wiki/_new)
-* [Trine: Erste Spielanalyse](https://github.com/ChibiTaneki/Project_Glom/wiki/Erste-Spielanalyse:-Trine)
-* [Trine: Ausführliche Spielanalyse](https://github.com/ChibiTaneki/Project_Glom/wiki/Ausf%C3%BChrliche-Spielanalyse:-Trine)
-* [Trine: Core Gameplay Mechanik nach Kim Charmie](https://github.com/ChibiTaneki/Project_Glom/wiki/Trine:-Core-Gameplay-Mechanik-nach-Kim-Charmie)
-* [Entscheidungskriterien für die Spielwahl](https://github.com/ChibiTaneki/Project_Glom/wiki/Entscheidungskriterien-f%C3%BCr-die-Spielwahl)
-* [Machbarkeit & Potenzialanalyse](https://github.com/ChibiTaneki/Project_Glom/wiki/Machbarkeit-&-Potenzialanalyse)
-* [Feature Set, Mind Map & Reduktion](https://github.com/ChibiTaneki/Project_Glom/wiki/Feature-Set,-Mind-Map-&-Reduktion)
-* [Entscheidungswege, Kompetenzen & Stakeholder](https://github.com/ChibiTaneki/Project_Glom/wiki/Entscheidungswege,-Kompetenzen-&-Stakeholder)
-* [Zielgruppe & Persona](https://github.com/ChibiTaneki/Project_Glom/wiki/Zielgruppe-&-Persona)
-
-## Woche 2
-
-* [Logline & Tagline](https://github.com/ChibiTaneki/3DPrototyping/wiki/Logline-&-Tagline)
-* [Namensgebung & Slogan](https://github.com/ChibiTaneki/3DPrototyping/wiki/Namensgebung-&-Slogan)
