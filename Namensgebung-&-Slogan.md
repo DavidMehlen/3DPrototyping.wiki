@@ -1,4 +1,4 @@
-![](https://imgur.com/OvAMQp5.png)
+![](https://imgur.com/44KbZ3f.png)
 
 # Unser Team
 
