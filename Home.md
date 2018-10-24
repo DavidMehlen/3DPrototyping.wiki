@@ -26,28 +26,22 @@
 
 # Task List
 
-- [x] Sitzungsprotokoll verfeinern
-- [x] Core Gameplay Mechanik nach Kim Charmie definieren
-- [x] Wiki mit Gruppe B abgleichen
-- [x] Pitch vorbereiten
-- [x] ausführliche Spielanalyse
-- [x] Feature Set auflisten
-- [x] Mind Map erstellen
-- [x] Mind Map reduzieren
-- [x] Reduktion begründen
-- [x] Zielgruppe erweitern
-- [x] genauere Steuerung
-- [ ] Obiges korrekturlesen
-- [ ] Mind Map Updaten (Hazard / Obstacle / Genre rausnehmen [Attributbox])
-- [ ] Mind Map Abstraktion der Objekte
-- [ ] Mind Map Rätseltypen
+### David:
+
 - [ ] Zielgruppe Before/After
 - [ ] Zielgruppe Plattform Analyse
 - [ ] Persona herleiten (+ Polaritätsprofile)
 - [ ] Begründung warum wir kein Sinusmilieu benutzen
 - [ ] Bartle Modell nach Trine-Genre anpassen
 
-**bis 30.10.:**
+### Marco:
+
+- [ ] Obiges korrekturlesen
+- [ ] Mind Map Updaten (Hazard / Obstacle / Genre rausnehmen [Attributbox])
+- [ ] Mind Map Abstraktion der Objekte
+- [ ] Mind Map Rätseltypen
+
+### Offene Tasks bis 30.10.
 
 - [x] Artikel zu Designdokumentation lesen
 - [x] Erweiterung der Logline zur Tagline (original + eigene)
