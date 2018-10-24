@@ -15,7 +15,7 @@
 - [x] genauere Steuerung
 - [ ] Obiges korrekturlesen
 
-**Aufgaben von heute**
+**bis 30.10.:**
 
 - [ ] Artikel zu Designdokumentation lesen
 - [ ] Erweiterung der Logline zur Tagline
