@@ -36,7 +36,7 @@
 
 ### Marco:
 
-- [ ] Obiges korrekturlesen
+- [ ] Korrekturlesen
 - [ ] Mind Map Updaten (Hazard / Obstacle / Genre rausnehmen [Attributbox])
 - [ ] Mind Map Abstraktion der Objekte
 - [ ] Mind Map Rätseltypen
