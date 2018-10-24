@@ -10,11 +10,9 @@ _Trine is a physics-based jump’n’run game that features three characters in 
 
 ### Description
 
-_Trine Enchanted Edition is a new and improved version of the original Trine, remade using the Trine 2 engine. Trine is a beautiful fantasy action platformer with a fairytale-like atmosphere, following the journey of three heroes - a Wizard, a Knight and a Thief - in a quest to save the kingdom from evil._
+_Trine is a beautiful fantasy action platformer with a fairytale-like atmosphere, following the journey of three heroes - a Wizard, a Knight and a Thief - in a quest to save the kingdom from evil._
 
 _The gameplay is based on fully interactive physics - each character's different abilities and tactics can be used to invent new ways to battle an army of undead, overcome obstacles, and restore the balance of the world._
-
-_Trine Enchanted Edition has dazzling new visual effects, includes online multiplayer and mid-level saving, and has received a number of other gameplay updates and fixes. On PC and Mac, the Echanted Edition will include the original Trine._
 
 ### Features
 
