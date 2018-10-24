@@ -188,7 +188,9 @@ Zielgruppe/Persona Analyse muss nochmal bearbeitet werden, da wir den Fehler beg
 Die Erweiterung der Logline zur Tagline vom Original Trine wurde recherchiert und in der Wiki eingefügt. Bei der Tagline haben wir verschiedene Versionen gesehen. Eine Version kommt aus der Press-kit auf der offiziellen Frostbyte-Seite, eine PS3 Version und eine aus der CD PC (Steam) Version.
 
 Wir haben uns für ein  Teamname festgelegt und wir nennen uns **Team GG** und mit dem folgenden Slogan "**works>looks;**".
+
 Schlussendlich für die Namensgebung haben wir etliche Name für unser Klon wie Trinkety, Trinitoy, usw... 
+
 Jedoch haben wir uns für den temporären Namen "**Manikins**" festgesetzt.
 
 ***
