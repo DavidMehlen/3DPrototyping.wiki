@@ -1,8 +1,8 @@
-# Wikis anderer Gruppen
+### Wikis anderer Gruppen
 
 * [Gruppe B (CounterSpy)](https://github.com/PartyIngo/Prototyping/wiki)
 
-# Recherche: Allgemein
+### Recherche: Allgemein
 
 Making Games: So funktioniert Designdokumentation
 
@@ -13,7 +13,7 @@ Making Games: So funktioniert Designdokumentation
 
 [Unity vs. Unreal Engine vs. CryEngine](https://medium.com/@thinkwik/cryengine-vs-unreal-vs-unity-select-the-best-game-engine-eaca64c60e3e)
 
-# Recherche: Trine
+### Recherche: Trine
 
 [Trine: Game Walkthrough](https://gamefaqs.gamespot.com/pc/959287-trine/faqs/59643)
 
