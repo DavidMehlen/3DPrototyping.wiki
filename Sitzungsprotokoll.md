@@ -175,4 +175,8 @@ Der Artikel zur Zielgruppe wurde ergänzt, aber wir uns entschieden, dass wir da
 Die Mind Map wird mithilfe von yEd erstellt und nachher ins Wiki eingetragen. 
  
 
+## 24.10.2018
 
+### Vision
+
+Unsere Absicht ist es, ein Spiel zu kreieren, welches unser Wachstum als Game Developer während der Entwicklung antreibt und danach im persönlichen Portfolio als Meilenstein dokumentiert. 
