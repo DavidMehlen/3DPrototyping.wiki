@@ -25,7 +25,7 @@
 **bis 30.10.:**
 
 - [ ] Artikel zu Designdokumentation lesen
-- [ ] Erweiterung der Logline zur Tagline
+- [ ] Erweiterung der Logline zur Tagline (original + eigene)
 - [ ] Name (Unternehmen und unser Spiel) und Slogan
 - [ ] Vision - Ziele (auch persönliche) und Maßnahmen
 - [ ] PBS/WBS erstellen
