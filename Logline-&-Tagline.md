@@ -18,9 +18,9 @@ _Trine Enchanted Edition has dazzling new visual effects, includes online multip
 
 ### Features
 
-_Action and platforming in a fantasy fairytale world, featuring 15 breathtaking levels full of dangerous enemies, hazards, and physics-based puzzles_
-_Online and local co-op with up to three players_
-_Origin story for the three heroes – Amadeus the Wizard, Pontius the Knight, and Zoya the Thief, each with their own skills and unique abilities_
-_Solve challenges and puzzles in many different ways by combining the characters' abilities, and come up with creative solutions never seen before!_
+* _Action and platforming in a fantasy fairytale world, featuring 15 breathtaking levels full of dangerous enemies, hazards, and physics-based puzzles_
+* _Online and local co-op with up to three players_
+* _Origin story for the three heroes – Amadeus the Wizard, Pontius the Knight, and Zoya the Thief, each with their own skills and unique abilities_
+* _Solve challenges and puzzles in many different ways by combining the characters' abilities, and come up with creative solutions never seen before!_
 
 Quelle: Offizielles Trine Enchanted Edition Press Kit.
