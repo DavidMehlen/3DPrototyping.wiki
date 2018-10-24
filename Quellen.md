@@ -14,4 +14,6 @@
 
 [MakingGames So funktioniert Designdokumentation Teil 2](http://www.makinggames.biz/entwicklung/so-funktioniert-designdokumentation-teil-2,2651.html)
 
-[B-Ware  (CounterSpy)](https://github.com/PartyIngo/Prototyping/wiki)
+[Wiki von Gruppe B (CounterSpy)](https://github.com/PartyIngo/Prototyping/wiki)
+
+[Trine Enchanted Edition: Press Kit](http://press.frozenbyte.com/sheet.php?p=trine_enchanted_edition)
