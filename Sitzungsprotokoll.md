@@ -183,6 +183,14 @@ Obstacles wurde in den einzelnen Teilen wie Moving, Stationary, Rotating und Piv
 
 Zielgruppe/Persona Analyse muss nochmal bearbeitet werden, da wir den Fehler begangen einen Persona erstellten ohne jedliche Begründung/Quellen, die unsere Aussagen nachweisen. Desweitern müssen wir die Plattform betrachten, für welche Trine entwickelt wurde und warum wir für eine gewisse Plattform entwickeln wollen.
 
+***
+
+Die Erweiterung der Logline zur Tagline vom Original Trine wurde recherchiert und in der Wiki eingefügt. Bei der Tagline haben wir verschiedene Versionen gesehen. Eine Version kommt aus der Press-kit auf der offiziellen Frostbyte-Seite, eine PS3 Version und eine aus der CD PC (Steam) Version.
+
+Wir haben uns für ein  Teamname festgelegt und wir nennen uns **Team GG** und mit dem folgenden Slogan "**works>looks;**".
+
+***
+
 Erstellen unserer Vision
 
 ### Vision
