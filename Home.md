@@ -18,11 +18,9 @@
 - [ ] Mind Map Updaten (Hazard / Obstacle)
 - [ ] Mind Map Abstraktion der Objekte
 - [ ] Mind Map Rätseltypen
-- [ ] Tiefen Analyse von ein paar Rätseltypen
 - [ ] Zielgruppe Before/After
 - [ ] Zielgruppe Plattform Analyse
 - [ ] Persona herleiten
-
 
 **bis 30.10.:**
 
