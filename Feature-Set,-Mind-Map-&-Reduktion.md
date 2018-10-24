@@ -133,3 +133,40 @@ Unterwasserzonen sind für physikbasierte Puzzles eher uninteressant und sind f�
 
 "Lookout Post" und "Fire Pit" sind Locations für Enemies; sie sind ohne Enemies folglich obsolet. "Stakes" sind "Spikes" aus Holz, haben also ebenfalls keine Daseinsberechtigung. Die Timing-Funktion der "Pendulum Blades" wird durch vertikal platzierte "Flamethrower" abgedeckt, "Pendulum Blades" können hiermit ebenfalls gestrichen werden. "Trapdoors" klingen im ersten Moment interessant, werden im Spiel jedoch nur dazu benutzt, um plötzlich Spikeballs auf den Spieler regnen zu lassen - werden gestrichen. "Spikes" erfüllen zwar dieselbe Funktion wie "Lava", jedoch können diese auch an Wänden befestigt werden und bestrafen weniger stark. "Spikeballs" haben die einzigartige Funktion, dass sie gleichzeitig Hazards und Use Items sind.
 
+## Obstacles
+
+Hindernisse sind Hauptbestandteil der physikbasierten Puzzles. Hier versuchen wir, nur dort zu streichen, wo wir direkte Redundanzen erkennen.
+
+**Moving**
+
+Es existieren nur 3 bewegliche Hindernisse: "Moving Platform", "Elevator" und "Chariot". Die Funktion des "Chariot" kann auch durch eine "Moving Platform" realisiert werden, wir streichen ihn also für diesen Prototypen.
+
+**Pivoting**
+
+"Drawbridge" dient als Eingang zu Dungeons. Wir haben keine Dungeons, sie wird somit gestrichen.
+
+**Rotating**
+
+"Cog", "Drum" und "Bucket Wheels" erfüllen ohne "Water" die selbe Funktion, daher streichen wir "Drum" und "Bucket Wheel".
+
+**Stationary**
+
+"Barrier" hat außerhalb von Verzögerung keine Funktion und wird daher gestrichen.
+
+## CO-OP
+
+Co-op Play hat keine Bedeutung für unseren Prototypen und kann daher gestrichen werden.
+
+## Items
+
+Ohne Items, die gefunden und ausgerüstet werden können, erfüllen "Chests" keine Funktion und können entfernt werden. "Energy" ist als Sekundäre Ressource nicht notwendig, um die Essenz des Spiels einzufangen. "Artefakte" sind Items aus dem Plot und werden, da der Plot nicht direkt übernommen wird, nicht mehr benötigt. "Secrets/Inventory Items" verbessern nur die Statistiken der Charaktere, beispielsweise ihre Fähigkeiten (meist kämpferischer Natur) oder ihr Ressourcenmanagement. Beides ist für den Prototypen nicht unmittelbar wichtig und wird daher gestrichen.
+
+## User Interface
+
+Der "Energie"-Balken wird nicht mehr benötigt, da wir ohne Sekundäre Ressource auskommen. "Tote Charaktere dunkel" wird ebenfalls nicht mehr benötigt, da wir keine einzelnen Charaktertode in den Prototypen einbauen.
+
+# Reduzierte Mind Map
+
+Die wegreduzierten Features sind grau unterlegt.
+
+![](https://imgur.com/Aqas7Yk.png)
