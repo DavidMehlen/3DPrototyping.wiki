@@ -4,7 +4,7 @@
 
 _Trine is a physics-based jump’n’run game that features three characters in a quest to save the fantasy kingdom from evil. To break the spell of Trine, the three heroes must find clever solutions to challenges presented by hazardous puzzles and threatening enemies. The gameplay is based on fully interactive physics – each character’s different abilities and tactics can be used to invent new ways to overcome obstacles and save the kingdom!_
 
-Quelle: Offizielles Trine Manual.
+**Quelle:** Offizielles Trine Manual.
 
 ## Tagline
 
@@ -23,4 +23,4 @@ _Trine Enchanted Edition has dazzling new visual effects, includes online multip
 * _Origin story for the three heroes – Amadeus the Wizard, Pontius the Knight, and Zoya the Thief, each with their own skills and unique abilities_
 * _Solve challenges and puzzles in many different ways by combining the characters' abilities, and come up with creative solutions never seen before!_
 
-Quelle: Offizielles Trine Enchanted Edition Press Kit.
+**Quelle:** Offizielles Trine Enchanted Edition Press Kit.
