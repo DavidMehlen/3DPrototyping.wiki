@@ -21,6 +21,7 @@
 - [ ] Zielgruppe Before/After
 - [ ] Zielgruppe Plattform Analyse
 - [ ] Persona herleiten
+- [ ] Begründung warum wir kein Sinusmilieu benutzen
 
 **bis 30.10.:**
 
