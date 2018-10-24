@@ -13,7 +13,6 @@
 - [x] Reduktion begründen
 - [x] Zielgruppe erweitern
 - [x] genauere Steuerung
-- [ ] Durchdringung der Aufgabenstellung
 - [ ] Obiges korrekturlesen
 - [ ] Mind Map Updaten (Hazard / Obstacle / Genre rausnehmen [Attributbox])
 - [ ] Mind Map Abstraktion der Objekte
