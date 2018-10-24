@@ -25,3 +25,5 @@ Website selbst schreiben oder Template benutzen?
 Fühlt sich das Papier-Prototyp nach Trine an?
 
 Wie kriegen wir dieses "Märchengefühl" mit unserem niedrigen gestalterischen Niveau hin?
+
+Brauchen wir in der Mind Map Querverbindung zwischen den Punkten?
