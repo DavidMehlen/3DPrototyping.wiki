@@ -9,10 +9,11 @@
 - [x] ausführliche Spielanalyse
 - [x] Feature Set auflisten
 - [x] Mind Map erstellen
-- [ ] Mind Map reduzieren
-- [ ] Reduktion begründen
+- [x] Mind Map reduzieren
+- [x] Reduktion begründen
 - [x] Zielgruppe erweitern
 - [x] genauere Steuerung
+- [ ] Obiges Korrekturlesen
 
 **Aufgaben von heute**
 
@@ -31,9 +32,7 @@
 * [Fragensammlung](https://github.com/ChibiTaneki/Project_Glom/wiki/Fragensammlung)
 * [Quellen](https://github.com/ChibiTaneki/Project_Glom/wiki/Quellen)
 
-## Pre-Production
-
-### Woche 1
+## Woche 1
 
 * [Trine: Erste Spielanalyse](https://github.com/ChibiTaneki/Project_Glom/wiki/Erste-Spielanalyse:-Trine)
 * [Trine: Ausführliche Spielanalyse](https://github.com/ChibiTaneki/Project_Glom/wiki/Ausf%C3%BChrliche-Spielanalyse:-Trine)
@@ -44,6 +43,6 @@
 * [Entscheidungswege, Kompetenzen & Stakeholder](https://github.com/ChibiTaneki/Project_Glom/wiki/Entscheidungswege,-Kompetenzen-&-Stakeholder)
 * [Zielgruppe & Persona](https://github.com/ChibiTaneki/Project_Glom/wiki/Zielgruppe-&-Persona)
 
-### Woche 2
+## Woche 2
 
 
