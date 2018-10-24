@@ -1,4 +1,4 @@
-# Feature Set:
+# Feature-Set:
 
 * Game World
 * interaktive Physik
@@ -59,7 +59,7 @@
   - Spikeball (frei und angekettet)
   - Torch
 
-# Mind Map
+# Mind-Map
 
 ![](https://imgur.com/u0RQHFY.png)
 
@@ -165,7 +165,7 @@ Ohne Items, die gefunden und ausgerüstet werden können, erfüllen "Chests" kei
 
 Der "Energie"-Balken wird nicht mehr benötigt, da wir ohne Sekundäre Ressource auskommen. "Tote Charaktere dunkel" wird ebenfalls nicht mehr benötigt, da wir keine einzelnen Charaktertode in den Prototypen einbauen.
 
-# Reduzierte Mind Map
+# Reduzierte Mind-Map
 
 Die wegreduzierten Features sind grau unterlegt.
 
