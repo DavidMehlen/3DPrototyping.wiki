@@ -37,13 +37,11 @@
 ### Marco:
 
 - [ ] Korrekturlesen
-- [ ] Mind Map Updaten (Hazard / Obstacle / Genre rausnehmen [Attributbox])
-- [ ] Mind Map Abstraktion der Objekte
-- [ ] Mind Map Rätseltypen
+- [ ] Wiki vereinheitlichen
 
 ### Offene Tasks bis 30.10.
 
-- [x] Artikel zu Designdokumentation lesen
+- [ ] Artikel zu Designdokumentation lesen
 - [x] Erweiterung der Logline zur Tagline (original + eigene)
 - [x] Name (Unternehmen und unser Spiel) und Slogan
 - [x] Vision - Ziele (auch persönliche) und Maßnahmen
