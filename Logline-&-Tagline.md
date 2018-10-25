@@ -41,6 +41,6 @@ _"Manikins" ist ein physikbasiertes Jump'n'Run Spiel. Drei Charaktere, auf magis
 
 _"Manikins" ist ein physikbasiertes Jump'n'Run Spiel. Drei Charaktere, auf magische Weise miteinander verbunden, kämpfen sich durch ihr verzaubertes Köngreich, um ein für alle mal klarzustellen, wer der Stärkste, Schnellste und Schlaueste von ihnen ist._
 
-_Finde kreative Lösungen für die vollständig physikbasierten Puzzles, indem du die einzigartigen Fähigkeiten der drei Helden miteinander kombinierst. Zertrümmere deine Hindernisse mit der Bärenstärke Toms, dem Ritter. Schwinge dich über Schluchten mit dem Enterhaken von Tammy, der Räuberin, oder Baue eine Brücke mit der Magie von Tim, dem Zauberer. _
+_Finde kreative Lösungen für die vollständig physikbasierten Puzzles, indem du die einzigartigen Fähigkeiten der drei Helden miteinander kombinierst. Zertrümmere deine Hindernisse mit der Bärenstärke Toms, dem Ritter. Schwinge dich über Schluchten mit dem Enterhaken von Tammy, der Räuberin, oder Baue eine Brücke mit der Magie von Tim, dem Zauberer._
 
 _Nur gemeinsam können sie die Gefahren des Königreiches überwinden und den verschollenen Schatz finden - nur dieser Schatz kann den Zauber brechen, der ihre Seelen in einem Körper verbindet._
