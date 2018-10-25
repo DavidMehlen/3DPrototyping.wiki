@@ -215,3 +215,8 @@ Unsere Absicht ist es, ein Spiel zu kreieren, welches unser Wachstum als Game De
 * keine Skrupel vor Fehlern, aktiv bohren und herausfordern
 * Modulhandbuch nicht außer Acht lassen
 
+## 25.10.2018
+
+Mind Map wurde nach den gestrigen Feedback geupdatet.
+* Obstacles von Hazards trennen und an Puzzle anbinden
+* Genre: 2.5D Sidescrollers, Action, Puzzle, Adventure, Jump'n'Run entfernt
