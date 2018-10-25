@@ -224,4 +224,7 @@ Mind Map wurde nach den gestrigen Feedback geupdatet.
 
 Pick-up Health müssen im Spiel bleiben, ohne dieses Item haben wir ein Hardcore Puzzle Game, wo jeder Treffer von einer Falle zum Instant-Tod führt. Trine ist aber kein Hardcore-Puzzle Spiel, sondern ein Spiel, in welches der Spieler entspannt durch das Spiel spielt
 
-Erstellung der PBS
+### Erstellung der PBS
+
+Unserer PBS wird sofort aus unserer reduzierten upgedaten Mind Map hergeleitet. (Genres verfallen schon in unserer reduzierten Mind Map, aber Genre hat in der PBS allgemein nichts zu suchen, da Genre keine Arbeit verlangen)
+
