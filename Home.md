@@ -38,6 +38,7 @@
 ### Marco:
 
 - [ ] Korrekturlesen
+- [ ] WBS vervollständigen
 - [ ] Wiki vereinheitlichen
 
 ### Offene Tasks bis 30.10.
