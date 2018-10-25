@@ -228,3 +228,11 @@ Pick-up Health müssen im Spiel bleiben, ohne dieses Item haben wir ein Hardcore
 
 Unserer PBS wird sofort aus unserer reduzierten upgedaten Mind Map hergeleitet. (Genres verfallen schon in unserer reduzierten Mind Map, aber Genre hat in der PBS allgemein nichts zu suchen, da Genre keine Arbeit verlangen)
 
+### Erstellung der WBS 
+
+**WBS Legende**
+ 
+* **Rote --> Must**
+* **Gelb --> Should**
+* **Grün --> Could**
+* **Grau --> Wont**
