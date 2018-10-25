@@ -2,7 +2,7 @@ Unsere Absicht ist es, ein Spiel zu kreieren, welches unser Wachstum als Game De
 
 ### Ziele
 
-#### Persönliche
+#### Persönlich
 
 * Gute Programmierkenntnisse in einer 3D-Engine erlangen, Routine aufbauen
 * Grundkenntnisse in 3D-Modelling erlangen
