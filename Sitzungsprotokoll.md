@@ -220,3 +220,8 @@ Unsere Absicht ist es, ein Spiel zu kreieren, welches unser Wachstum als Game De
 Mind Map wurde nach den gestrigen Feedback geupdatet.
 * Obstacles von Hazards trennen und an Puzzle anbinden
 * Genre: 2.5D Sidescrollers, Action, Puzzle, Adventure, Jump'n'Run entfernt
+* Objekte werden die Blöcke in Gewicht umgeändert, somit werden die Holz und Stein in Gewichtstypen unterteilt. Somit ist jedes Objekt (außer Schlüssel) mit den Eigenschaften Gewichtstypen, Größen und (nicht-)gekettet gekennzeichnet werden.
+
+Pick-up Health müssen im Spiel bleiben, ohne dieses Item haben wir ein Hardcore Puzzle Game, wo jeder Treffer von einer Falle zum Instant-Tod führt. Trine ist aber kein Hardcore-Puzzle Spiel, sondern ein Spiel, in welches der Spieler entspannt durch das Spiel spielt
+
+Erstellung der PBS
