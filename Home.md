@@ -29,7 +29,6 @@
 
 ### David:
 
-- [ ] Zielgruppe Before/After
 - [ ] Zielgruppe Plattform Analyse
 - [ ] Persona herleiten (+ Polaritätsprofile)
 - [ ] Begründung warum wir kein Sinusmilieu benutzen
@@ -38,6 +37,7 @@
 ### Marco:
 
 - [ ] Korrekturlesen
+- [ ] Bartle Model After
 - [ ] WBS vervollständigen
 - [ ] Wiki vereinheitlichen
 
