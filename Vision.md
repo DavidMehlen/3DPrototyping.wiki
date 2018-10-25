@@ -21,6 +21,5 @@ Unsere Absicht ist es, ein Spiel zu kreieren, welches unser Wachstum als Game De
 * Crashkurse in 3D-Modelling-Programmen besuchen
 * keine Skrupel vor Fehlern, aktiv bohren und herausfordern
 * Modulhandbuch nicht außer Acht lassen
-
 * herausfinden, was für eine Märchennarrative notwendig ist und das umsetzen
 * Settingwechsel gut begründen
