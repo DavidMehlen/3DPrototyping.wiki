@@ -35,3 +35,5 @@ Ist Cola vegan?
 Potentielles Icon Schild+Zauberstab+Steinschleuder?
 
 Screenshot aus dem original Spiel um Prototype Argumente zu begründen!
+
+Wie checkt man die geometrischen Formen des Wizards ab bevor die spawnen(Left click)?
