@@ -248,8 +248,15 @@ zerstört.
 * Unter Objects(use items) kam der neue Oberbegriff Tragbare Objekte dazu, weil die folgende Punkte tragbar sind:
    * Kugelförmiger Schlüssel
    * Gewicht
-*Einfügen vom Oberpunkt Plattform, ein wichtiger Punkt, den man bei einem Jump'n'Run Spiel vergessen haben
+* Einfügen vom Oberpunkt Plattform, ein wichtiger Punkt, den man bei einem Jump'n'Run Spiel vergessen haben
   * Stationäre  (feste Plattformen)
   * An Drehgelenk (sich drehende Bretter)
   * An Kette (Die Plattformen werden an Ketten aufgehängt und können nach der Physik schaukeln)
-
+* Trigger sind Parts eines Puzzles, die das Hindernis Door öffnen
+  * Switch 
+  * Lever
+  * Button
+  * Keyhole
+*Door sind entfernbare Hindernisse, nachdem der Spieler einen Trigger auslöst oder ein Pendel / Objekt mit genug Masse die Stone Wall zerstört.
+  * Stone
+  * Steel
