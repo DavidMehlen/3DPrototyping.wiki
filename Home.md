@@ -41,6 +41,7 @@
 - [ ] Korrekturlesen
 - [ ] Bartle Modell "Manikins"
 - [x] WBS vervollständigen
+- [ ] WBS aktualisieren
 - [ ] Wiki vereinheitlichen (DDD?)
 
 ### Offene Tasks bis 30.10.
