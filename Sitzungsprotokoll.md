@@ -245,4 +245,11 @@ Während der Entwicklung der WBS ist uns aufgefällt, dass bei uns noch ein paar
 * Flamethrower erweitert, da das Gerät Flamethrower und das Projectile vom Flamethrower unterschiedliche Funktionen haben.
    * Flamethrower Projectile müssen spawnen, Schaden bei Collision zufügen und dementsprechend sich irgendwann selbst
 zerstört.
+* Unter Objects(use items) kam der neue Oberbegriff Tragbare Objekte dazu, weil die folgende Punkte tragbar sind:
+   * Kugelförmiger Schlüssel
+   * Gewicht
+*Einfügen vom Oberpunkt Plattform, ein wichtiger Punkt, den man bei einem Jump'n'Run Spiel vergessen haben
+  * Stationäre  (feste Plattformen)
+  * An Drehgelenk (sich drehende Bretter)
+  * An Kette (Die Plattformen werden an Ketten aufgehängt und können nach der Physik schaukeln)
 
