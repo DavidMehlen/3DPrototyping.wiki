@@ -260,3 +260,6 @@ zerstört.
 *Door sind entfernbare Hindernisse, nachdem der Spieler einen Trigger auslöst oder ein Pendel / Objekt mit genug Masse die Stone Wall zerstört.
   * Stone
   * Steel
+* Bei Menus kommt ein zusätzlicher Unterpunkt Game Over dazu
+  * zum Hauptmenu (Vom Game Over screen wieder zum Hauptmenu)
+  * zum letzten Checkpoint (Vom Game Over screen zum letzten Checkpoint)
