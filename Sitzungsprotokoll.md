@@ -240,3 +240,9 @@ Unserer PBS wird sofort aus unserer reduzierten upgedaten Mind Map hergeleitet. 
 ## 26.10.2018
 
 Während der Entwicklung der WBS ist uns aufgefällt, dass bei uns noch ein paar Elemente/Features gefehlt. Diese Feature wurden im WBS hinzugefügt und wurde dementsprechend sofort nach WBS erweitert.
+
+* Enviroment wurde eingeführt, diese umfasst das Design der Game World (Skybox / 3D-Umgebung)
+* Flamethrower erweitert, da das Gerät Flamethrower und das Projectile vom Flamethrower unterschiedliche Funktionen haben.
+   * Flamethrower Projectile müssen spawnen, Schaden bei Collision zufügen und dementsprechend sich irgendwann selbst
+zerstört.
+
