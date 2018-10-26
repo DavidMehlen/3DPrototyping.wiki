@@ -44,6 +44,7 @@
 ### Offene Tasks bis 30.10.
 
 - [ ] Artikel zu Designdokumentation lesen
+- [ ] Review Slogan/Name etc
 - [x] Erweiterung der Logline zur Tagline (original + eigene)
 - [x] Name (Unternehmen und unser Spiel) und Slogan
 - [x] Vision - Ziele (auch persönliche) und Maßnahmen
