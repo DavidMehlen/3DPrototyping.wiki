@@ -39,3 +39,7 @@ Screenshot aus dem original Spiel um Prototype Argumente zu begründen!
 Wie checkt man die geometrischen Formen des Wizards ab bevor die spawnen(Left click)?
 
 Ist Unity's Toon Shader für uns nützlich?
+
+Hat Unity einen Animation Manager?
+
+Wie implementiert man den Animation Manager + wie funktioniert es in Unity?
