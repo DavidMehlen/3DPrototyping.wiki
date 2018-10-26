@@ -41,17 +41,19 @@
 - [ ] Korrekturlesen
 - [ ] Bartle Modell "Manikins"
 - [x] WBS vervollständigen
-- [ ] WBS aktualisieren
+- [x] WBS aktualisieren
+- [ ] Priorisierung mit Begründung einpflegen
 - [ ] Wiki vereinheitlichen (DDD?)
+- [ ] Sitzungsprotokoll
 
 ### Offene Tasks bis 30.10.
 
 - [ ] Artikel zu Designdokumentation lesen
 - [ ] Review Slogan/Name etc
-- [ ] Review Prototyp
+- [ ] Review Paper Prototype
 - [x] Erweiterung der Logline zur Tagline (original + eigene)
 - [x] Name (Unternehmen und unser Spiel) und Slogan
 - [x] Vision - Ziele (auch persönliche) und Maßnahmen
 - [x] PBS/WBS erstellen
-- [ ] Zeitschätzung
-- [ ] Priorisierung
+- [x] Zeitschätzung
+- [x] Priorisierung
