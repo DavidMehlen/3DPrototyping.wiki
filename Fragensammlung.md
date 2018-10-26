@@ -43,3 +43,9 @@ Ist Unity's Toon Shader für uns nützlich?
 Hat Unity einen Animation Manager?
 
 Wie implementiert man den Animation Manager + wie funktioniert es in Unity?
+
+Müssen wir unsere eigene Physikengine schreiben?
+
+Können wir Unitys Physikengine nutzen?
+
+Können wir die Unity Physikengine ausbauen?
