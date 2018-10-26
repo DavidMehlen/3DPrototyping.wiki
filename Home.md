@@ -29,17 +29,19 @@
 
 ### David:
 
+- [ ] Website aufsetzen
+- [ ] in Unity einarbeiten
+
+### Marco:
+
 - [ ] Zielgruppe Plattform Analyse
 - [ ] Persona herleiten (+ Polaritätsprofile)
 - [ ] Begründung warum wir kein Sinusmilieu benutzen
 - [ ] Bartle Modell nach Trine-Genre anpassen
-
-### Marco:
-
 - [ ] Korrekturlesen
-- [ ] Bartle Model After
-- [ ] WBS vervollständigen
-- [ ] Wiki vereinheitlichen
+- [ ] Bartle Modell "Manikins"
+- [x] WBS vervollständigen
+- [ ] Wiki vereinheitlichen (DDD?)
 
 ### Offene Tasks bis 30.10.
 
@@ -49,6 +51,6 @@
 - [x] Erweiterung der Logline zur Tagline (original + eigene)
 - [x] Name (Unternehmen und unser Spiel) und Slogan
 - [x] Vision - Ziele (auch persönliche) und Maßnahmen
-- [ ] PBS/WBS erstellen
+- [x] PBS/WBS erstellen
 - [ ] Zeitschätzung
 - [ ] Priorisierung
