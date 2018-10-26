@@ -38,4 +38,4 @@ Screenshot aus dem original Spiel um Prototype Argumente zu begründen!
 
 Wie checkt man die geometrischen Formen des Wizards ab bevor die spawnen(Left click)?
 
-ISt Unity's Toon Shader für uns nützlich?
+Ist Unity's Toon Shader für uns nützlich?
