@@ -8,4 +8,5 @@ Aus der [Feature Set Mind Map](https://github.com/ChibiTaneki/3DPrototyping/wiki
 
 Aus der PBS entwickelten wir durch Erarbeitung der Einzeltasks die WBS. Während der Entwicklung fielen uns Unstimmigkeiten und fehlende Features auf, die wir nachtrugen.
 
-![](https://imgur.com/0B2cC3z.png)
+![](https://imgur.com/jYMvJay.png)
+![](https://imgur.com/09qTwQ2.png)
