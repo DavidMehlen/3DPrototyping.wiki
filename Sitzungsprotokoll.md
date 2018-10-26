@@ -236,3 +236,7 @@ Unserer PBS wird sofort aus unserer reduzierten upgedaten Mind Map hergeleitet. 
 * **Gelb --> Should**
 * **Grün --> Could**
 * **Grau --> Wont**
+
+## 26.10.2018
+
+Während der Entwicklung der WBS ist uns aufgefällt, dass bei uns noch ein paar Elemente/Features gefehlt. Diese Feature wurden im WBS hinzugefügt und wurde dementsprechend sofort nach WBS erweitert.
