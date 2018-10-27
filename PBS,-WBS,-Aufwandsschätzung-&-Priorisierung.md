@@ -22,6 +22,8 @@ https://docs.google.com/spreadsheets/d/1dsO7YIBaL0YBeEDNQHbA4y_45nnQga7XHDtebmQH
 
 Bei der Priorisierung sind wir mit den Features und Tasks sehr hart ins Gericht gegangen. Wir versuchten aktiv, "_Must_" und "_Should_" möglichst klein zu halten: Waren wir uns bei einer Priorisierung nicht einig, entschieden wir uns prinzipiell für die niedrigere Priorität.
 
+Die Priorität eines Features selbst leitet sich aus der höchsten Priorität eines Tasks des Features direkt ab. Aus Gründen der Übersichtlichkeit haben wir die Feature-Knoten nicht eingefärbt.
+
 ### Legende:
 
 * **Must:** Rot
