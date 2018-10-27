@@ -25,8 +25,11 @@ Bei der Priorisierung sind wir mit den Features und Tasks sehr hart ins Gericht 
 ### Legende:
 
 **Must:** Rot
+
 **Should:** Gelb
+
 **Could:** Grün
+
 **Won't:** Grau
 
 ![](https://imgur.com/4JBER5U.png)
