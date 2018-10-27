@@ -11,3 +11,7 @@ Aus der PBS entwickelten wir durch Erarbeitung der Einzeltasks die WBS. Während
 ![](https://imgur.com/49m5Jaf.png)
 
 # Aufwandsschätzung
+
+# Priorisierung nach MoSCoW
+
+![](https://imgur.com/4JBER5U.png)
