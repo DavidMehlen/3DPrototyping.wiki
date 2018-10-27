@@ -12,6 +12,8 @@ Aus der PBS entwickelten wir durch Erarbeitung der Einzeltasks die WBS. Während
 
 # Aufwandsschätzung
 
-# Priorisierung nach MoSCoW
+https://docs.google.com/spreadsheets/d/1dsO7YIBaL0YBeEDNQHbA4y_45nnQga7XHDtebmQHJHI/edit?usp=sharing
+
+# Priorisierung nach "MoSCoW"
 
 ![](https://imgur.com/4JBER5U.png)
