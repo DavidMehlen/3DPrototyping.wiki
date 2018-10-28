@@ -1,6 +1,6 @@
 # Trine
 
-## Zielgruppe nach Bartle
+## Das Bartle-Modell
 
 Das Bartle-Modell stammt aus der Zeit, als Bartle an MUDs arbeitete - und bezieht sich nur auf diese, bzw. maximal auf Multiplayer-Spiele. Es auf Singleplayer-Spiele anzuwenden, ist fragwürdig. (Walk 2018)
 
