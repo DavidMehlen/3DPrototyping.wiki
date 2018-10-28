@@ -36,7 +36,7 @@
 
 - [ ] Zielgruppe Plattform Analyse
 - [ ] Persona herleiten (+ Polaritätsprofile)
-- [ ] Begründung warum wir kein Sinusmilieu benutzen
+- [x] Begründung warum wir kein Sinusmilieu benutzen
 - [x] Bartle Modell nach Trine-Genre anpassen
 - [ ] Korrekturlesen
 - [ ] Bartle Modell "Manikins"
