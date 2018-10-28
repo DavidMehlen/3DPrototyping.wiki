@@ -42,7 +42,7 @@
 - [ ] Bartle Modell "Manikins"
 - [x] WBS vervollständigen
 - [x] WBS aktualisieren
-- [ ] Priorisierung mit Begründung einpflegen
+- [x] Priorisierung einpflegen
 - [ ] Wiki vereinheitlichen (DDD?)
 - [ ] Sitzungsprotokoll
 
