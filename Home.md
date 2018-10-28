@@ -49,7 +49,7 @@
 ### Offene Tasks bis 30.10.
 
 - [ ] Artikel zu Designdokumentation lesen
-- [ ] Review Slogan/Name etc
+- [x] Review Slogan/Name etc
 - [ ] Review Paper Prototype
 - [x] Erweiterung der Logline zur Tagline (original + eigene)
 - [x] Name (Unternehmen und unser Spiel) und Slogan
