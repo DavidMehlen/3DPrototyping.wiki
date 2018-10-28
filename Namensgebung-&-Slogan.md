@@ -10,7 +10,7 @@ Unser 2-Mann-Team besteht aus zwei programmierstarken Personen, daher legen wir 
 
 **_"Raising the bar."_**
 
-Der Slogan "_Raising the bar._" (engl.: Die Messlatte anheben) spielt auf den Satz "_Raising the dead._" (engl.: Die Toten wiederauferstehen lassen) an und spiegelt unseren Ehrgeiz wider. Wir wollen lieber hoch ansetzen, daran versagen und lernen, als Durchschnitt anzustreben, Erfolge darin feiern und nie zu erfahren, wie weit wir uns eigentlich hätten pushen können.
+Der Slogan "_Raising the bar._" (engl.: Die Messlatte anheben) spielt auf den Satz "_Raising the dead._" (engl.: Die Toten wiederauferstehen lassen) an und spiegelt unseren Ehrgeiz wider. Wir wollen lieber hoch ansetzen, daran versagen und lernen, als Durchschnitt anzustreben, Erfolge darin zu feiern und nie zu erfahren, wie weit wir uns eigentlich hätten pushen können.
 
 # Unser Spiel
 
