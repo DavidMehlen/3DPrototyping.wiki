@@ -23,7 +23,7 @@ Selbst dem [Institut der Ludologie](https://www.ludologie.de/spielforschung/spie
 
 Die obigen Erkenntnisse zeigen, dass eine direkte Ummünzung auf Singleplayer-Spiele wenig Sinn ergibt. Jedes Spiel, welches im Einzelspieler auf die vorgesehene Weise durchgespielt werden soll, wird einzig und allein den Typ "Achiever" als Zielgruppe angeben können, da "Socializer" und "Killer" durch den Wegfall von Mitspielern entfallen und für "Explorer" nicht designed werden kann - diese sind im Optimalfall die Tester unseres Spiels. _Tetris_ hätte nach diesem Modell dieselbe Zielgruppe wie _Doom_.
 
-Aufgrund der vielfälltigen Interpretationen des Bartle-Modells und den Erkenntnissen aus der Originalquelle entschieden wir uns dazu, dieses Modell nicht zu benutzen. Das Bartle-Modell nach eigenen Vorstellungen so an unser Genre anzupassen, dass es die eigenen Aussagen untermauert - und somit nur eine weitere Misinterpretation in die Welt zu setzen - ist nicht wissenschaftlich und damit nicht zielführend. Wir müssen ein anderes Modell finden.
+Aufgrund der Vielzahl verschiedener Interpretationen des Bartle-Modells und den Erkenntnissen aus der Originalquelle entschieden wir uns dazu, dieses Modell nicht zu benutzen. Das Bartle-Modell nach eigenen Vorstellungen so an unser Genre anzupassen, dass es die eigenen Aussagen untermauert - und somit nur eine weitere Misinterpretation in die Welt zu setzen - ist nicht wissenschaftlich und damit nicht zielführend. Wir müssen ein anderes Modell finden.
 
 ## Sinus-Milieus
 
