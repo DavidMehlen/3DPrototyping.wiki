@@ -1,4 +1,4 @@
-# Trine
+# Zielgruppenanalyse
 
 ## Das Bartle-Modell
 
@@ -19,6 +19,8 @@ Diesen Spielertypen wird nicht direkt ein Wert zugewiesen. Die Zuweisung erfolgt
 
 Wir erkennen, dass die vier Bartle-Typen von ihrer Namensgebung schnell misinterpretiert werden können. "Killers" sind keine Spieler, die viele Dinge im Spiel töten wollen, sondern diejenigen, die versuchen, die Spielwelt und die Experience anderer Spieler zu stören. "Explorers" sind keine Spieler, die die Welt erforschen, sondern jene, die die Systeme _hinter_ dem Spiel selbst entdecken wollen. Sie sind Tester des Spiels und diejenigen, die Exploits aufdecken und benutzen, um neue, nicht vorgesehene Wege zu finden. "Achievers" sind schlicht alle Spieler, die das Spiel auf vorgesehene Weise spielen und "Socializer" spielen nicht aufgrund des Spiels selbst, sondern wegen den Interaktionen mit anderen Spielern. ([Stewart 2011](http://www.gamasutra.com/view/feature/134842/personality_and_play_styles_a_.php?page=1))
 
+Selbst dem [Institut der Ludologie](https://www.ludologie.de/spielforschung/spielertypen/?fbclid=IwAR00LlvXOsB1OUvv7q8mvO4bDLlWnpHr4ID6RO22EQ9X8bjGRGOI_sHicoM) ist dieser Fehler unterlaufen, indem es die auf Gamasutra aufgeführten Punkte zwar übersetzt, beim Punkt "Explorers" jedoch das Erforschen der Welt dazudichtet (Was, wenn das Erforschen der Welt teil der Spielregeln sind? Ist das dann nicht doch "Acting"?). Es führt ebenfalls die Socializer als Kombination der Achsen "Players" und "World" auf - ein und dieselbe Achse, deren Werte exklusiv zueinander sind. Zwei Inkonsistenzen in einem Absatz; Damit ist diese Quelle für uns nicht vertrauenswürdig.
+
 Die obigen Erkenntnisse zeigen, dass eine direkte Ummünzung auf Singleplayer-Spiele wenig Sinn ergibt. Jedes Spiel, welches im Einzelspieler auf die vorgesehene Weise durchgespielt werden soll, wird einzig und allein den Typ "Achiever" als Zielgruppe angeben können, da "Socializer" und "Killer" durch den Wegfall von Mitspielern entfallen und für "Explorer" nicht designed werden kann - diese sind im Optimalfall die Tester unseres Spiels.
 
 Wir entschieden uns dazu, dieses Modell nicht zu benutzen. Das Bartle-Modell nach eigenen Vorstellungen so an unser Genre anzupassen, dass es die eigenen Aussagen untermauert, ist nicht wissenschaftlich und damit nicht zielführend. Wir müssen ein anderes Modell finden.
@@ -34,6 +36,10 @@ Der Gegenstand der Sinus-Milieus ist folglich die Gesamtheit der Lebenswelt eine
 **Die Sinus-Milieus sind zu allgemein und für Spieleentwicklung nicht fein genug.**
 
 Interessant für uns wären in den allgemeinen Milieus "Deutschland 2018" die spaß- und erlebnisorientierten Hedonisten, in den digitalen Sinus-Milieus die Spaßorientierten oder, in den Sinus-Jugendmilieus, die materialistischen und experimentalistischen Hedonisten. Hier finden wir jedoch einzig und allein die Personen, die Videospiele kaufen würden. Welche Art von Videospielen ist jedoch nicht erkennbar, daher können wir uns in der Spieleentwicklung nicht an diesem Modell orientieren. Wir müssen ein anderes Modell finden.
+
+## 
+
+# Trine
 
 # Manikins
 
