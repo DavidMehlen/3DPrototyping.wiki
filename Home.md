@@ -1,4 +1,4 @@
-![](https://imgur.com/mk6QoFl.png)
+![](https://imgur.com/nl4a6BY.png)
 
 # Inhaltsverzeichnis
 
