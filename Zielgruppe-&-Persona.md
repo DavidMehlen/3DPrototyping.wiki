@@ -4,7 +4,7 @@
 
 Das Bartle-Diagramm dient zwar dazu, Spielertypen in einem MMORPG zu klassifizieren, jedoch lässt es sich durch leichte Anpassungen auch auf andere Genres anwenden, beispielsweise unser Jump'n'Run.
 
-Die vier Personalities & Playstyles des Bartle-Diagramms lauten wie folgt:
+**Die vier Personalities & Playstyles des Bartle-Diagramms lauten wie folgt:**
 
 * **Killers:** Stören die Funktion der Spielwelt oder die Spielerfahrung anderer Spieler.
 * **Achievers:** Sammeln Statustokens durch meistern der regelbasierten Herausforderungen der Spielwelt.
@@ -15,11 +15,11 @@ Diesen Spielertypen wird jedoch nicht direkt ein Wert zugewiesen. Die Zuweisung 
 
 Wir erkennen, dass die vier Bartle-Typen von ihrer Namensgebung schnell misinterpretiert werden können. "Killers" sind keine Spieler, die viele Dinge im Spiel töten wollen, sondern diejenigen, die versuchen, die Spielwelt und die Experience anderer Spieler zu stören. "Explorers" sind keine Spieler, die die Welt erforschen wollen, sondern Spieler, die die Systeme hinter dem Spiel selbst entdecken wollen. Sie sind die optimalen Tester des Spiels und sind diejenigen, die Exploits aufdecken und benutzen, um neue, nicht vorgesehene Wege zu finden. "Achievers" sind schlicht alle Spieler, die das Spiel auf vorgesehene Weise spielen und "Socializer" spielen das Spiel nicht aufgrund des Spiels selbst, sondern wegen den Interaktionen mit anderen Spielern.
 
-Die 200% des Bartle-Diagramms verteilten wir nach diesen Erkenntnissen wie folgt:
+**Die 200% des Bartle-Diagramms verteilten wir nach diesen Erkenntnissen wie folgt:**
 
 Den Achsen "Acting" und "World" gestanden wir 80% zu, da das Bestehen von Herausforderungen, die die Welt dem Spieler stellt, den Kern des Spiels ausmacht.
 
-Die Restlichen 40% verteilten wir gleichmäßig auf "Players" und  "Interacting" - aufgrund des lokalen Multiplayers und der daraus folgenden Interaktion mit den Spielern untereinander. Hier entstehen jedoch einige Streitpunkte:
+Die Restlichen 40% verteilten wir gleichmäßig auf "Players" und  "Interacting" - aufgrund des lokalen Multiplayers und der daraus folgenden Interaktion mit den Spielern untereinander. Hier entstehen jedoch einige Streitpunkte.
 
 "Interacting" kann ein höherer Prozentsatz zugestanden werden, da das Erforschen der Physik des Spiels und das Finden von kreativen Lösungen als Erforschen der Spielsysteme interpretiert werden kann. Dies sahen wir jedoch nicht so, da wir die Physik des Spiels als Regelwerk interpretieren, das der Spieler zwingend zu befolgen hat. 
 
