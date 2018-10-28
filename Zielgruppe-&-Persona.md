@@ -1,5 +1,7 @@
 # Zielgruppe nach Bartle
 
+## Trine
+
 ![](https://i.imgur.com/na6wTjW.png)
 
 Das Bartle-Diagramm dient zwar dazu, Spielertypen in einem MMORPG zu klassifizieren, jedoch lässt es sich durch leichte Anpassungen auch auf andere Genres anwenden, beispielsweise unser Jump'n'Run.
@@ -24,6 +26,10 @@ Die Restlichen 40% verteilten wir gleichmäßig auf "Players" und  "Interacting"
 "Interacting" kann ein höherer Prozentsatz zugestanden werden, da das Erforschen der Physik des Spiels und das Finden von kreativen Lösungen als Erforschen der Spielsysteme interpretiert werden kann. Dies sahen wir jedoch nicht so, da wir die Physik des Spiels als Regelwerk sehen, das der Spieler zwingend zu befolgen hat.
 
 Dem Typus "Killer" hätten wir gern weniger Raum eingestanden, jedoch hat das Bartle-Modell hier seine Grenzen. Wir gestanden der Achse "Players" 20% zu, da der lokale Multiplayer definitiv nicht zu vernachlässigen ist. Da der Multiplayer in der Originaledition von Trine jedoch nur lokal war, sehen wir den Typus "Killer" nicht in der Zielgruppe vertreten. Die Spielexperience von Personen stören zu wollen, und das ohne die persönliche Anonymität von MMORPGs, ist schwer nachvollziehbar.
+
+## Manikins
+
+
 
 # Persona(s)
 
