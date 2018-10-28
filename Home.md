@@ -34,7 +34,8 @@
 
 ### Marco:
 
-- [ ] Zielgruppenmodell für "Manikins" erstellen
+- [ ] Zielgruppenmodell "Trine"
+- [ ] Zielgruppenmodell "Manikins"
 - [ ] Zielgruppe: Plattformanalyse
 - [ ] Persona herleiten (+ Polaritätsprofile?)
 - [ ] Sitzungsprotokoll überarbeiten
