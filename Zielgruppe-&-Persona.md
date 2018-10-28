@@ -21,7 +21,7 @@ Den Achsen "Acting" und "World" gestanden wir 80% zu, da das Bestehen von Heraus
 
 Die Restlichen 40% verteilten wir gleichmäßig auf "Players" und  "Interacting" - aufgrund des lokalen Multiplayers und der daraus folgenden Interaktion mit den Spielern untereinander. Hier entstehen jedoch einige Streitpunkte.
 
-"Interacting" kann ein höherer Prozentsatz zugestanden werden, da das Erforschen der Physik des Spiels und das Finden von kreativen Lösungen als Erforschen der Spielsysteme interpretiert werden kann. Dies sahen wir jedoch nicht so, da wir die Physik des Spiels als Regelwerk interpretieren, das der Spieler zwingend zu befolgen hat. 
+"Interacting" kann ein höherer Prozentsatz zugestanden werden, da das Erforschen der Physik des Spiels und das Finden von kreativen Lösungen als Erforschen der Spielsysteme interpretiert werden kann. Dies sahen wir jedoch nicht so, da wir die Physik des Spiels als Regelwerk sehen, das der Spieler zwingend zu befolgen hat.
 
 Dem Typus "Killer" hätten wir gern weniger Raum eingestanden, jedoch hat das Bartle-Modell hier seine Grenzen. Wir gestanden der Achse "Players" 20% zu, da der lokale Multiplayer definitiv nicht zu vernachlässigen ist. Da der Multiplayer in der Originaledition von Trine jedoch nur lokal war, sehen wir den Typus "Killer" nicht in der Zielgruppe vertreten. Die Spielexperience von Personen stören zu wollen, und das ohne die persönliche Anonymität von MMORPGs, ist schwer nachvollziehbar.
 
