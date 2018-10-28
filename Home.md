@@ -34,17 +34,12 @@
 
 ### Marco:
 
-- [ ] Zielgruppe Plattform Analyse
-- [ ] Persona herleiten (+ Polaritätsprofile)
-- [x] Begründung warum wir kein Sinusmilieu benutzen
-- [x] Bartle Modell nach Trine-Genre anpassen
+- [ ] Zielgruppenmodell für "Manikins" erstellen
+- [ ] Zielgruppe: Plattformanalyse
+- [ ] Persona herleiten (+ Polaritätsprofile?)
+- [ ] Sitzungsprotokoll überarbeiten
 - [ ] Korrekturlesen
-- [ ] Bartle Modell "Manikins"
-- [x] WBS vervollständigen
-- [x] WBS aktualisieren
-- [x] Priorisierung einpflegen
 - [ ] Wiki vereinheitlichen (DDD?)
-- [ ] Sitzungsprotokoll
 
 ### Offene Tasks bis 30.10.
 
