@@ -1,19 +1,17 @@
-![](https://imgur.com/8jByrE5.png)
+![](https://imgur.com/YHxiwcC.png)
 
 # Unser Team
 
-Wir sind **Team GG**! Der Name setzt sich zusammen aus den zwei Fakten, dass wir Gruppe "G" und das einzige Team sind, welches aus nur zwei Mitgliedern besteht. "GG" steht ebenfalls für "good game" - eine E-Sports-Floskel, die Sportsgeist ausdrücken soll.
+Wir sind die **Technomancers**! Unser 2-Mann-Team besteht aus zwei programmierstarken Personen, daher legen wir unseren Fokus auf Qualität der technischen Umsetzung. Nach außen hin wollen wir mit dem Logo und der Schriftart ausstrahlen, dass wir Tech-Nerds und Liebhaber von Oldschool-Games sind.
 
 # Unser Slogan
 
-Wir schätzen uns als programmierstarke Persönlichkeiten ein und wollen diese Eigenschaft nach außen präsentieren. Gestalterisch sind wir eher schlecht aufgestellt, diese Schwäche wollen wir nicht verstecken, sondern selbstironisch wieder aufgreifen. Wir entschieden uns für:
+"Raising the bar."
 
-**"when (works > looks);"**.
+Der Slogan "_Raising the bar._" (engl.: Die Messlatte anheben) spielt auf den Satz "_Raising the dead._" (engl.: Die Toten wiederauferstehen lassen) an und spiegelt unseren Ehrgeiz wider. Wir wollen lieber hoch ansetzen, daran versagen und lernen, als Durchschnitt anzustreben, Erfolge darin feiern und nie zu erfahren, wie weit wir uns eigentlich hätten pushen können.
 
 # Unser Spiel
 
 ### "Manikins"
 
-
-
-
+"Manikin" ist eine alternative Schreibweise des Wortes "Mannequin", was so viel bedeutet wie "Puppe" oder "Figur". Unsere Protagonisten sind von einem Kind aus Spielbausteinen zusammengebaute Figuren, die durch Fantasie zum Leben erweckt wurden.
