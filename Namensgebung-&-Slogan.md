@@ -2,7 +2,7 @@
 
 # Unser Team
 
-**Wir sind die _Technomancers_! **
+**Wir sind die _Technomancers_!**
 
 Unser 2-Mann-Team besteht aus zwei programmierstarken Personen, daher legen wir unseren Fokus auf Qualität der technischen Umsetzung. Nach außen hin wollen wir mit dem Logo und der Schriftart ausstrahlen, dass wir Tech-Nerds und Liebhaber von Oldschool-Games sind.
 
