@@ -37,7 +37,19 @@ Der Gegenstand der Sinus-Milieus ist folglich die Gesamtheit der Lebenswelt eine
 
 Interessant für uns wären in den allgemeinen Milieus "Deutschland 2018" die spaß- und erlebnisorientierten Hedonisten, in den digitalen Sinus-Milieus die Spaßorientierten oder, in den Sinus-Jugendmilieus, die materialistischen und experimentalistischen Hedonisten. Hier finden wir jedoch einzig und allein die Personen, die Videospiele kaufen würden. Welche Art von Videospielen ist jedoch nicht erkennbar, daher können wir uns in der Spieleentwicklung nicht an diesem Modell orientieren. Wir müssen ein anderes Modell finden.
 
-## 
+## Unified Model nach Stewart
+
+Bart Stewart schlägt in seinem 2011 auf Gamasutra veröffentlichten Paper ein Unified Model vor, welches Aspekte vieler Bartle-ähnlicher Modelle vereint - beispielsweise Kierseys Temperamente oder Batemans DGD-Typologie. Es versucht, diese Gemeinsamkeiten herauszuarbeiten und das für Game Design relevante zu destillieren - in ein Framework, welches das Denken an Motivationen von Spielern strukturieren soll. 
+
+Aber selbst dieses Modell bringt durch seine Vierteilung, die fehlende Gewichtung/Priorisierung einzelner Teilbereiche und die unterschiedliche Interpretierbarkeit Probleme. Er führt beispielsweise das MMOG _Unreal Tournament_ als Spiel auf, welches Killers und Achievers anspricht; aber tut es das? Wieso Killers? Wegen der Action, oder wegen der Macht, die man auf andere Spieler ausüben kann? Wieso Achievers? Es gibt dort keine sammelbaren Statustokens, nur den eigenen Skill und die Competition mit anderen Spielern. Ist die Competition und  die Interaktion mit ihnen im sportlichen Wettbewerb nicht eher dem Socializer zuzuordnen?
+
+Und selbst bei Beantwortung aller obigen Fragen sind viele Dinge nicht beachtet worden. Alle Modelle versuchen ungefähre und Wechseln unterworfene Vorlieben der Unterhaltung zu klassifizieren. Und werden tatsächlich alle Gamer erfasst? 
+
+Was ist mit Gamern, die einfach entspannen und einen Drachen steigen lassen wollen - ganz ohne Tokens zu sammeln, Adrenalinschub, soziale Interaktion oder eine großartige, offene Welt zum erkunden? 
+
+Was ist mit den 50% der Jugendlichen, die von sich behaupten, sie spielen gar nicht? 
+
+Wer sagt, dass jemand, der gestern einen Shooter gespielt hat, heute nicht lieber Schach spielt?
 
 # Trine
 
