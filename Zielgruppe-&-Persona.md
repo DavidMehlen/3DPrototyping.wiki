@@ -57,7 +57,7 @@ Was wir brauchen ist kein Menschen klassifizierendes System, sondern ein Modell,
 
 Hierbei hilft uns das Gamer Motivation Model nach Yee. Auch dieses ist nicht perfekt, da es nicht alle oben genannten Fragen beantworten kann, jedoch wird hier der Interpretationszwang durch Wegfall von einschränkenden Kriterien vermindert. Eine gewisse Subjektivität bleibt immer vorhanden, jedoch kann hier viel differenzierter auf einzelne Bedürfnisse und Features eingegangen werden, ohne dass Details durch eine oberflächliche Klassifizierung verloren gehen.
 
-Wir entschieden uns daher, für das jetzige Projekt dieses Modell heranzuziehen.
+Wir entschieden uns daher, für das jetzige Projekt dieses Modell heranzuziehen. Anstatt direkt für eine Zielgruppe zu designen, die wir nicht objektiv bestimmen können, werden wir schlicht die durch Trine gestillten Bedürfnisse und somit ebenfalls die Zielgruppe spiegeln.
 
 # Trine
 
