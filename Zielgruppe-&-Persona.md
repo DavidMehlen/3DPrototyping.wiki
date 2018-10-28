@@ -49,7 +49,7 @@ Und selbst bei Beantwortung aller obigen Fragen sind viele Dinge nicht beachtet 
 * Was ist mit den 50% der Jugendlichen, die von sich behaupten, sie spielen gar nicht? 
 * Wer sagt, dass jemand, der gestern einen Shooter gespielt hat, heute nicht lieber Schach spielt?
 
-Was wir brauchen ist kein Menschen klassifizierendes System, sondern ein Modell, welches uns hilft, Spiele zu designen. Es muss die Frage beantworten, welche menschlichen Bedürfnisse das Spiel erfüllt (oder, im Falle des Game Designs, erfüllen soll) - auf fundierte und differenzierte Art.
+Was wir brauchen ist kein Menschen klassifizierendes System, sondern ein Modell, welches uns hilft, Spiele zu designen. Es muss die Frage beantworten, welche menschlichen Bedürfnisse das Spiel erfüllt - oder im Falle des Game Designs erfüllen _soll_ - auf fundierte und differenzierte Art.
 
 ## Gamer Motivation Model nach Yee
 
