@@ -2,18 +2,26 @@
 
 ![](https://i.imgur.com/na6wTjW.png)
 
-Die 200% des Bartle-Diagramms verteilten wir wie folgt:
+Das Bartle-Diagramm dient zwar dazu, Spielertypen in einem MMORPG zu klassifizieren, jedoch lässt es sich durch leichte Anpassungen auch auf andere Genres anwenden, beispielsweise unser Jump'n'Run.
 
-Den Achsen "Acting" und "World" gaben wir 80%, da das Bestehen von Herausforderungen, die die Welt dem Spieler stellt, den Hauptteil des Spiels ausmacht.
+Die vier Personalities & Playstyles des Bartle-Diagramms lauten wie folgt:
 
-Die Restlichen 20% verteilten wir gleichmäßig auf "Players" und  "Interacting" aufgrund des lokalen Multiplayers und der daraus folgenden Interaktion mit den Spielern untereinander.
+* **Killers:** Stören die Funktion der Spielwelt oder die Spielerfahrung anderer Spieler.
+* **Achievers:** Sammeln Statustokens durch meistern der regelbasierten Herausforderungen der Spielwelt.
+* **Explorers:** Entdecken die Systeme hinter der Spielwelt, die sie steuern.
+* **Socializers:** Formen Beziehungen mit anderen Spielern durch das Erzählen von Geschichten innerhalb der Spielwelt.
 
-Die Spieler, dessen Fokus auf Puzzle lösen bezieht, gehören zu unserer Zielgruppe. Zudem ist die Welt mit vielen Tools versehen, sodass Der Puzzlespieler wird die Möglichkeit verleiht seine Levels in vielen kreativen Weise zu meistern. Desweitern werden auch Spieler des Typs Explorers eingebunden, die mit den verschiedenen Tools die Level immer wieder neu und auf einer kreativen Weise angehen können.
+Diesen Spielertypen wird jedoch nicht direkt ein Wert zugewiesen. Die Zuweisung erfolgt über die zwei Achsen "Content" und "Control". "Content" beschreibt entweder das simple "Acting" auf Objekte innerhalb der Spielwelt oder ein komplexeres, tieferes "Interacting" mit ihren Systemen. "Control" beschreibt, wie die Spieler die Spielwelt erfahren wollen - entweder durch das dynamische Verhalten von anderen, menschlichen Spielern oder durch die relativ statische Welt des Spiels selbst.
 
- Der Fokus des Spiels liegt nicht im Multiplayer, obwohl die Option auch angeboten wird. Die Spieler können miteinander agieren und verändern, damit das Gameplay-Erlebnis, aber darauf wird nicht viel Wert daraufgesetzt.
+Wir erkennen, dass die vier Bartle-Typen von ihrer Namensgebung schnell misinterpretiert werden können. "Killers" sind keine Spieler, die viele Dinge im Spiel töten wollen, sondern diejenigen, die versuchen, die Spielwelt und die Experience anderer Spieler zu stören. "Explorers" sind keine Spieler, die die Welt erforschen wollen, sondern Spieler, die die Systeme hinter dem Spiel selbst entdecken wollen. Sie sind die optimalen Tester des Spiels und sind diejenigen, die Exploits aufdecken und benutzen, um neue, nicht vorgesehene Wege zu finden. "Achievers" sind schlicht alle Spieler, die das Spiel auf vorgesehene Weise spielen und "Socializer" spielen das Spiel nicht aufgrund des Spiels selbst, sondern wegen den Interaktionen mit anderen Spielern.
 
- Schlussendlich können Leute sich austoben, wenn man Lust auf Gegner verkloppen hat, aber die Vielfalt und Abwechselung im Gameplay hält sich im Grenzen, sodass nur Leute angesprochen werden, die zu ihren alltäglichen Puzzle lösen eine kleine Abwechselung wollen.
+Die 200% des Bartle-Diagramms verteilten wir nach diesen Erkenntnissen wie folgt:
 
+Den Achsen "Acting" und "World" gestanden wir 80% zu, da das Bestehen von Herausforderungen, die die Welt dem Spieler stellt, den Kern des Spiels ausmacht.
+
+Die Restlichen 40% verteilten wir gleichmäßig auf "Players" und  "Interacting" - aufgrund des lokalen Multiplayers und der daraus folgenden Interaktion mit den Spielern untereinander. Hier entstehen jedoch einige Streitpunkte:
+
+"Interacting" kann mehr zugestanden werden, da das Erforschen der Physik des Spiels als Erforschen der Spielsysteme interpretiert werden kann. Dies sahen wir jedoch nicht so, da wir die Physik des Spiels als Regelwerk interpretieren, die der Spieler zwingend zu befolgen hat. Dem Typus "Killer" hätten wir gern weniger Raum eingestanden, jedoch hat das Bartle-Modell hier seine Grenzen. Wir gestanden der Achse "Players" 20% zu, da der lokale Multiplayer definitiv nicht zu vernachlässigen ist. Da der Multiplayer in der Originaledition von Trine jedoch nur lokal war, sehen wir den Typus "Killer" nicht in der Zielgruppe vertreten. Die Spielexperience von Personen stören zu wollen ohne den Schutz der Anonymität von MMORPGs ist schwer nachvollziehbar.
 
 # Persona(s)
 
