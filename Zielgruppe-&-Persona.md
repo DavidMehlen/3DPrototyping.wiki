@@ -21,6 +21,8 @@ Wir erkennen, dass die vier Bartle-Typen von ihrer Namensgebung schnell misinter
 
 Die obigen Erkenntnisse zeigen, dass eine direkte Ummünzung auf Singleplayer-Spiele wenig Sinn ergibt. Jedes Spiel, welches im Einzelspieler auf die vorgesehene Weise durchgespielt werden soll, wird einzig und allein den Typ "Achiever" als Zielgruppe angeben können, da "Socializer" und "Killer" durch den Wegfall von Mitspielern entfallen und für "Explorer" nicht designed werden kann - diese sind im Optimalfall die Tester unseres Spiels.
 
+Wir entschieden uns dazu, dieses Modell nicht zu benutzen. Das Bartle-Modell nach eigenen Vorstellungen so an unser Genre anzupassen, dass es die eigenen Aussagen untermauert, ist nicht wissenschaftlich und damit nicht zielführend. Wir müssen ein anderes Modell finden.
+
 ## Sinus-Milieus
 
 ![](https://imgur.com/kbQvN2k.png)
@@ -31,7 +33,7 @@ Der Gegenstand der Sinus-Milieus ist folglich die Gesamtheit der Lebenswelt eine
 
 **Die Sinus-Milieus sind zu allgemein und für Spieleentwicklung nicht fein genug.**
 
-Interessant für uns wären in den allgemeinen Milieus "Deutschland 2018" die spaß- und erlebnisorientierten Hedonisten, in den digitalen Sinus-Milieus die Spaßorientierten oder, in den Sinus-Jugendmilieus, die materialistischen und experimentalistischen Hedonisten. Hier finden wir jedoch einzig und allein die Personen, die Videospiele kaufen würden. Welche Art von Videospielen ist jedoch nicht erkennbar, daher können wir uns in der Spieleentwicklung nicht an diesem Modell orientieren.
+Interessant für uns wären in den allgemeinen Milieus "Deutschland 2018" die spaß- und erlebnisorientierten Hedonisten, in den digitalen Sinus-Milieus die Spaßorientierten oder, in den Sinus-Jugendmilieus, die materialistischen und experimentalistischen Hedonisten. Hier finden wir jedoch einzig und allein die Personen, die Videospiele kaufen würden. Welche Art von Videospielen ist jedoch nicht erkennbar, daher können wir uns in der Spieleentwicklung nicht an diesem Modell orientieren. Wir müssen ein anderes Modell finden.
 
 # Manikins
 
