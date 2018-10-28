@@ -39,7 +39,7 @@ Interessant für uns wären in den allgemeinen Milieus "Deutschland 2018" die sp
 
 ## Unified Model nach Stewart
 
-Bart Stewart schlägt in seinem 2011 auf Gamasutra veröffentlichten Paper ein Unified Model vor, welches Aspekte vieler Bartle-ähnlicher Modelle vereint - beispielsweise Kierseys Temperamente oder Batemans DGD-Typologie. Es versucht, diese Gemeinsamkeiten herauszuarbeiten und das für Game Design relevante zu destillieren - in ein Framework, welches das Denken an Motivationen von Spielern strukturieren soll. 
+Bart Stewart schlägt in seinem 2011 auf Gamasutra veröffentlichten Paper ein Unified Model vor, welches Aspekte vieler Bartle-ähnlicher Modelle vereint, beispielsweise Kierseys Temperamente oder Batemans DGD-Typologie. Es versucht, diese Gemeinsamkeiten herauszuarbeiten und das für Game Design relevante zu destillieren - in ein Framework, welches das Denken an Motivationen von Spielern strukturieren soll. 
 
 Aber selbst dieses Modell bringt durch seine Vierteilung, die fehlende Gewichtung/Priorisierung einzelner Teilbereiche und die unterschiedliche Interpretierbarkeit Probleme. Er führt beispielsweise das MMOG _Unreal Tournament_ als Spiel auf, welches Killers und Achievers anspricht; aber tut es das? Wieso Killers? Wegen der Action, oder wegen der Macht, die man auf andere Spieler ausüben kann? Wieso Achievers? Es gibt dort keine sammelbaren Statustokens, nur den eigenen Skill und die Competition mit anderen Spielern. Ist die Competition und  die Interaktion mit ihnen im sportlichen Wettbewerb nicht eher dem Socializer zuzuordnen?
 
