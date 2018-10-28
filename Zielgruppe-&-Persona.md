@@ -45,11 +45,17 @@ Aber selbst dieses Modell bringt durch seine Vierteilung, die fehlende Gewichtun
 
 Und selbst bei Beantwortung aller obigen Fragen sind viele Dinge nicht beachtet worden. Alle Modelle versuchen ungefähre und Wechseln unterworfene Vorlieben der Unterhaltung zu klassifizieren. Und werden tatsächlich alle Gamer erfasst? 
 
-Was ist mit Gamern, die einfach entspannen und einen Drachen steigen lassen wollen - ganz ohne Tokens zu sammeln, Adrenalinschub, soziale Interaktion oder eine großartige, offene Welt zum erkunden? 
+* Was ist mit Gamern, die einfach entspannen und einen Drachen steigen lassen wollen - ganz ohne Tokens zu sammeln, Adrenalinschub, soziale Interaktion oder eine großartige, offene Welt zum erkunden? 
+* Was ist mit den 50% der Jugendlichen, die von sich behaupten, sie spielen gar nicht? 
+* Wer sagt, dass jemand, der gestern einen Shooter gespielt hat, heute nicht lieber Schach spielt?
 
-Was ist mit den 50% der Jugendlichen, die von sich behaupten, sie spielen gar nicht? 
+Was wir brauchen ist kein Menschen klassifizierendes System, sondern ein Modell, welches uns hilft, Spiele zu designen. Es muss die Frage beantworten, welche menschlichen Bedürfnisse das Spiel erfüllt (oder, im Falle des Game Designs, erfüllen soll) - auf fundierte und differenzierte Art.
 
-Wer sagt, dass jemand, der gestern einen Shooter gespielt hat, heute nicht lieber Schach spielt?
+## Gamer Motivation Model nach Yee
+
+![](https://imgur.com/jWepDe8.png)
+
+
 
 # Trine
 
