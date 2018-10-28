@@ -14,4 +14,4 @@ Der Slogan "_Raising the bar._" (engl.: Die Messlatte anheben) spielt auf den Sa
 
 ### "Manikins"
 
-"Manikin" ist eine alternative Schreibweise des Wortes "Mannequin", was so viel bedeutet wie "Puppe" oder "Figur". Unsere Protagonisten sind von einem Kind aus Spielbausteinen zusammengebaute Figuren, die durch Fantasie zum Leben erweckt wurden.
+"Manikin" ist eine alternative Schreibweise des Wortes "Mannequin"; Ein Synonym für "Puppe" oder "Figur". Unsere Protagonisten sind von einem Kind aus Spielbausteinen zusammengebaute Figuren, die durch Fantasie zum Leben erweckt wurden.
