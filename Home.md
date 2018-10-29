@@ -34,10 +34,10 @@
 
 ### Marco:
 
-- [ ] Zielgruppenmodell "Trine"
-- [ ] Zielgruppenmodell "Manikins"
-- [ ] Zielgruppe: Plattformanalyse
-- [ ] Persona herleiten (+ Polaritätsprofile?)
+- [x] Zielgruppenmodell "Trine"
+- [x] Zielgruppenmodell "Manikins"
+- [x] Zielgruppe: Plattformanalyse
+- [x] Persona herleiten (+ Polaritätsprofile?)
 - [ ] Sitzungsprotokoll überarbeiten
 - [ ] Korrekturlesen
 - [ ] Wiki vereinheitlichen (DDD?)
@@ -46,7 +46,7 @@
 
 - [ ] Artikel zu Designdokumentation lesen
 - [x] Review Slogan/Name etc
-- [ ] Review Paper Prototype
+- [ ] Review Papierprototyp
 - [x] Erweiterung der Logline zur Tagline (original + eigene)
 - [x] Name (Unternehmen und unser Spiel) und Slogan
 - [x] Vision - Ziele (auch persönliche) und Maßnahmen
