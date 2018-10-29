@@ -116,6 +116,14 @@ Die Unterschiede zu Trine sind folgende:
 
 Wir erkennen die Fokussierung des Spiels auf die physikbasierten Puzzles und die Streichung der Gegner. Alle stark erfüllten Bedrüfnisse werden direkt gespiegelt, was unser Ziel war.
 
+# Plattform
+
+Trine wurde für den PC entwickelt und schließlich auf das PlayStation Network geportet. Aus dem Post Mortem geht hervor, das das Fehlen von Online Multiplayer schon ein sehr früher Kritikpunkt des Spiels war, besonders da der lokale Co-op den Wunsch nach Online Co-op katalysierte.
+
+Die Portierung auf PSN war aufgrund von Publisherproblemen, Delays und unterschiedlichen Preisen ein Misserfolg. Besonders der lokale Co-op kommt auf Konsolen besser als auf dem PC - einfach, weil an einer Konsole statistisch häufiger mehrere Controller angeschlossen werden als an PCs.
+
+Trines Steuerung ist laut dem Game Manual für Maus und Keyboard designed worden. Unser Prototyp hat keine Multiplayerfunktion, weder lokal, noch Co-op. Daher und aus dem Wissen, dass uns sämtliche Tools zur Entwicklung auf dem PC zur Verfügung stehen, entscheiden wir uns dafür, den Prototypen für den PC allein zu entwickeln.
+
 # Persona(s)
 
 ## Timothy Rine
