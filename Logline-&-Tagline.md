@@ -35,7 +35,7 @@ Der Unterschied zur Original Edition sind die Portierung auf die Trine 2 Engine,
 
 ## Logline
 
-_"Manikins" ist ein physikbasiertes Jump'n'Run Spiel. Drei Charaktere, auf magische Weise miteinander verbunden, kämpfen sich durch ihr Königreich, um den verschollenen Schatz zu finden. Dieser Schatz kann den Zauber brechen, der ihre Seelen in einem Körper vereint. Um diese Quest zu bestehen, musst du als Spieler die einzigartigen Fähigkeiten der Helden kreativ kombinieren und dazu benutzen, die gefährlichen, physikbasierten Puzzles zu überwinden.
+_"Manikins" ist ein physikbasiertes Jump'n'Run Spiel. Drei hölzerne Helden, auf magische Weise miteinander verbunden, kämpfen sich durch ihr Königreich, um den verschollenen Schatz zu finden. Dieser Schatz kann den Zauber brechen, der ihre Seelen in einem Körper vereint. Um diese Quest zu bestehen, musst du als Spieler die einzigartigen Fähigkeiten der Helden kreativ kombinieren und dazu benutzen, die gefährlichen, physikbasierten Puzzles zu überwinden._
 
 ## Tagline
 
