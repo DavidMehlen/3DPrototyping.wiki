@@ -43,4 +43,4 @@ _Erwecke deine Fantasie zum Leben und hilf drei hölzernen Helden dabei, sich vo
 
 _Finde kreative Lösungen für die vollständig physikbasierten Puzzles des verzauberten Königreiches, indem du die einzigartigen Fähigkeiten der drei Helden miteinander kombinierst. Zertrümmere deine Hindernisse mit der Bärenstärke des Ritters. Schwinge dich über Schluchten mit dem Enterhaken der Räuberin, oder Baue eine Brücke mit der Magie des Zauberers. Doch gib Acht: Der Boden ist Lava!_
 
-_Nur gemeinsam können sie den verschollenen Schatz finden, der in der Lage ist, den dunklen Zauber zu brechen._
+_Nur gemeinsam und mit deiner Hilfe können die Helden den verschollenen Schatz finden, der in der Lage ist, den dunklen Zauber zu brechen._
