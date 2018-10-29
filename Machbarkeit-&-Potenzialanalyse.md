@@ -135,7 +135,7 @@ Wir müssen uns Hilfe von Kommilitonen einholen, die 3D-Module besucht haben und
 
 # Restriktionen
 
-Restriktionen, die sich unmittelbar aus der Realität ergeben:
+**Restriktionen, die sich unmittelbar aus der Realität ergeben:**
 
 * Zeitbegrenzung von 10 Wochen.
 * Kein Budget, nur private, freiwillige Ausgaben.
@@ -143,12 +143,12 @@ Restriktionen, die sich unmittelbar aus der Realität ergeben:
 * Ein Gruppenmitglied (Marco Stano) hat Tutorenverpflichtungen in der zweiten Hälfte des Projektzeitraums.
 * Das Modul verlangt einen dreidimensionalen Prototypen.
 
-Restriktionen, die sich aus der Aufgabenstellung ergeben:
+**Restriktionen, die sich aus der Aufgabenstellung ergeben:**
 
 * Wir sollen Trine klonen, folglich die Essenz des Spiels identifizieren, herauskristallisieren und kopieren. Eigene Ergänzungen und Abstriche dürfen die Essenz nicht verfälschen.
 * Das Spielgenre muss eingehalten werden.
 
-Restriktionen, die sich aus persönlichen Qualifikationen ergeben:
+**Restriktionen, die sich aus persönlichen Qualifikationen ergeben:**
 
 * Programmiertechnisch sind wir talentiert, jedoch unerfahren. Gefahr, sich zu überschätzen ist hoch.
 * Gestalterisch sind wir stark eingeschränkt, da kein Gruppenmitglied gestalterische Module besuchte oder Affinität zur Gestaltung mitbringt.
