@@ -114,7 +114,7 @@ Die Unterschiede zu Trine sind folgende:
 * **Challenge** ist erfüllt (war leicht erfüllt).
 * **Power** ist leicht erfüllt (war erfüllt).
 
-Wir erkennen die Fokussierung des Spiels auf die Puzzle und die Streichung der Gegner.
+Wir erkennen die Fokussierung des Spiels auf die physikbasierten Puzzles und die Streichung der Gegner. Alle stark erfüllten Bedrüfnisse werden direkt gespiegelt, was unser Ziel war.
 
 # Persona(s)
 
