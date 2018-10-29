@@ -128,7 +128,7 @@ Die Zielgruppe für Jump'n'Runs sind traditionell zwar die Konsolen, jedoch sehe
 
 # Persona(s)
 
-Aus den obigen Erkenntnissen leiten wir eine Persona mit Uses of Tech und Bedürfnissen ab.
+Aus den obigen Erkenntnissen leiten wir eine Persona mit Uses of Tech und Bedürfnissen ab. "Findet er gut" und "Findet er nicht gut" sind Stichpunkte, die in Reviews oft auftauchten.
 
 ## Timothy Rine
 
