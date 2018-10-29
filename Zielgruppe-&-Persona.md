@@ -120,11 +120,9 @@ Wir erkennen die Fokussierung des Spiels auf die physikbasierten Puzzles und die
 
 Trine wurde für den PC entwickelt und schließlich auf das PlayStation Network geportet. Aus dem Post Mortem geht hervor, das das Fehlen von Online Multiplayer schon ein sehr früher Kritikpunkt des Spiels war, besonders da der lokale Co-op den Wunsch nach Online Co-op katalysierte.
 
-Die Portierung auf PSN war aufgrund von Publisherproblemen, Delays und unterschiedlichen Preisen ein Misserfolg. Besonders der lokale Co-op kommt auf Konsolen besser als auf dem PC - einfach, weil an einer Konsole statistisch häufiger mehrere Controller angeschlossen werden als an PCs.
+Die Portierung auf PSN war aufgrund von Publisherproblemen, Delays und unterschiedlichen Preisen ein Misserfolg. Besonders der lokale Co-op kommt auf Konsolen besser als auf dem PC - einfach, weil an einer Konsole statistisch häufiger mehrere Controller angeschlossen werden als an PCs. 
 
-Die Zielgruppe für Jump'n'Runs sind traditionell zwar die Konsolen, jedoch sehen wir den Kern des Spiels im Puzzle und Adventure, wodurch der Zielgruppenbias entfällt.
-
-Trines Steuerung ist laut dem Game Manual für Maus und Keyboard designed worden. Unser Prototyp hat keine Multiplayerfunktion, weder lokal, noch Co-op. Daher und aus dem Wissen, dass uns sämtliche Tools zur Entwicklung auf dem PC zur Verfügung stehen, entscheiden wir uns dafür, den Prototypen für den PC allein zu entwickeln.
+Statistisch ist der durchschnittliche Gamer 35 Jahre alt und 54% der Gamer spielen auf dem PC, besonders auf Laptops. Die Zielgruppe für Jump'n'Runs sind traditionell zwar die Konsolen, jedoch sehen wir den Kern des Spiels im Puzzle und Adventure, wodurch der Zielgruppenbias entfällt. Trines Steuerung ist laut dem Game Manual für Maus und Keyboard designed worden. Unser Prototyp hat keine Multiplayerfunktion, weder lokal, noch Co-op. Daher und aus dem Wissen, dass uns sämtliche Tools zur Entwicklung auf dem PC zur Verfügung stehen, entscheiden wir uns dafür, den Prototypen für den PC allein zu entwickeln. Ein späterer Port auf Konsolen ist jedoch durchaus denkbar.
 
 # Persona(s)
 
@@ -132,11 +130,11 @@ Aus den obigen Erkenntnissen leiten wir eine Persona mit Uses of Tech und Bedür
 
 ## Timothy Rine
 
-**Alter:**      24
+**Alter:** 35
 
 **Geschlecht:** männlich
 
-
+Timothy ist Gamer und zockt auf seinem Laptop. Er sucht nach einem Spiel, das seinen PC nicht überfordert, bei dem er sich gedanklich aus dem Alltag entfernen kann und das ihn mental heraus- aber nicht überfordert.
 
 ### Findet er gut:
 
