@@ -76,7 +76,7 @@ Grau: nicht erfüllt
 
 ## Timothy Rine
 
-![](https://i.imgur.com/tM7bY3Q.png)
+![](https://imgur.com/GGAx0ti.png)
 
 **Alter:**      24
 
