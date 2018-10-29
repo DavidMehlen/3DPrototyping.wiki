@@ -11,7 +11,7 @@ Das Bartle-Modell ist für uns aus folgendem Grund uninteressant:
 Die vier Personalities & Playstyles des Bartle-Diagramms lauten wie folgt:
 
 * **Killers:** Stören die Funktion der Spielwelt oder die Spielerfahrung anderer Spieler.
-* **Achievers:** Sammeln Statustokens durch meistern der regelbasierten Herausforderungen der Spielwelt.
+* **Achievers:** Sammeln Statustokens durch Meistern der regelbasierten Herausforderungen der Spielwelt.
 * **Explorers:** Entdecken die Systeme hinter der Spielwelt, die sie steuern.
 * **Socializers:** Formen Beziehungen mit anderen Spielern durch das Erzählen von Geschichten innerhalb der Spielwelt.
 
