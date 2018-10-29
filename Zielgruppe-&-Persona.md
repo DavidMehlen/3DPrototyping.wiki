@@ -132,6 +132,8 @@ Aus den obigen Erkenntnissen leiten wir eine Persona mit Uses of Tech und Bedür
 
 ## Timothy Rine
 
+![](https://imgur.com/CLOmoJu.png)
+
 **Alter:** 35
 
 **Geschlecht:** männlich
