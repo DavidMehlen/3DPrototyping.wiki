@@ -89,6 +89,23 @@ Wir befüllen das Modell wie folgt:
 
 # Manikins
 
+![](https://imgur.com/Qr2pgV7.png)
+
+## Begründung
+
+* **Destruction:** Durch das Zerstören von einigen Hindernissen ist dieses Bedürfnis leicht erfüllt.
+* **Excitement:** Dieses Bedürfnis ist nicht erfüllt. Gerade der stressfreie Spielstil kam bei der Zielgruppe gut an.
+* **Competition:** Das Spiel hat keinen Highscore oder andere Möglichkeiten, seine Leistung mit der von anderen Spielern zu vergleichen. Das Bedürfnis ist nicht erfüllt.
+* **Community:** Das Spiel hat keinen Multiplayer, das Bedürfnis ist damit nicht erfüllt.
+* **Challenge:** Erfüllt, durch den designbedingten höheren möglichen Schwierigkeitsgrad der Rätsel im Vergleich zum Originalspiel.
+* **Strategy:** Nicht erfüllt, da der Spieler keine sich langfristig auswirkenden Entscheidungen fällen muss.
+* **Completion:** Das Lösen aller Rätsel und Meistern aller Level ist Kern des Spiels. Bedürfnis stark erfüllt.
+* **Power:** Die Charaktere wachsen nicht in ihrer Macht, haben aber Tools und Fähigkeiten. Leicht erfüllt.
+* **Fantasy:** Die Märchennarrative liegt ebenfalls im Kern des Spiels. Dieses Bedürfnis ist stark erfüllt.
+* **Story:** Die Story erfindet das Rad nicht neu, ist aber vorhanden und funktioniert. Leicht erfüllt.
+* **Design:** Es gibt keine Möglichkeiten für den Spieler, seine Persönlichkeit in das Spiel zu tragen und sich zu entfalten. Nicht erfüllt.
+* **Discovery:** Das Finden von Lösungen durch Experimentieren (_Tinker. Experiment._) mit der interaktiven Physik ist Kern des Spiels, damit ist dieses Bedürfnis stark erfüllt.
+
 # Persona(s)
 
 ## Timothy Rine
