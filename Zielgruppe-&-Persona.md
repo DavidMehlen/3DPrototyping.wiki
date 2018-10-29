@@ -122,21 +122,21 @@ Trine wurde für den PC entwickelt und schließlich auf das PlayStation Network 
 
 Die Portierung auf PSN war aufgrund von Publisherproblemen, Delays und unterschiedlichen Preisen ein Misserfolg. Besonders der lokale Co-op kommt auf Konsolen besser als auf dem PC - einfach, weil an einer Konsole statistisch häufiger mehrere Controller angeschlossen werden als an PCs.
 
+Die Zielgruppe für Jump'n'Runs sind traditionell zwar die Konsolen, jedoch sehen wir den Kern des Spiels im Puzzle und Adventure, wodurch der Zielgruppenbias entfällt.
+
 Trines Steuerung ist laut dem Game Manual für Maus und Keyboard designed worden. Unser Prototyp hat keine Multiplayerfunktion, weder lokal, noch Co-op. Daher und aus dem Wissen, dass uns sämtliche Tools zur Entwicklung auf dem PC zur Verfügung stehen, entscheiden wir uns dafür, den Prototypen für den PC allein zu entwickeln.
 
 # Persona(s)
 
+Aus den obigen Erkenntnissen leiten wir eine Persona mit Uses of Tech und Bedürfnissen ab.
+
 ## Timothy Rine
-
-
 
 **Alter:**      24
 
 **Geschlecht:** männlich
 
-Timothy wuchs mit einer PlayStation auf und wusste schon sehr früh, dass Jump & Run sein Genre ist. Über die Nintendo seines besten Kumpels lernte er Super Mario kennen und sie zockten in die Nacht hinein; wenn einer stirbt, ist der andere dran. 
 
-Bis heute bleibt er stolzer Gamer und er versucht neben seinem Jura-Studium so viel Zeit wie möglich zum Zocken zu finden. Er ist großer Fan von Portal, Super Mario Sunshine und The Legend of Zelda, besonders aufgrund ihrer Puzzles.
 
 ### Findet er gut:
 
