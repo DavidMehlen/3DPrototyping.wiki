@@ -59,29 +59,33 @@ Hierbei hilft uns das Gamer Motivation Model nach Yee. Auch dieses ist nicht per
 
 Wir entschieden uns daher, für das jetzige Projekt dieses Modell heranzuziehen. Anstatt direkt für eine Zielgruppe zu designen, die wir mit den aktuellen Modellen nicht objektiv genug bestimmen können, werden wir schlicht die wichtigsten durch Trine gestillten Bedürfnisse und somit ebenfalls die Zielgruppe spiegeln.
 
-# Trine
+## Legende:
 
-![](https://imgur.com/GGAx0ti.png)
-
-### Legende:
+Wir befüllen das Modell wie folgt:
 
 * **Rot:** stark erfüllt
 * **Gelb:** erfüllt
 * **Grün:** weniger erfüllt
 * **Grau:** nicht erfüllt
 
-**Destruction:** Durch das Zerstören von einigen Hindernissen mit Gewalt und das eingestreute Töten von Gegnern ist dieses Bedürfnis leicht erfüllt.
-**Excitement:** Dieses Bedürfnis ist nicht erfüllt. Gerade der stressfreie Spielstil kam bei der Zielgruppe gut an.
-**Competition:** Das Spiel hat keinen Highscore oder andere Möglichkeiten, seine Leistung mit der von anderen Spielern zu vergleichen. Jeglicher Multiplayer ist Co-op. Das Bedürfnis ist nicht erfüllt.
-**Community:** Leicht erfüllt, durch den lokalen Multiplayer.
-**Challenge:** Leicht erfüllt, durch den niedrigen Schwierigkeitsgrad der Puzzles.
-**Strategy:** Nicht erfüllt, da der Spieler keine sich langfristig auswirkenden Entscheidungen fällen muss.
-**Completion:** Das Lösen aller Rätsel und Meistern aller Level ist Kern des Spiels. Gemeinsam mit Collectables in Form von Secrets und Experience ist dieses Bedürfnis stark erfüllt.
-**Power:** Die Charaktere erhalten neue Fähigkeiten und mehr Tools, um Probleme zu lösen - beispielsweise brennende Schwerter oder Pfeile. Dieses Bedürfnis ist also erfüllt.
-**Fantasy:** Die Märchennarrative liegt ebenfalls im Kern des Spiels. Dieses Bedürfnis ist stark erfüllt.
-**Story:** Die Story erfindet das Rad nicht neu, ist aber vorhanden und funktioniert. Leicht erfüllt.
-**Design:** Es gibt keine Möglichkeiten für den Spieler, seine Persönlichkeit in das Spiel zu tragen und sich zu entfalten. Nicht erfüllt.
-**Discovery:** Das Finden von Lösungen durch Experimentieren (_Tinker. Experiment._) mit der interaktiven Physik ist Kern des Spiels, damit ist dieses Bedürfnis stark erfüllt.
+# Trine
+
+![](https://imgur.com/GGAx0ti.png)
+
+## Begründung
+
+* **Destruction:** Durch das Zerstören von einigen Hindernissen mit Gewalt und das eingestreute Töten von Gegnern ist dieses Bedürfnis leicht erfüllt.
+* **Excitement:** Dieses Bedürfnis ist nicht erfüllt. Gerade der stressfreie Spielstil kam bei der Zielgruppe gut an.
+* **Competition:** Das Spiel hat keinen Highscore oder andere Möglichkeiten, seine Leistung mit der von anderen Spielern zu vergleichen. Jeglicher Multiplayer ist Co-op. Das Bedürfnis ist nicht erfüllt.
+* **Community:** Leicht erfüllt, durch den lokalen Multiplayer.
+* **Challenge:** Leicht erfüllt, durch den niedrigen Schwierigkeitsgrad der Puzzles.
+* **Strategy:** Nicht erfüllt, da der Spieler keine sich langfristig auswirkenden Entscheidungen fällen muss.
+* **Completion:** Das Lösen aller Rätsel und Meistern aller Level ist Kern des Spiels. Gemeinsam mit Collectables in Form von Secrets und Experience ist dieses Bedürfnis stark erfüllt.
+* **Power:** Die Charaktere erhalten neue Fähigkeiten und mehr Tools, um Probleme zu lösen - beispielsweise brennende Schwerter oder Pfeile. Dieses Bedürfnis ist also erfüllt.
+* **Fantasy:** Die Märchennarrative liegt ebenfalls im Kern des Spiels. Dieses Bedürfnis ist stark erfüllt.
+* **Story:** Die Story erfindet das Rad nicht neu, ist aber vorhanden und funktioniert. Leicht erfüllt.
+* **Design:** Es gibt keine Möglichkeiten für den Spieler, seine Persönlichkeit in das Spiel zu tragen und sich zu entfalten. Nicht erfüllt.
+* **Discovery:** Das Finden von Lösungen durch Experimentieren (_Tinker. Experiment._) mit der interaktiven Physik ist Kern des Spiels, damit ist dieses Bedürfnis stark erfüllt.
 
 # Manikins
 
