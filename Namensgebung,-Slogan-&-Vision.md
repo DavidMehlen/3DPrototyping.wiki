@@ -34,7 +34,7 @@ Unsere Absicht ist es, ein Spiel zu kreieren, welches unser Wachstum als Game De
 #### Für das Spiel
 
 * Märchennarrative einfangen
-* Artstyle & Setting finden, dei auch ohne gestalterischen Aufwand auskommen
+* Artstyle & Setting finden, die auch ohne gestalterischen Aufwand auskommen
 * eigene Physikengine schreiben
 
 ### Maßnahmen
