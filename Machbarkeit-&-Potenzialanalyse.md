@@ -81,7 +81,7 @@ Ebenfalls muss ich mir Kenntnisse in 3D-Modelling und Sound Design aneignen. Her
 * Dokumente ausgestalten durch berufliche Vorerfahrung und familieneigene Druckerei
 * gute Deutschkenntnisse
 * Programmierung (C++, C#, Python, Pascal), am liebsten Gameplay und Balancing
-* Schnelles Lernen
+* Schnelles Lernen und hohe Arbeitsbereitschaft
 * Vorerfahrungen in hobbymäßigem Game Development (Sound Design, Sprite Art)
 
 ## Was kann wer nicht?
