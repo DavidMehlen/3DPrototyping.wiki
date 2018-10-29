@@ -46,7 +46,7 @@
 
 - [ ] Artikel zu Designdokumentation lesen
 - [x] Review Slogan/Name etc
-- [ ] Review Papierprototyp
+- [x] Review Papierprototyp
 - [x] Erweiterung der Logline zur Tagline (original + eigene)
 - [x] Name (Unternehmen und unser Spiel) und Slogan
 - [x] Vision - Ziele (auch persönliche) und Maßnahmen
