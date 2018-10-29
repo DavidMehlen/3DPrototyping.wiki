@@ -106,6 +106,16 @@ Wir befüllen das Modell wie folgt:
 * **Design:** Es gibt keine Möglichkeiten für den Spieler, seine Persönlichkeit in das Spiel zu tragen und sich zu entfalten. Nicht erfüllt.
 * **Discovery:** Das Finden von Lösungen durch Experimentieren (_Tinker. Experiment._) mit der interaktiven Physik ist Kern des Spiels, damit ist dieses Bedürfnis stark erfüllt.
 
+## Vergleich zu "Trine"
+
+Die Unterschiede zu Trine sind folgende:
+
+* **Community** ist nicht erfüllt (war leicht erfüllt).
+* **Challenge** ist erfüllt (war leicht erfüllt).
+* **Power** ist leicht erfüllt (war erfüllt).
+
+Wir erkennen die Fokussierung des Spiels auf die Puzzle und die Streichung der Gegner.
+
 # Persona(s)
 
 ## Timothy Rine
