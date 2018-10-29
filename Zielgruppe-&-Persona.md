@@ -61,7 +61,7 @@ Wir entschieden uns daher, für das jetzige Projekt dieses Modell heranzuziehen.
 
 # Trine
 
-![](https://imgur.com/lso7Dfw.png)
+![](https://imgur.com/GGAx0ti.png)
 
 ### Legende:
 
@@ -76,7 +76,7 @@ Grau: nicht erfüllt
 
 ## Timothy Rine
 
-![](https://imgur.com/GGAx0ti.png)
+
 
 **Alter:**      24
 
