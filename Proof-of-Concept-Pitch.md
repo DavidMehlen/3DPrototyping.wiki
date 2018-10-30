@@ -2,8 +2,8 @@ Jetzt sind wir dran! Wir sind die "Technomancers" und unsere Aufgabe ist es, Tri
 
 Um etwas klonen zu können, muss man erstmal herausfinden, was es genau ist:
 
-_"Trine is a physics-based jump’n’run game that features three characters in a quest to save the fantasy kingdom from evil. _
-_To break the spell of Trine, the three heroes must find clever solutions to challenges presented by hazardous puzzles and threatening enemies. _
+_"Trine is a physics-based jump’n’run game that features three characters in a quest to save the fantasy kingdom from evil._
+_To break the spell of Trine, the three heroes must find clever solutions to challenges presented by hazardous puzzles and threatening enemies._
 _The gameplay is based on fully interactive physics – each character’s different abilities and tactics can be used to invent new ways to overcome obstacles and save the kingdom!”_
 
 Zur Verdeutlichung hier ein Screenshot des Games.
