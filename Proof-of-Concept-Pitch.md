@@ -20,7 +20,7 @@ Solche, oft ein wenig schwerere Rätsel löst der Spieler für etwa 10 Stunden, 
 
 Welche Bedürfnisse erfüllt dieses Spiel?
 
-Diese hier! Wir erkennen, dass die Fantasy, das sich in eine Rolle hineinversetzen, die Märchenerzählung zusammen mit dem Rumprobieren, wie man jetzt über diese Schlucht kommt den absoluten Kern des Spiels ausmachen. Das darf durch die Klonung nicht angefasst werden.
+Diese hier! Wir erkennen, dass die Fantasy, das sich in eine Rolle hineinversetzen, die Märchenerzählung zusammen mit dem Rumprobieren, wie man jetzt über diese Schlucht kommt den absoluten Kern des Spiels ausmachen. Der Action Part, das Gegner töten und das manchmal stressige Gameplay kam bei den meisten nicht gut an, und sorgt bestenfalls für Abwechslung. Der Kern jedoch darf durch die Klonung nicht angefasst werden.
 
 ***
 
@@ -35,4 +35,6 @@ _Es handelt von drei hölzernen Helden, die sich durch das Königreich der Fanta
 _Finde kreative Lösungen für die vollständig physikbasierten Puzzles, indem du die einzigartigen Fähigkeiten der drei Helden miteinander kombinierst._
 _Doch gib Acht! Der Boden ist Lava!_
 
-Wir wollen Trine nicht nur klonen, wir wollen die Essenz destillieren das Spiel von Grund auf - auf seinen Stärken - neu aufziehen. Wir haben Störfaktoren innerhalb des Designs des Games identifiziert und gestrichen, um so ein Spiel zu kreieren, was "trine"iger als Trine selbst ist.
+Wir wollen Trine nicht nur klonen, wir wollen die Essenz destillieren das Spiel von Grund auf - auf seinen Stärken - neu aufziehen. Wir haben Störfaktoren, die Gegner und den Stress, innerhalb des Designs des Games identifiziert und gestrichen, um so ein Spiel zu kreieren, was "trine"iger als Trine selbst ist - ohne Ablenkungen.
+
+Wir hoffen wir konnten euch damit einen informativen und unterhaltenden Einblick in unser Projekt geben. Wir sind die "Technomancer" und stehen nun offen für Fragen.
