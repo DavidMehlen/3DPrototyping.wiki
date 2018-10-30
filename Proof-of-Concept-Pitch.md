@@ -35,4 +35,4 @@ _Es handelt von drei hölzernen Helden, die sich durch das Königreich der Fanta
 _Finde kreative Lösungen für die vollständig physikbasierten Puzzles, indem du die einzigartigen Fähigkeiten der drei Helden miteinander kombinierst._
 _Doch gib Acht! Der Boden ist Lava!_
 
-Wir wollen Trine nicht nur klonen, wir wollen die Essenz destillieren das Spiel von Grund auf auf seinen Stärken neu aufziehen. Wir haben Störfaktoren innerhalb des Designs des Games identifiziert und gestrichen, um so ein Spiel zu kreieren, was mehr Trine als Trine selbst ist.
+Wir wollen Trine nicht nur klonen, wir wollen die Essenz destillieren das Spiel von Grund auf - auf seinen Stärken - neu aufziehen. Wir haben Störfaktoren innerhalb des Designs des Games identifiziert und gestrichen, um so ein Spiel zu kreieren, was "trine"iger als Trine selbst ist.
