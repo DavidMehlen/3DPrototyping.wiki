@@ -26,7 +26,7 @@ Diese hier! Wir erkennen, dass die Fantasy, das sich in eine Rolle hineinversetz
 
 Wir wissen nun also, was Trine ist, aber was genau haben wir daraus gemacht?
 
-Trine erzählt in seinem Herzen eine Märchengeschichte. Wir wollen da voll reingrätschen und dorthin zurückgehen, wo wir alle unsere eigenen Märchen erfunden, erlebt, gelesen oder erzählt bekommen haben. An einen Ort, an dem unsere Fantasie ihren Ursprung hat.
+Trine erzählt in seinem Herzen eine Märchengeschichte. Wir wollen genau dort ansetzen und dorthin zurückgehen, wo wir alle unsere eigenen Märchen erfunden, erlebt, gelesen oder erzählt bekommen haben. An einen Ort, an dem unsere Fantasie ihren Ursprung hat.
 
 (Flashy Clicky)
 
