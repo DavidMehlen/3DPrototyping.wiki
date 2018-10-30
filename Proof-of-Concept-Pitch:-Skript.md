@@ -37,6 +37,6 @@ _Es handelt von drei hölzernen Helden, die sich durch das Königreich der Fanta
 _Finde kreative Lösungen für die vollständig physikbasierten Puzzles, indem du die einzigartigen Fähigkeiten der drei Helden miteinander kombinierst._
 _Doch gib Acht! Der Boden ist Lava!_
 
-Wir wollen Trine nicht nur klonen, wir wollen die Essenz destillieren das Spiel von Grund auf - auf seinen Stärken - neu aufziehen. Wir haben Störfaktoren, die Gegner und den Stress, innerhalb des Designs des Games identifiziert und gestrichen, um so ein Spiel zu kreieren, was "trine"iger als Trine selbst ist - ohne Ablenkungen.
+Wir wollen Trine nicht nur klonen, wir wollen die Essenz destillieren und das Spiel von Grund auf - auf seinen Stärken - neu aufziehen: Auf den vollständig physikbasierten Puzzles. Wir haben Störfaktoren, die Gegner und den Stress, innerhalb des Designs des Games identifiziert und gestrichen, um so ein Spiel zu kreieren, was "trine"iger als Trine selbst ist - ohne Ablenkungen.
 
 Wir hoffen wir konnten euch damit einen informativen und unterhaltenden Einblick in unser Projekt geben. Wir sind die "Technomancer" und stehen nun offen für Fragen.
