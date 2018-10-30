@@ -1,6 +1,6 @@
 Jetzt sind wir dran! Wir sind die "Technomancers" und unsere Aufgabe ist es, Trine zu klonen.
 
-Um etwas klonen zu können, muss man erstmal herausfinden, was es genau ist:
+Um etwas klonen zu können, muss man erstmal herausfinden, was es genau ist. Zitat aus dem Original Trine Manual:
 
 _"Trine is a physics-based jump’n’run game that features three characters in a quest to save the fantasy kingdom from evil._
 _To break the spell of Trine, the three heroes must find clever solutions to challenges presented by hazardous puzzles and threatening enemies._
