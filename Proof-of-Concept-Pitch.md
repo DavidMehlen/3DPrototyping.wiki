@@ -18,7 +18,11 @@ Er kann sich aber auch in einen Wizard verwandeln, der einfach eine Brücke übe
 
 Solche, oft ein wenig schwerere Rätsel löst der Spieler für etwa 10 Stunden, besiegt dann den letzten Boss und das Spiel ist vorbei.
 
-(hier vielleicht Zielgruppe)
+Welche Bedürfnisse erfüllt dieses Spiel?
+
+Diese hier! Wir erkennen, dass die Fantasy, das sich in eine Rolle hineinversetzen, die Märchenerzählung zusammen mit dem Rumprobieren, wie man jetzt über diese Schlucht kommt den absoluten Kern des Spiels ausmachen. Das darf durch die Klonung nicht angefasst werden.
+
+***
 
 Wir wissen nun also, was Trine ist, aber was genau haben wir daraus gemacht?
 
