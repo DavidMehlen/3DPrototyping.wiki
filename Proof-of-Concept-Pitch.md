@@ -30,6 +30,8 @@ Trine erzählt in seinem Herzen eine Märchengeschichte. Wir wollen da voll rein
 
 (Flashy Clicky)
 
+In das Kinderzimmer von damals - mit der Technik von heute.
+
 _"Manikins" ist ein physikbasiertes Jump'n'Run Spiel._
 _Es handelt von drei hölzernen Helden, die sich durch das Königreich der Fantasie (dieses Kinderzimmer) kämpfen, um sich von dem Zauber zu befreien, der ihre Seelen in einem Körper vereint._
 _Finde kreative Lösungen für die vollständig physikbasierten Puzzles, indem du die einzigartigen Fähigkeiten der drei Helden miteinander kombinierst._
