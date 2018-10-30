@@ -2,9 +2,9 @@ Jetzt sind wir dran! Wir sind die "Technomancers" und unsere Aufgabe ist es, Tri
 
 Um etwas klonen zu können, muss man erstmal herausfinden, was es genau ist:
 
-"Trine is a physics-based jump’n’run game that features three characters in a quest to save the fantasy kingdom from evil. 
-To break the spell of Trine, the three heroes must find clever solutions to challenges presented by hazardous puzzles and threatening enemies. 
-The gameplay is based on fully interactive physics – each character’s different abilities and tactics can be used to invent new ways to overcome obstacles and save the kingdom!”
+_"Trine is a physics-based jump’n’run game that features three characters in a quest to save the fantasy kingdom from evil. _
+_To break the spell of Trine, the three heroes must find clever solutions to challenges presented by hazardous puzzles and threatening enemies. _
+_The gameplay is based on fully interactive physics – each character’s different abilities and tactics can be used to invent new ways to overcome obstacles and save the kingdom!”_
 
 Zur Verdeutlichung hier ein Screenshot des Games.
 
@@ -16,8 +16,19 @@ Der Spieler kann jetzt per Knopfdruck den Ritter in eine Diebin verwandeln, die 
 
 Er kann sich aber auch in einen Wizard verwandeln, der einfach eine Brücke über die Schlucht baut.
 
-"Manikins" ist ein physikbasiertes Jump'n'Run Spiel. 
-Es handelt von drei hölzernen Helden, die sich durch das Königreich der Fantasie kämpfen, um sich von dem Zauber zu befreien, der ihre Seelen in einem Körper vereint.
-Finde kreative Lösungen für die vollständig physikbasierten Puzzles, indem du die einzigartigen Fähigkeiten der drei Helden miteinander kombinierst.
-Doch gib Acht! Der Boden ist Lava!
+Solche, oft ein wenig schwerere Rätsel löst der Spieler für etwa 10 Stunden, besiegt dann den letzten Boss und das Spiel ist vorbei.
 
+(hier vielleicht Zielgruppe)
+
+Wir wissen nun also, was Trine ist, aber was genau haben wir daraus gemacht?
+
+Trine erzählt in seinem Herzen eine Märchengeschichte. Wir wollen da voll reingrätschen und dorthin zurückgehen, wo wir alle unsere eigenen Märchen erfunden, erlebt, gelesen oder erzählt bekommen haben. An einen Ort, an dem unsere Fantasie ihren Ursprung hat.
+
+(Flashy Clicky)
+
+_"Manikins" ist ein physikbasiertes Jump'n'Run Spiel. _
+_Es handelt von drei hölzernen Helden, die sich durch das Königreich der Fantasie kämpfen, um sich von dem Zauber zu befreien, der ihre Seelen in einem Körper vereint._
+_Finde kreative Lösungen für die vollständig physikbasierten Puzzles, indem du die einzigartigen Fähigkeiten der drei Helden miteinander kombinierst._
+_Doch gib Acht! Der Boden ist Lava!_
+
+Wir wollen Trine nicht nur klonen, wir wollen die Essenz destillieren das Spiel von Grund auf auf seinen Stärken neu aufziehen. Wir haben Störfaktoren innerhalb des Designs des Games identifiziert und gestrichen, um so ein Spiel zu kreieren, was mehr Trine als Trine selbst ist.
