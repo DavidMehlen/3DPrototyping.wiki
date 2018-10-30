@@ -9,7 +9,6 @@
 
 ## Woche 1
 
-* [Durchdringung der Aufgabenstellung](https://github.com/ChibiTaneki/3DPrototyping/wiki/_new)
 * [Trine: Erste Spielanalyse](https://github.com/ChibiTaneki/Project_Glom/wiki/Erste-Spielanalyse:-Trine)
 * [Trine: Ausführliche Spielanalyse](https://github.com/ChibiTaneki/Project_Glom/wiki/Ausf%C3%BChrliche-Spielanalyse:-Trine)
 * [Trine: Core Gameplay Mechanik nach Kim Charmie](https://github.com/ChibiTaneki/Project_Glom/wiki/Trine:-Core-Gameplay-Mechanik-nach-Kim-Charmie)
