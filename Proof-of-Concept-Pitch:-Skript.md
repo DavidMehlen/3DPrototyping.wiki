@@ -34,8 +34,8 @@ In das Kinderzimmer von damals - mit der Technik von heute.
 
 _"Manikins" ist ein physikbasiertes Jump'n'Run Spiel._
 _Es handelt von drei hölzernen Helden, die sich durch das Königreich der Fantasie (dieses Kinderzimmer) kämpfen, um sich von dem Zauber zu befreien, der ihre Seelen in einem Körper vereint._
-_Finde kreative Lösungen für die vollständig physikbasierten Puzzles, indem du die einzigartigen Fähigkeiten der drei Helden miteinander kombinierst._
-_Doch gib Acht! Der Boden ist Lava!_
+_Man findet kreative Lösungen für die vollständig physikbasierten Puzzles, indem man die einzigartigen Fähigkeiten der drei Helden miteinander kombiniert._
+_Doch Vorsicht! Der Boden ist Lava!_
 
 Wir wollen Trine nicht nur klonen, wir wollen die Essenz destillieren und das Spiel von Grund auf - auf seinen Stärken - neu aufziehen: Auf den vollständig physikbasierten Puzzles. Wir haben Störfaktoren, die Gegner und den Stress, innerhalb des Designs des Games identifiziert und gestrichen, um so ein Spiel zu kreieren, was "trine"iger als Trine selbst ist - ohne Ablenkungen.
 
