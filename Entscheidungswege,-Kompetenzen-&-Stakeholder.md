@@ -56,8 +56,9 @@ In unserem kleinen Projekt im Rahmen des Studiums sind es unsere Zielgruppe (Com
 **Entwickler**
   *  Marco Stano
   *  David Mehlen
+  *  Eva Goodnight
 
-**betreuende Dozenten**
+**Betreuende Dozenten**
   *  Prof. Michael Hebel MA
   *  Prof. DR.-Ing. Daniel Görlich
 
