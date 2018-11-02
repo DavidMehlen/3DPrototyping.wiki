@@ -51,6 +51,11 @@
 ### Offene Tasks bis 6.11.
 
 - [ ] vorzeigbarer Prototyp
+  - Prototyp wurde in Stufen eingeteilt:
+    - Stufe 1: Der Player kann sich Bewegen und Springen. 2 statische Plattformen, ein Hebel, ein Button, 2 Türen und eine Wippe als Brücke.
+    - Stufe 2: Plattformen hängen an Ketten an Wippe.
+    - Stufe 3: Spieler kann Cubes levitieren, Button nur true, wenn Gewicht darauf.
+    - Stufe 4: Spieler kann Cubes beschwören. Nur ein Cube kann gleichzeitig existieren.
 
 ### Geschlossene Tasks bis 30.10.
 
