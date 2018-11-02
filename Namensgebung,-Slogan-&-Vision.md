@@ -6,6 +6,8 @@
 
 Unser 2-Mann-Team besteht aus zwei programmierstarken Personen, daher legen wir unseren Fokus auf Qualität der technischen Umsetzung. Nach außen hin wollen wir mit dem Logo und der Schriftart ausstrahlen, dass wir Tech-Nerds und Liebhaber von Oldschool-Games sind.
 
+Nachtrag: Neuzugang Eva Goodnight. Keine weiteren Änderungen.
+
 # Unser Slogan
 
 **_"Raising the bar."_**
