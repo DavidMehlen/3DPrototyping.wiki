@@ -1,5 +1,7 @@
 # Unser Potenzial
 
+## Eva Goodnight
+
 ## David Mehlen
 
 ### Was möchte ich an diesem Projekt für Erfahrungszuwachs sammeln?
@@ -66,6 +68,15 @@ Ebenfalls muss ich mir Kenntnisse in 3D-Modelling und Sound Design aneignen. Her
 
 ## Was kann wer besonders gut?
 
+### Eva Goodnight
+
+* Projektmanagement durch vorhergehende Ausbildung
+* Teamfähigkeit
+* gute Deutsch- und Englischkenntnisse
+* schnelles Lernen
+* sehr ehrgeizig und hohe Arbeitsbereitschaft
+* Präsentierfähigkeit
+
 ### David Mehlen
 
 * Programmierung (Websites, C#, C++)
@@ -86,6 +97,14 @@ Ebenfalls muss ich mir Kenntnisse in 3D-Modelling und Sound Design aneignen. Her
 
 ## Was kann wer nicht?
 
+### Eva Goodnight
+
+* 3D-Gestaltung
+* wenig Programmiererfahrung
+* Sound Design
+* keine Websites programmieren
+* Burnoutrisiko
+
 ### David Mehlen
 
 * keine gestalterischen Module besucht
@@ -94,6 +113,7 @@ Ebenfalls muss ich mir Kenntnisse in 3D-Modelling und Sound Design aneignen. Her
 * Sound Design
 * Präsentationen/Pitches
 * Deutschkenntnisse
+* Burnoutrisiko
 
 ### Marco Stano
 
@@ -101,6 +121,8 @@ Ebenfalls muss ich mir Kenntnisse in 3D-Modelling und Sound Design aneignen. Her
 * keine gestalterischen Module besucht
 * Websites programmieren
 * keine Vorerfahrungen in agilen Gruppenarbeiten
+* niedrige Effizienz auf Fremdgeräten
+* Burnoutrisiko
 
 # Fragestellung: Was benötigen wir für die Umsetzung?
 
@@ -140,11 +162,11 @@ Wir müssen uns Hilfe von Kommilitonen einholen, die 3D-Module besucht haben und
 * Zeitbegrenzung von 10 Wochen.
 * Kein Budget, nur private, freiwillige Ausgaben.
 * 3D-Prototyping ist nicht unser einziges Modul, folglich müssen wir Game Engines & Scriptung und Projektmanagement in unserer Zeitplanung berücksichtigen.
-* Ein Gruppenmitglied (Marco Stano) hat Tutorenverpflichtungen in der zweiten Hälfte des Projektzeitraums.
-* Das Modul verlangt einen dreidimensionalen Prototypen.
+* Ein Gruppenmitglied hat Tutorenverpflichtungen in der zweiten Hälfte des Projektzeitraums.
 
 **Restriktionen, die sich aus der Aufgabenstellung ergeben:**
 
+* Das Modul verlangt einen dreidimensionalen Prototypen.
 * Wir sollen Trine klonen, folglich die Essenz des Spiels identifizieren, herauskristallisieren und kopieren. Eigene Ergänzungen und Abstriche dürfen die Essenz nicht verfälschen.
 * Das Spielgenre muss eingehalten werden.
 
