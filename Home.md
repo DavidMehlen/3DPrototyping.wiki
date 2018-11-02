@@ -29,6 +29,9 @@
 
 ### Eva:
 
+- [ ] In Wiki einarbeiten
+- [ ] Persönlichkeitsfragen beantworten
+
 ### David:
 
 - [ ] Website aufsetzen
@@ -44,7 +47,11 @@
 - [ ] Korrekturlesen
 - [ ] Wiki vereinheitlichen (DDD?)
 
-### Offene Tasks bis 30.10.
+### Offene Tasks bis 6.11.
+
+- [ ] vorzeigbarer Prototyp
+
+### Geschlossene Tasks bis 30.10.
 
 - [ ] Artikel zu Designdokumentation lesen
 - [x] Review Slogan/Name etc
