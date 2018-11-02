@@ -46,6 +46,7 @@
 - [ ] Sitzungsprotokoll überarbeiten
 - [ ] Korrekturlesen
 - [ ] Wiki vereinheitlichen (DDD?)
+- [ ] Einarbeitung in Blender
 
 ### Offene Tasks bis 6.11.
 
