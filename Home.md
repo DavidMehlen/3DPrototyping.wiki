@@ -29,8 +29,8 @@
 
 ### Eva:
 
-- [ ] In Wiki einarbeiten
-- [ ] Persönlichkeitsfragen beantworten
+- [x] In Wiki einarbeiten
+- [x] Persönlichkeitsfragen beantworten
 
 ### David:
 
