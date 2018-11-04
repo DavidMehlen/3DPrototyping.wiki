@@ -27,4 +27,4 @@
 
 # Task List
 
-[https://github.com/ChibiTaneki/3DPrototyping/wiki/Aufgabenverteilung](Task List)
+[Task List](https://github.com/ChibiTaneki/3DPrototyping/wiki/Aufgabenverteilung)
