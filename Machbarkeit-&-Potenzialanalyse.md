@@ -2,12 +2,20 @@
 
 ## Eva Goodnight
 
+### Was möchte ich an diesem Projekt für Erfahrungszuwachs sammeln?
+
+### Welche Rolle möchte ich gerne übernehmen?
+
+### Was möchte ich in 10 Jahren erreichen?
+
+### Was muss ich eigentlich alles tun, um dieses Spiel umsetzen?
+
 ## David Mehlen
 
 ### Was möchte ich an diesem Projekt für Erfahrungszuwachs sammeln?
 
 Während diesem Projekt, habe ich vor meine Kenntnisse mit der 3D-Programmierung zu erweitern, weil im Studium ich nur Projekte/Spiele programmiert habe, die 2D basiert sind. Desweitern werde ich meine erste Erfahrung mit einer 3D Game-Engine haben. Der Hauptfokus wäre das Erlernen und die Handhabung der Game-Engine.
- Trine ist ein 3D gerendertes Spiel, welches eine 2D Spieleebene nutzt. Deswegen wäre es gut, wenn ich im Laufe des Projekts ein Basiswissen an 3D Modellierung aneignen kann um für unseren Klon „zufriedenstellende“ Model zu erstellen, die wir auch nutzen.
+Trine ist ein 3D gerendertes Spiel, welches eine 2D Spieleebene nutzt. Deswegen wäre es gut, wenn ich mir im Laufe des Projekts ein Basiswissen an 3D Modellierung aneignen kann um für unseren Klon „zufriedenstellende“ Model zu erstellen, die wir auch nutzen.
 
 ### Welche Rolle möchte ich gerne übernehmen?
 
