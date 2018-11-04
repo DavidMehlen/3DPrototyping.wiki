@@ -28,7 +28,7 @@
     - Stufe 3: Spieler kann Cubes levitieren, Button nur true, wenn Gewicht darauf.
     - Stufe 4: Spieler kann Cubes beschwören. Nur ein Cube kann gleichzeitig existieren.
 
-### Geschlossene Tasks bis 30.10.
+### Tasks bis 30.10.
 
 - [ ] Artikel zu Designdokumentation lesen
 - [x] Review Slogan/Name etc
