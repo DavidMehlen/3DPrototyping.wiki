@@ -8,9 +8,15 @@ Durch dieses Projekt besteht für mich die Möglichkeit sich mit der 3D-Modellie
  
 ### Welche Rolle möchte ich gerne übernehmen?
 
+Da ich erst verspätet zum Team gestoßen bin (01.11.2018), habe ich mich mit dem Team zusammen gesetzt und wir haben uns über die bisherige Rollenverteilung ausgetauscht. Anschließend haben wir und über die jeweiligen Stärken und Schwächen ausgetauscht. Daraufhin war klar, da meine Stärken in schriftlichen Ausarbeitungen und Teammanagement liegen, dass diese Rollen mir zugewiesen werden. So kann ich meine Teammitglieder am Besten unterstützen.
+
 ### Was möchte ich in 10 Jahren erreichen?
 
+Etwas untypisch in Bezug auf ein dieses Studium, möchte ich jedoch nicht in der Gamesbranche arbeiten. Am liebsten würde ich meine Ausbildung (Rechtsanwaltsfachangestellte) mit diesem Studium koppeln. Vielleicht werde ich noch meinen Rechtsfachwirt machen, so kann ich offizielle Rechtsberatung geben. Sollte ich diese Kopplung jedoch nicht funktionieren, so würde ich gerne in der Industrie mein durch das Studium erlangtes Fachwissen unter Beweis stelle.
+
 ### Was muss ich eigentlich alles tun, um dieses Spiel umsetzen?
+
+Meine Hauptaufgabe für dieses Spiel wird es sein, darauf zu achten, dass Deadlines eingehalten werden und das sich meine Teammitglieder nicht übernehmen. Ich bin für die schriftlichen Ausarbeitungen zuständig, damit werde ich auch die Dokumentationsaufgaben übernehmen. Kurz gesagt bin ich diejenige die meinen Teammitgliedern auf die Nerven gehen wird und ihnen ständig mit irgendwelchen Dringlichkeiten im Ohr liegen werden. :) Aber auch diese Aufgabe ist eine wichtige, da man auf die einzelnen Priorisierungen achten muss. D.h. ich muss den Überblick behalten. 
 
 ## David Mehlen
 
@@ -30,7 +36,7 @@ Deswegen will ich meinen Fokus neben der Programmierung auch auf das Game Design
 
 Bevorzugend arbeite ich gemeinsam mit Freunden in einem Studio, in welches wir dann unsere Spiele entwickeln. Jedoch bin ich mir sehr bewusst, dass so ein Ziel sehr wünschenswert ist und nicht der Realität entspricht. Weswegen man sein Fokus auf dieses Ziel nur setzen soll, wenn man bereit ist in die Richtung hinzu arbeiten.
 
-Da ich während dem Studium mich immer mehr für den programmiertechnischen Bereich hinarbeite, welches meine Programmiererfähigkeiten und Kenntnisse ausweiten. Weswegen ich hoffentlich in ein Studium eingestellt werden könnte, welches aber dann nicht mit Freunden selbst gegründet werde.
+Da ich während dem Studium mich immer mehr für den programmiertechnischen Bereich hinarbeite, welches meine Programmierfähigkeiten und Kenntnisse ausweiten. Weswegen ich hoffentlich in ein Studium eingestellt werden könnte, welches aber dann nicht mit Freunden selbst gegründet werde.
 
 ### Was muss ich eigentlich alles tun, um dieses Spiel umsetzen?
 
@@ -55,7 +61,7 @@ Persönlich ist mir vor allem eine Sache wichtig: Ich will testen, was ich meine
 
 ### Welche Rolle möchte ich übernehmen?
 
-Aufgrund meiner beruflichen Laufbahn als Offizier der Bundeswehr und meiner Persönlichkeit neige ich dazu, gerne die Kontrolle und Verantwortung für ein Projekt zu übernehmen. Als Führungspersönlichkeit fühle ich mich am sichersten, da ich am meisten Einfluss auf den Ausgang einer Situation. Ich bemühe mich stets um einen klaren Überblick über die Situation und sehe es als meine Aufgabe, dass meine Teammitglieder sich ungestört auf ihren Aufgabenbereich konzentrieren können.
+Aufgrund meiner beruflichen Laufbahn als Offizier der Bundeswehr und meiner Persönlichkeit neige ich dazu, gerne die Kontrolle und Verantwortung für ein Projekt zu übernehmen. Als Führungspersönlichkeit fühle ich mich am sichersten, da ich am meisten Einfluss auf den Ausgang einer Situation habe. Ich bemühe mich stets um einen klaren Überblick über die Situation und sehe es als meine Aufgabe, dass meine Teammitglieder sich ungestört auf ihren Aufgabenbereich konzentrieren können.
 Unsere Gruppe besteht nur aus zwei Personen, daher werden denke ich beide Gruppenmitglieder alles machen müssen. Wir sind beide eher die Programmierer, jedoch habe ich etwas mehr Erfahrung in Game Design – wahrscheinlich werden sich die Rollen dementsprechend automatisch verteilen.
 
 Am meisten Spaß habe ich am Programmieren von crispem Gameplay und an Balancing. Ich erinnere mich daran, wie ich in Programmieren II mehrere Tage allein daran saß, dass der Sprung des Spielercharakters sich gut anfühlt. Da gehe ich auf.
