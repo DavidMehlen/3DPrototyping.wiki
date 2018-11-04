@@ -4,7 +4,7 @@
 
 ### Was möchte ich an diesem Projekt für Erfahrungszuwachs sammeln?
 
-Durch dieses Projekt besteht für mich die Möglichkeit sich mit der 3D-Modellierung vertraut zu machen bzw. mir Grundkenntnisse anzueignen. Dazu kann ich erste Grundkenntnisse im Umgang mit der Game-Engine Unity. Welche mir im späteren Verlauf des Studiums durch Anwendung in anderen Modulen vertrauter werden wird.
+Durch dieses Projekt besteht für mich die Möglichkeit sich mit der 3D-Modellierung vertraut zu machen bzw. mir Grundkenntnisse anzueignen. Dazu kann ich erste Grundkenntnisse im Umgang mit der Game-Engine Unity erlangen. Welche mir im späteren Verlauf des Studiums durch Anwendung in anderen Modulen vertrauter werden wird.
  
 ### Welche Rolle möchte ich gerne übernehmen?
 
