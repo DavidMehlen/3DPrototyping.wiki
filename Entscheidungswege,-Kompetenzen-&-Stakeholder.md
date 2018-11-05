@@ -11,6 +11,7 @@ Da wir nur zwei Personen sind fallen Mehrheitsentscheidungen aus. Wir kennen uns
    * direkter und persönlicher Kontakt im Atelier der Kurfürstenanlage und im Privatumfeld
    * Discord
    * WhatsApp
+   * Trello
 
 **Wie wird der Forschritt des Projektes festgehalten?**
 
