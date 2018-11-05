@@ -8,7 +8,7 @@ Durch dieses Projekt besteht für mich die Möglichkeit sich mit der 3D-Modellie
  
 ### Welche Rolle möchte ich gerne übernehmen?
 
-Da ich erst verspätet zum Team gestoßen bin (01.11.2018), habe ich mich mit dem Team zusammen gesetzt und wir haben uns über die bisherige Rollenverteilung ausgetauscht. Anschließend haben wir und über die jeweiligen Stärken und Schwächen ausgetauscht. Daraufhin war klar, da meine Stärken in schriftlichen Ausarbeitungen und Teammanagement liegen, dass diese Rollen mir zugewiesen werden. So kann ich meine Teammitglieder am Besten unterstützen.
+Da ich erst verspätet zum Team gestoßen bin (02.11.2018), habe ich mich mit dem Team zusammen gesetzt und wir haben uns über die bisherige Rollenverteilung ausgetauscht. Anschließend haben wir und über die jeweiligen Stärken und Schwächen ausgetauscht. Daraufhin war klar, da meine Stärken in schriftlichen Ausarbeitungen und Teammanagement liegen, dass diese Rollen mir zugewiesen werden. So kann ich meine Teammitglieder am Besten unterstützen.
 
 ### Was möchte ich in 10 Jahren erreichen?
 
