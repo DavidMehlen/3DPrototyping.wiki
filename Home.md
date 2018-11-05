@@ -6,6 +6,7 @@
 * [Sitzungsprotokoll](https://github.com/ChibiTaneki/Project_Glom/wiki/Sitzungsprotokoll)
 * [Fragensammlung](https://github.com/ChibiTaneki/Project_Glom/wiki/Fragensammlung)
 * [Quellen](https://github.com/ChibiTaneki/Project_Glom/wiki/Quellen)
+* [Aufgabenverteilung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Aufgabenverteilung)
 
 ## Woche 1
 
@@ -25,6 +26,4 @@
 * [PBS, WBS, Aufwandsschätzung & Priorisierung](https://github.com/ChibiTaneki/3DPrototyping/wiki/PBS,-WBS,-Aufwandssch%C3%A4tzung-&-Priorisierung)
 * [Proof of Concept Pitch: Skript](https://github.com/ChibiTaneki/3DPrototyping/wiki/Proof-of-Concept-Pitch:-Skript)
 
-# Task List
 
-[Aufgabenverteilung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Aufgabenverteilung)
