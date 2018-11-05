@@ -50,4 +50,4 @@ Können wir Unitys Physikengine nutzen?
 
 Können wir die Unity Physikengine ausbauen?
 
-Der Rigibody von Player kann mit AddForce(0, playermovement * Time.deltaTime, 0) oder mit GetComponent<Rigidbody>().velocity = Vector3.up * jumpVelocity; bewegt werden, aber warum haben wir uns für GetComponent<Rigidbody>().velocity = Vector3.up * jumpVelocity; entschieden?
+Der Rigibody von Player kann mit _rb.AddForce(0, playermovement * Time.deltaTime, 0)_ oder mit _GetComponent<Rigidbody>().velocity = Vector3.up * jumpVelocity;_ bewegt werden, aber warum haben wir uns für _GetComponent<Rigidbody>().velocity = Vector3.up * jumpVelocity;_ entschieden?
