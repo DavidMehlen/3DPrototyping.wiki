@@ -2,6 +2,7 @@
 
 - [x] In Wiki einarbeiten
 - [x] Persönlichkeitsfragen beantworten
+- [ ] Trello anlegen
 
 ### David:
 
