@@ -6,7 +6,6 @@
 
 David Mehlen
 
-
 Marco Stano
 
 *Themen:*
@@ -34,7 +33,6 @@ Marco Stano
 
 David Mehlen
 
-
 Marco Stano
 
 *Themen:*
@@ -46,7 +44,6 @@ Marco Stano
 1. Analyse verfeinern & schriftlich
 2. Core Gameplay Mechanik nach Kim Charmie zu definieren
 3. Entscheidungskriterien für Spielwahl begründen
-
 4. Machbarkeit und Potentialanalyse + persönliche Wünsche/Rolle
 5. Feature Set + Mind Map + ggf. Reduktion
 6. Papierprotoyp
@@ -64,7 +61,6 @@ Marco Stano
 
 David Mehlen
 
-
 Marco Stano
 
 *Themen:*
@@ -72,7 +68,6 @@ Marco Stano
 1. Analyse verfeinern & schriftlich
 2. Core Gameplay Mechanik nach Kim Charmie zu definieren
 3. Entscheidungskriterien für Spielwahl begründen
-
 4. Machbarkeit und Potentialanalyse + persönliche Wünsche/Rolle
 5. Feature Set + Mind Map + ggf. Reduktion
 6. Papierprotoyp
@@ -94,6 +89,18 @@ David Mehlen
 
 Marco Stano
 
+*Themen:*
+1. Analyse verfeinern & schriftlich
+2. Core Gameplay Mechanik nach Kim Charmie zu definieren
+3. Entscheidungskriterien für Spielwahl begründen
+4. Machbarkeit und Potentialanalyse + persönliche Wünsche/Rolle
+5. Feature Set + Mind Map + ggf. Reduktion
+6. Papierprotoyp
+7. Entscheidungswege/Kompetenzen klären + Stakeholder
+8. Zielgruppe/Persona(s) entwickeln
+
+*Was wurde erledigt:*
+
 * Erhebliche Reduktion der vorläufigen Feature Set Mind Map
 * Der obere Teil des Baumes wurde detaillierter ausgearbeitet und für sich reduziert
 * Erstellung des Papierprototypen
@@ -109,11 +116,38 @@ Marco Stano
 
 ## 22.10.2018
 
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+*Themen:*
+
+1. Analyse verfeinern & schriftlich
+2. Core Gameplay Mechanik nach Kim Charmie zu definieren
+3. Entscheidungskriterien für Spielwahl begründen
+4. Machbarkeit und Potentialanalyse + persönliche Wünsche/Rolle
+5. Feature Set + Mind Map + ggf. Reduktion
+6. Papierprotoyp
+7. Entscheidungswege/Kompetenzen klären + Stakeholder
+8. Zielgruppe/Persona(s) entwickeln
+
+*Was wurde erledigt:*
+
 * Erstellen der detaillierten Spielanalyse
 * Aufsetzen der Website
 * Logline Pitch zu Trine (Ist/Soll) wurde verfasst
 
 ## 23.10.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+*Themen:*
 
 **Folgende Aufgabenstellungen haben wir erhalten:**
 
