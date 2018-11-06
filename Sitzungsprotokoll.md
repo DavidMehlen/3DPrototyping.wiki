@@ -2,13 +2,38 @@
 
 ## 16.10.2018
 
+*Anwesend:*
+
+David Mehlen
+Marco Stano
+
+*Themen:*
+
 * Gruppeneinteilung (David Mehlen, Marco Stano)
 * Aufsetzen der Projektwiki
 * Spielwahl: Trine
 * Recherche und erstes Gameplay
 * Schreiben der ersten Spielanalyse
 
+*Was wurde erledigt:*
+
+* Gruppeneinteilung (David Mehlen, Marco Stano)
+* Aufsetzen der Projektwiki
+* Spielwahl: Trine
+* Recherche und erstes Gameplay
+* Schreiben der ersten Spielanalyse
+
+*Bis wann müssen die Aufgaben bearbeitet sein:*
+
+
 ## 17.10.2018
+
+*Anwesend:*
+
+David Mehlen
+Marco Stano
+
+*Themen:*
 
 * Erster Betreuter Kontakt.
 
@@ -24,10 +49,32 @@
 7. Entscheidungswege/Kompetenzen klären + Stakeholder
 8. Zielgruppe/Persona(s) entwickeln
 
+*Was wurde erledigt:*
+
 * Besprechung für Folgetag, Mittagessen im Hans im Glück ;)
 * Materialien von Herrn Maltry besorgt (Stromleisten & Monitore) und eigene (Whiteboard, Marker, Wischer)
 
 ## 18.10.2018
+
+*Anwesend:*
+
+David Mehlen
+Marco Stano
+
+*Themen:*
+
+1. Analyse verfeinern & schriftlich
+2. Core Gameplay Mechanik nach Kim Charmie zu definieren
+3. Entscheidungskriterien für Spielwahl begründen
+
+4. Machbarkeit und Potentialanalyse + persönliche Wünsche/Rolle
+5. Feature Set + Mind Map + ggf. Reduktion
+6. Papierprotoyp
+7. Entscheidungswege/Kompetenzen klären + Stakeholder
+8. Zielgruppe/Persona(s) entwickeln
+
+
+*Was wurde erledigt:*
 
 * Bearbeitung der Aufgaben 1-5, mit Ausnahme der persönlichen Fragen
 * Markierung von Analyse, Core Gameplay, Feature Set und Mind Map als vorläufig, da Recherche noch nicht abgeschlossen
