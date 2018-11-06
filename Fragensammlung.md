@@ -54,10 +54,10 @@ Der Rigibody von Player kann mit _rb.AddForce(0, playermovement * Time.deltaTime
 
 ___________________________________________________________________________________________________________
 
-# **Kreativ-Direktion:**
+# Kreativ-Direktion:
 
 
-# **Art-Direktion:**
+# Art-Direktion:
 
 
-# **Technische Direktion:**
+# Technische Direktion:
