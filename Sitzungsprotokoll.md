@@ -5,6 +5,8 @@
 *Anwesend:*
 
 David Mehlen
+
+
 Marco Stano
 
 *Themen:*
