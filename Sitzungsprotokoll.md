@@ -271,12 +271,53 @@ Marco Stano
 
 ![Mail Hebel](https://user-images.githubusercontent.com/40355411/48060450-43a83b00-e1bc-11e8-825b-c065ba494ce0.jpg)
 
+
+*Was wurde erledigt:*
+
+* Überarbeitung des Greenlight-Pitches 
+* Fertigstellung des Papierprototypen
+
+*Zusatz:*
+* Neues Gruppenmitglied: Eva Goodnight
+
 ## 31.10.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Themen:*
+
+![Mail Hebel](https://user-images.githubusercontent.com/40355411/48060450-43a83b00-e1bc-11e8-825b-c065ba494ce0.jpg)
+
+*Was wurde erledigt:*
 
 * Durchführung des Greenlight-Pitches mit Erfolg
 * Einarbeiten von Frau Goodnight
 
-## 2.11.2018
+## 01.11.2018
+
+Feiertag
+
+## 02.11.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Themen:*
+
+![Mail Hebel](https://user-images.githubusercontent.com/40355411/48060450-43a83b00-e1bc-11e8-825b-c065ba494ce0.jpg)
+
+*Was wurde erledigt:*
 
 * Aufbau des neuen Gruppenarbeitsplatzes
 * Überarbeiten der persönlichen Teile der Gruppendokumentation aufgrund des neuen Gruppenmitglieds
@@ -284,4 +325,43 @@ Marco Stano
 
 # Woche 4
 
-## 5.11.2018
+## 05.11.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Eva Goodnight
+
+*Abwesend:*
+
+Marco Stano (krank)
+
+*Themen:*
+
+![Mail Hebel](https://user-images.githubusercontent.com/40355411/48060450-43a83b00-e1bc-11e8-825b-c065ba494ce0.jpg)
+
+*Was wurde erledigt:*
+
+* Prototyp besprochen und weiter verfeinert
+* Trello eingerichtet
+
+## 06.11.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Themen:*
+
+Keine neuen Themen da Herr Hebel weiterhin krank ist.
+
+*Was wurde erledigt:*
+
+* Prototyp weiter verfeinert
+* Sitzungsprotokolle überarbeitet
+* Fragenkatalog angepasst
