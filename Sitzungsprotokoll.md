@@ -2,87 +2,44 @@
 
 ## 16.10.2018
 
-### Quick Summary:
-
-Gruppe eingeteilt, Wiki aufgesetzt, Spiel ausgesucht, Recherche zum Spiel und Spielanalyse gemeinsam.
-
-### Dokumentation:
-
-Nach der Gruppeneinteilung, mussten wir uns für ein Spiel entscheiden. Die Tier 1 & 2 Games haben wir abgewiesen, aus dem einfachen Grund, dass wir im Team sehr ergeizig sind und uns selbst herausfordern wollen. Schlussendlich haben wir uns für Trine entschieden, weil 2 Teams schon CounterSpy sich ausgesucht haben. In diesem Modul haben wir die Möglichkeit eine 3D-Game Engine zu nutzen und deshalb schien Dark Matter auf dem ersten Blick sehr uninteressant, weil es vom codemäßigen Aufwand nicht he­r­aus­for­dernd erschien. Daher fiel die Wahl auf Trine, weil wir hier eine Physik-Engine nutzen können um das Spiel zu klonen. 
-
-Nachdem wir uns für Trine entschieden hatten, hatten wir uns die Trine Enchanted Edition auf Steam besorgt. Diese Edition beinhaltete einmal die Remastered Version des Spiels, welche die Trine 2 Engine nutzte und die Original Version des Spiels von 2009.
-
-### Erste Eindrücke des Spiels nach den ersten +-20min Gameplay:
-
-Das Spiel fängt grundsätzlich mit Cutscenes und Narration an um den Spieler in die Welt von Trine einzubinden.
-Der Schritt des Spiels wird über eine Weltkarte aufgezeichnet, aber diese Weltkarte fungiert nicht als Hub-World. Desweitern gibt es nichts im Spiel was als Hub-World fungiert, sodass ein Replay eines Levels nicht möglich wäre ohne den Spielstand zu löschen. Diese Designentscheidung macht jedoch Sinn, wenn man im Kopf behält das dieses Spiel ein Märchen ist, sodass das Wiederspielen eines Levels narrativ unsinnig wäre.
-
-Die Steuerung des Spiels ist sehr simple und nicht alt zu komplex. Da es sich um einen Jump & Run handelt, kann der Spieler sich links und rechts bewegen. Mit den Tasten 1,2,3 werden die Charaktere immer gewechselt und mit Left- und Rightclick die Fähigkeiten des jeweiligen Charakters ausgeführt. Die UI hat einen recht simpleres Design, welches die Health- und Manabar von allen Charakter gleichzeitig anzeigt und highlightet mit welchem Charakter gespielt wird.
-
-Intuitiv versteht man welche Rolle jeder Charakter im Spiel haben soll. Der Ritter ist der Charakter, der sich um den Hack & Slash Aspekte des Spiels kümmern soll. Der Magier beeinflusst die Welt mit seinen Fähigkeiten und die Diebin ist ein mobiler Charakter mit Angriff.
-
-Die Gegner sind für die Abwechselung zum Puzzle Element des Spiels da. Man merkt das in den ersten Leveln der Hack & Slash Part des Spiels umgehen kann, indem man an einfach durch das Level durchsprintet. Wodurch der Hack & Slash in den ersten Level vielleicht unnötig sind.  
-
-Man hat aber das Gefühl, dass am Gameplay etwas fehlt oder eher unvollständig ist.
-Nach weiterer Recherche konnten wir ein Postmortem, welches die ganze Entwicklung des Spiels als chaotisch beschreibt, gefunden. 
-
+* Gruppeneinteilung (David Mehlen, Marco Stano)
+* Aufsetzen der Projektwiki
+* Spielwahl: Trine
+* Recherche und erstes Gameplay
+* Schreiben der ersten Spielanalyse
 
 ## 17.10.2018
 
-Erster Betreuter Kontakt.
+* Erster Betreuter Kontakt.
 
-### Folgende Aufgabenstellung erhalten:
+**Folgende Aufgabenstellung erhalten:**
 
 1. Analyse verfeinern & schriftlich
-2. Core Gameplay Mechanik nach Kim Charmie zu definieren (Zwiebel) 18.10.
+2. Core Gameplay Mechanik nach Kim Charmie zu definieren
 3. Entscheidungskriterien für Spielwahl begründen
+
 4. Machbarkeit und Potentialanalyse + persönliche Wünsche/Rolle
 5. Feature Set + Mind Map + ggf. Reduktion
 6. Papierprotoyp
 7. Entscheidungswege/Kompetenzen klären + Stakeholder
 8. Zielgruppe/Persona(s) entwickeln
 
-Besprechung für Folgetag, Mittagessen im Hans im Glück ;)
-Materialien von Herrn Maltry besorgt (Stromleisten & Monitore) und eigene (Whiteboard, Marker, Wischer).
+* Besprechung für Folgetag, Mittagessen im Hans im Glück ;)
+* Materialien von Herrn Maltry besorgt (Stromleisten & Monitore) und eigene (Whiteboard, Marker, Wischer)
 
 ## 18.10.2018
 
-### Quick Summary:
-
-Aufgaben 1-5 wurden gemeinsam bis auf die persönlichen Teile der Aufgaben bearbeitet. Analyse, Core, Feature Set und Mind Map wurden als vorläufig markiert, da Recherche noch nicht abgeschlossen ist. Es wurde das Ziel gesetzt, bis Montag das Spiel durchgespielt und eine detailliertere Analyse des Spiels fertiggestellt zu haben. Wenn notwendig, werden Core, Feature Set und Mind Map daraufhin angepasst.
-
-### Dokumentation:
-
-Wir erstellten eine erste Version des Kim Charmie Schalenmodells, indem wir der Meinung sind, dass die Core Mechanik die Jump&Run, Physik und Puzzle Aspekte des Spiels sind. Fähigkeiten, Gegner töten (Hack&Slash), Charakter wechseln, Charakter Death/Checkpoint, Collectibles in Form von Mana/Health und Bosse nur sekundäre Mechaniks wären. Einen Progress im Spiel erlangt man nur, indem man das Ende der Level erreicht, Collectibles in Form von PowerUps oder Erfahrungspunkte einsammelt oder sich auflevelt und Fähigkeiten freischaltet.
-
-![](https://imgur.com/uwTyuWz.png)
-
-Das Narrative in dem Spiel wäre eine Märchengeschichte, die in einem Fantasy-Mittelalter Setting abläuft. In welches 3 Helden im Trine gefangen sind und versuche durch eine Horde von Untoten durchzukämpfen mit dem Ziel das Trine zu lösen.
-
-Wir stellten uns die Frage wie wir als Team brauchen um eine Klonumsetzung des Spiel Trine umzusetzen. Dies unterteilen wir in 3 große Punkte, die wir benötigt, damit die Umsetzung wäre. Die Punkte sind in dem Fall Technologie, Kreation und Gestaltung. Bei Technologie haben wir 3 Engines verglichen und argumentiert warum wir uns für Unity entschieden.
-
-Mit dem Schalenmodell von Kim Charmie haben wir zusammengefasst, aus welchen Mechaniken Trine besteht und stellten uns die Frage was Trine überhaupt zu Trine macht. 
-
-Im Gestaltungsteil haben wir nochmal bewusst erläutert, dass das Spiel für unsere Art Fähigkeiten schon sehr ist, jedoch sind wir der Meinung, dass die Essenz des Spiels auch ohne hohe Qualität der Assets erreicht werden können. 
-
-Desweitern entschieden wir uns für einen Vertical Slice, da wir für den Klon jedes notwendige Feature in einer Demo einbauen wollen, die Trine als Trine ausmacht. Das ist nur mit dem Vertical Slice möglich wenn wir Gameplay, Art, usw… in Form von einer Demo darstellen wollen.
-
-Für die erste Mind Map Version haben wir eine simplere Version zusammengesetzt, damit wir die wichtigsten Hauptpunkte schon zusammenhaben und die Beziehungen zwischen den wichtigsten Haupt- und Unterpunkten darstellen können. Gefolgt von einer Reduktion der Map Mind, wo nach unserer Interpretation Trine immer noch Trine ist, wenn der Hack & Slash Aspekt des Spiels mit allen beziehenden Hack & Slash beziehende Elemente (Mana,Exp,PowerUp,Inventory,usw) komplett wegfallen. Diese Mind Map wird in den kommenden Tagen noch verändert und erweitert.
-
-
-
-
-![](https://i.imgur.com/kjRq0q0.jpg)
+* Bearbeitung der Aufgaben 1-5, mit Ausnahme der persönlichen Fragen
+* Markierung von Analyse, Core Gameplay, Feature Set und Mind Map als vorläufig, da Recherche noch nicht abgeschlossen
+* Zielsetzung: Spiel bis Montag durchgespielt und Analyse, Core Gameplay un Feature Set überarbeitet
+* Entscheidung: Vertical Slice statt Horizontal Slice
 
 ## 19.10.2018
 
-Erhebliche Reduktion der vorläufigen Feature Set Mind Map.
+* Erhebliche Reduktion der vorläufigen Feature Set Mind Map
+* Der obere Teil des Baumes wurde detaillierter ausgearbeitet und für sich reduziert
 
 ![](https://imgur.com/Wpn2PUD.jpg)
-
-Übriggeblieben sind einzig und allein die Game World mit ihrer Physik und die darauf basierten Puzzles, und Character samt Fähigkeiten und Toolkitwechsel. Das Toolkit wurde verallgemeinert.
-
-Der obere Teil des Baumes wurde detaillierter ausgearbeitet und für sich reduziert.
 
 ### Dokumentation:
 
