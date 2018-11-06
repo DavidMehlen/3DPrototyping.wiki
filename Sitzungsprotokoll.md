@@ -112,13 +112,10 @@ Marco Stano
 5. Zeitschätzung ("Aus dem Bauch")
 6. Priorisierung nach MosSCow
 
-Die ausführliche Analyse wurde erweitert, indem die Computer Steuerung von Trine hinzugefügt wurde.
-
-Der Artikel zur Zielgruppe wurde ergänzt, aber wir uns entschieden, dass wir das Bartle Model nochmal neu anpassen mussten, weil es sinnvoller ist, dass der Explorer-Typ mehr eingebunden wird. Der Grund bezieht sich auf den Aspekt, dass der Spieler mit der Welt in mehreren Möglichkeiten interagieren kann (z.B. Puzzles mit verschiedenen Methoden erfolgreich meistern).
-
-Die Mind Map wird mithilfe von yEd erstellt und nachher ins Wiki eingetragen. 
+* Erweiterung der ausführlichen Analyse
+* Überarbeitung der Zielgruppenanalyse
+* Erstellen der Feature Set Mind Map
  
-
 ## 24.10.2018
 
 In der Gruppensitzung wurde unsere Feature Liste anhand von der Mind Map präsentiert. Dabei wurde uns hingewiesen, dass die Obstacles keine Unterklasse von Hazards sind. Sondern ein eigener Ast, der von Puzzle abgeleitet wird, ist. Desweitern müssen Punkte wie Action, 2.5D Sidescroller usw. (Genre) aus der Mind Map entfernt werden, weil Genres keine Features sind.
