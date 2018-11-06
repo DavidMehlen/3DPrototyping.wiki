@@ -158,3 +158,8 @@ Marco Stano
 
 * Aufbau des neuen Gruppenarbeitsplatzes
 * Überarbeiten der persönlichen Teile der Gruppendokumentation aufgrund des neuen Gruppenmitglieds
+* Erstellen des ersten Prototypen in Unity
+
+# Woche 4
+
+## 5.11.2018
