@@ -158,11 +158,30 @@ Marco Stano
 5. Zeitschätzung ("Aus dem Bauch")
 6. Priorisierung nach MosSCow
 
+*Was wurde erledigt:*
+
 * Erweiterung der ausführlichen Analyse
 * Überarbeitung der Zielgruppenanalyse
 * Erstellen der Feature Set Mind Map
  
 ## 24.10.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+*Themen:*
+
+1. Erweiterung von Logline zu Tagline
+2. Unternehmen Namen, Slogan und Game Namen festsetzen
+3. Vision (persönliche Wünsche) -> Ziele + Massnahmen
+4. PBS + WBS erstellen
+5. Zeitschätzung ("Aus dem Bauch")
+6. Priorisierung nach MosSCow
+
+*Was wurde erledigt:*
 
 * Korrektur der Feature Set Mind Map nach Feedback aus der Vorlesung
 * Korrektur der Zielgruppenanalyse und der Persona nach Feedback aus der Vorlesung
@@ -173,11 +192,45 @@ Marco Stano
 
 ## 25.10.2018
 
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+*Themen:*
+
+1. Erweiterung von Logline zu Tagline
+2. Unternehmen Namen, Slogan und Game Namen festsetzen
+3. Vision (persönliche Wünsche) -> Ziele + Massnahmen
+4. PBS + WBS erstellen
+5. Zeitschätzung ("Aus dem Bauch")
+6. Priorisierung nach MosSCow
+
+*Was wurde erledigt:*
+
 * Update der Feature Set Mind Map
 * PBS wurde erstellt
 * WBS wurde begonnen
 
 ## 26.10.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+*Themen:*
+
+1. Erweiterung von Logline zu Tagline
+2. Unternehmen Namen, Slogan und Game Namen festsetzen
+3. Vision (persönliche Wünsche) -> Ziele + Massnahmen
+4. PBS + WBS erstellen
+5. Zeitschätzung ("Aus dem Bauch")
+6. Priorisierung nach MosSCow
+
+*Was wurde erledigt:*
 
 * Vervollständigung des WBS
 * Aufwandsschätzung durchgeführt
@@ -185,6 +238,16 @@ Marco Stano
 # Woche 3
 
 ## 29.10.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+*Themen:*
+
+
 
 * Vorbereiten des Greenlight-Pitches
 * Überarbeiten des Papierprototypen
