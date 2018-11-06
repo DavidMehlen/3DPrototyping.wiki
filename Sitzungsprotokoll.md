@@ -149,6 +149,8 @@ Marco Stano
 
 *Themen:*
 
+* Zweiter Betreuter Kontakt.
+
 **Folgende Aufgabenstellungen haben wir erhalten:**
 
 1. Erweiterung von Logline zu Tagline
