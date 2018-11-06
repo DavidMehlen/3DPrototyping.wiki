@@ -247,16 +247,29 @@ Marco Stano
 
 *Themen:*
 
+1. Erweiterung von Logline zu Tagline
+2. Unternehmen Namen, Slogan und Game Namen festsetzen
+3. Vision (persönliche Wünsche) -> Ziele + Massnahmen
+4. PBS + WBS erstellen
+5. Zeitschätzung ("Aus dem Bauch")
+6. Priorisierung nach MosSCow
 
+*Was wurde erledigt:*
 
 * Vorbereiten des Greenlight-Pitches
 * Überarbeiten des Papierprototypen
 
 ## 30.10.2018
 
-* Überarbeiten des Greenlight-Pitches
-* Fertigstellung des Papierprototypen
-* Neues Gruppenmitglied: Eva Goodnight
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+*Themen:*
+
+![Mail Hebel](https://user-images.githubusercontent.com/40355411/48060450-43a83b00-e1bc-11e8-825b-c065ba494ce0.jpg)
 
 ## 31.10.2018
 
