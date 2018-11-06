@@ -33,6 +33,8 @@ Marco Stano
 *Anwesend:*
 
 David Mehlen
+
+
 Marco Stano
 
 *Themen:*
@@ -61,6 +63,8 @@ Marco Stano
 *Anwesend:*
 
 David Mehlen
+
+
 Marco Stano
 
 *Themen:*
@@ -83,6 +87,12 @@ Marco Stano
 * Entscheidung: Vertical Slice statt Horizontal Slice
 
 ## 19.10.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
 
 * Erhebliche Reduktion der vorläufigen Feature Set Mind Map
 * Der obere Teil des Baumes wurde detaillierter ausgearbeitet und für sich reduziert
