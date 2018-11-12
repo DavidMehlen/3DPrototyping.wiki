@@ -60,7 +60,7 @@ ________________________________________________________________________________
 
 # Technische Direktion:
 
-Der Rigibody von Player kann mit `rb.AddForce(0, playermovement * Time.deltaTime, 0)_ oder mit _GetComponent<Rigidbody>().velocity = Vector3.up * jumpVelocity;` bewegt werden, aber warum haben wir uns für `GetComponent<Rigidbody>().velocity = Vector3.up * jumpVelocity;` entschieden?
+Der Rigibody von Player kann mit `rb.AddForce(0, playermovement * Time.deltaTime, 0)` oder mit `GetComponent<Rigidbody>().velocity = Vector3.up * jumpVelocity;` bewegt werden, aber warum haben wir uns für `GetComponent<Rigidbody>().velocity = Vector3.up * jumpVelocity;` entschieden?
 
 Nachtrag:
 
