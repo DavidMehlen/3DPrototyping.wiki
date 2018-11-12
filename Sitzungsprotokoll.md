@@ -360,10 +360,89 @@ Eva Goodnight
 
 *Themen:*
 
-Keine neuen Themen da Herr Hebel weiterhin krank ist.
+Keine neuen Themen, da Herr Hebel weiterhin krank ist.
 
 *Was wurde erledigt:*
 
 * Prototyp weiter verfeinert
 * Sitzungsprotokolle überarbeitet
 * Fragenkatalog angepasst
+
+## 07.11.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+*Abwesend:*
+
+Eva Goodnight (krank)
+
+*Themen:*
+
+Keine neuen Themen, da Herr Hebel weiterhin krank ist.
+
+*Was wurde erledigt:*
+
+* Prototyp weiter verfeinert
+
+## 08.11.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+*Abwesend:*
+
+Eva Goodnight (krank)
+
+*Themen:*
+
+Keine neuen Themen da, Herr Hebel weiterhin krank ist.
+
+*Was wurde erledigt:*
+
+* Prototyp weiter verfeinert
+
+## 09.11.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+*Abwesend:*
+
+Eva Goodnight (krank)
+
+*Themen:*
+
+Keine neuen Themen, da Herr Hebel weiterhin krank ist.
+
+*Was wurde erledigt:*
+
+* Prototyp weiter verfeinert (Problem mit der Wippe gefixt) 
+
+## 12.11.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Themen:*
+
+Keine neuen Themen, da Besprechung mit Herrn Hebel erst am Dienstag stattfindet.
+
+*Was wurde erledigt:*
+
+* 
+* 
