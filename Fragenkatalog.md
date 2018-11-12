@@ -71,3 +71,5 @@ Wie kann man einen Cube in Laufzeit spawnen?
 Warum kann man einfach nicht `summonableCubeRay = mainCamera.ScreenToWorldPoint(Input.mousePosition);` nutzen um den Cube die Position der Maus zu übergeben? Warum spawn der Cube immer auf den Player?
 
 Was ist die Lösung zu dem obigen Problem?
+
+Der Schalter, der die OnTriggerExit() Funktion besitzt, kann wenn nicht ausgelöst wenn der SummonableCube auf inaktiv gesetzt wird. Warum ist das so und wie wurde das Problem gelöst?
