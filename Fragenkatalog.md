@@ -60,6 +60,8 @@ ________________________________________________________________________________
 
 # Technische Direktion:
 
+Muss die Website online sein?
+
 Der Rigibody von Player kann mit `rb.AddForce(0, playermovement * Time.deltaTime, 0)` oder mit `GetComponent<Rigidbody>().velocity = Vector3.up * jumpVelocity;` bewegt werden, aber warum haben wir uns für `GetComponent<Rigidbody>().velocity = Vector3.up * jumpVelocity;` entschieden?
 
 Nachtrag:
