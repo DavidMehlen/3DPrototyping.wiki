@@ -4,7 +4,7 @@
 
 * [Mitschrieb der Vorlesung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Mitschrieb-der-Vorlesung)
 * [Sitzungsprotokoll](https://github.com/ChibiTaneki/Project_Glom/wiki/Sitzungsprotokoll)
-* [Fragensammlung](https://github.com/ChibiTaneki/Project_Glom/wiki/Fragensammlung)
+* [Fragenkatalog](https://github.com/ChibiTaneki/Project_Glom/wiki/Fragenkatalog)
 * [Quellen](https://github.com/ChibiTaneki/Project_Glom/wiki/Quellen)
 * [Aufgabenverteilung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Aufgabenverteilung)
 
