@@ -61,3 +61,13 @@ ________________________________________________________________________________
 
 
 # Technische Direktion:
+
+Wie bekommt man die hängenden Plattformen dazu dass die nicht mitschwingen? Warum wirkt eine horizontale Kraft auf die Plattformen?
+
+Wenn der Pivot Point eines Models im Blender nicht im Center des Models gesetzt wird, was passiert mit der Rotation im Unity? Beispielsweise wie behebt man das Problem in Unity?
+
+Wie kann man einen Cube in Laufzeit spawnen?
+
+Warum kann man einfach nicht `summonableCubeRay = mainCamera.ScreenToWorldPoint(Input.mousePosition);` nutzen um den Cube die Position der Maus zu übergeben? Warum spawn der Cube immer auf den Player?
+
+Was ist die Lösung zu dem obigen Problem?
