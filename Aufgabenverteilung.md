@@ -15,10 +15,10 @@
 - [x] Zielgruppenmodell "Manikins"
 - [x] Zielgruppe: Plattformanalyse
 - [x] Persona herleiten (+ Polaritätsprofile?)
-- [ ] Sitzungsprotokoll überarbeiten
-- [ ] Korrekturlesen
-- [ ] Wiki vereinheitlichen (DDD?)
-- [ ] Einarbeitung in Blender
+- [x] Sitzungsprotokoll überarbeiten
+- [x] Korrekturlesen
+- [x] Wiki vereinheitlichen (DDD?)
+- [x] Einarbeitung in Blender
 
 ### Offene Tasks bis 6.11.
 
@@ -31,7 +31,7 @@
 
 ### Tasks bis 30.10.
 
-- [ ] Artikel zu Designdokumentation lesen
+- [x] Artikel zu Designdokumentation lesen
 - [x] Review Slogan/Name etc
 - [x] Review Papierprototyp
 - [x] Erweiterung der Logline zur Tagline (original + eigene)
