@@ -77,3 +77,7 @@ Warum kann man einfach nicht `summonableCubeRay = mainCamera.ScreenToWorldPoint(
 Was ist die Lösung zu dem obigen Problem?
 
 Der Schalter, der die OnTriggerExit() Funktion besitzt, kann wenn nicht ausgelöst wenn der SummonableCube auf inaktiv gesetzt wird. Warum ist das so und wie wurde das Problem gelöst?
+
+Wie werden die Animationen eines Models im Unity gehandhabt?
+
+Importierte Model die ein Rigibody und eine Collisionbox verfügen, rotieren und fällt zu Seite? Warum ? 
