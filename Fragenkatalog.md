@@ -50,8 +50,6 @@ Können wir Unitys Physikengine nutzen?
 
 Können wir die Unity Physikengine ausbauen?
 
-Der Rigibody von Player kann mit _rb.AddForce(0, playermovement * Time.deltaTime, 0)_ oder mit _GetComponent<Rigidbody>().velocity = Vector3.up * jumpVelocity;_ bewegt werden, aber warum haben wir uns für _GetComponent<Rigidbody>().velocity = Vector3.up * jumpVelocity;_ entschieden?
-
 ___________________________________________________________________________________________________________
 
 # Kreativ-Direktion:
@@ -61,6 +59,12 @@ ________________________________________________________________________________
 
 
 # Technische Direktion:
+
+Der Rigibody von Player kann mit `rb.AddForce(0, playermovement * Time.deltaTime, 0)_ oder mit _GetComponent<Rigidbody>().velocity = Vector3.up * jumpVelocity;` bewegt werden, aber warum haben wir uns für `GetComponent<Rigidbody>().velocity = Vector3.up * jumpVelocity;` entschieden?
+
+Nachtrag:
+
+Warum wurde die `GetComponent<Rigidbody>().velocity = Vector3.up * jumpVelocity;` Codezeile nachträglich mit  `GetComponent<Rigidbody>().AddForce( Vector3.up * jumpVelocity, ForceMode.Impulse);` ersetzt?
 
 Wie bekommt man die hängenden Plattformen dazu dass die nicht mitschwingen? Warum wirkt eine horizontale Kraft auf die Plattformen?
 
