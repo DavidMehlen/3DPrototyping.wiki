@@ -20,7 +20,7 @@
 - [x] Wiki vereinheitlichen (DDD?)
 - [x] Einarbeitung in Blender
 
-### Offene Tasks bis 6.11.
+### bis 6.11.
 
 - [ ] vorzeigbarer Prototyp
   - Prototyp wurde in Stufen eingeteilt:
@@ -29,7 +29,7 @@
     - Stufe 3: Spieler kann Cubes levitieren, Button nur true, wenn Gewicht darauf.
     - Stufe 4: Spieler kann Cubes beschwören. Nur ein Cube kann gleichzeitig existieren.
 
-### Tasks bis 30.10.
+### bis 30.10.
 
 - [x] Artikel zu Designdokumentation lesen
 - [x] Review Slogan/Name etc
