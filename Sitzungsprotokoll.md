@@ -444,5 +444,9 @@ Keine neuen Themen, da Besprechung mit Herrn Hebel erst am Dienstag stattfindet.
 
 *Was wurde erledigt:*
 
-* 
-* 
+* Interne Gruppenbesprechung:
+  * Prototyp der Gruppe vorgestellt
+  * Level Design festgesetzt
+  * Art Design festgesetzt
+  * Trello ergänzt
+  * Aufgabenverteilung an Kursbuch orientiert
