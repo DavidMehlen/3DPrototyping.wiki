@@ -81,3 +81,11 @@ Der Schalter, der die OnTriggerExit() Funktion besitzt, kann wenn nicht ausgelö
 Wie werden die Animationen eines Models im Unity gehandhabt?
 
 Importierte Model die ein Rigibody und eine Collisionbox verfügen, rotieren und fällt zu Seite? Warum ? 
+
+Könnte individuelle Seiten eines Cube per Code angesprochen werden?
+
+Soll die Funktion der Wippe per Code definiert werden oder kann die Unity Physik es über Modelle lösen?
+
+Wie werden Blender Animationen in Unity angenommen?
+
+Sollen "trockene" Animationen verwendet werden? Beispielsweise warum nicht?
