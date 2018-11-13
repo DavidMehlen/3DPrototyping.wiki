@@ -473,3 +473,22 @@ Vorlesung + Entwicklungsstandpitch
 *Was wurde erledigt:*
 
 *
+
+## 14.11.2018
+
+*Anwesend:*
+
+
+
+
+
+*Themen:*
+
+* Dritter Betreuter Kontakt.
+
+**Folgende Aufgabenstellungen haben wir erhalten:**
+
+
+*Was wurde erledigt:*
+
+*
