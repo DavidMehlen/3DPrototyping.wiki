@@ -46,6 +46,16 @@ Ist das Setting wichtig?
 
 Wie kriegen wir dieses "Märchengefühl" mit unserem niedrigen gestalterischen Niveau hin?
 
+Wie schaffen wir es, dass das Spiel mit seinem Kinderzimmersetting nicht als Spiel für Kinder gesehen wird?
+
+Wie sprechen wir die Nostalgie vwon "Der Boden ist Lava" an?
+
+Zimmer bei Nacht oder Tag?
+
+Realistisch oder cartoony?
+
+Soll das Zimmer der Hintergrund sein, oder die Spielebene? Wenn Spielebene, schaut man dann auf die Wand wie in Toy Story 1?
+
 # Technische Direktion:
 
 Wie implementiert man den Animation Manager + wie funktioniert es in Unity?
