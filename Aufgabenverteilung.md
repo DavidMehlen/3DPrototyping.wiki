@@ -1,11 +1,13 @@
 ### Eva:
 
-
+- [ ] Fragenkatalog + Einteilung in Direktions bearbeiten
+- [ ] Gruppenbesprechung vorbereiten
 
 ### David:
 
 
 ### Marco:
+
 
 
 ### bis 30.10.2018
