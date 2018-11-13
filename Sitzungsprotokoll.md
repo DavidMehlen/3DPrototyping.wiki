@@ -472,7 +472,10 @@ Vorlesung + Entwicklungsstandpitch
 
 *Was wurde erledigt:*
 
-*
+* Fragenkatalog überarbeitet und besprochen
+* PBS / WBS / Zeitplanung besprochen
+* Eigene Milestones angepasst
+* Kursbuch Milestones detaillierte ausgearbeitet (in Trello)
 
 ## 14.11.2018
 
@@ -491,4 +494,4 @@ Vorlesung + Entwicklungsstandpitch
 
 *Was wurde erledigt:*
 
-*
+* 
