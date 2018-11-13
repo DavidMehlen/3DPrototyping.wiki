@@ -1,3 +1,5 @@
+# Allgemein:
+
 Benutzen wir eine Engine? Wenn ja, welche?
 
 Was macht Trine zu Trine? Gibt es verschiedene Meinungen?
@@ -50,6 +52,8 @@ Können wir Unitys Physikengine nutzen?
 
 Können wir die Unity Physikengine ausbauen?
 
+Muss die Website online sein?
+
 ___________________________________________________________________________________________________________
 
 # Kreativ-Direktion:
@@ -60,11 +64,7 @@ ________________________________________________________________________________
 
 # Technische Direktion:
 
-Muss die Website online sein?
-
 Der Rigibody von Player kann mit `rb.AddForce(0, playermovement * Time.deltaTime, 0)` oder mit `GetComponent<Rigidbody>().velocity = Vector3.up * jumpVelocity;` bewegt werden, aber warum haben wir uns für `GetComponent<Rigidbody>().velocity = Vector3.up * jumpVelocity;` entschieden?
-
-Nachtrag:
 
 Warum wurde die `GetComponent<Rigidbody>().velocity = Vector3.up * jumpVelocity;` Codezeile nachträglich mit  `GetComponent<Rigidbody>().AddForce( Vector3.up * jumpVelocity, ForceMode.Impulse);` ersetzt?
 
