@@ -8,15 +8,6 @@
 ### Marco:
 
 
-### bis 6.11.
-
-- [x] vorzeigbarer Prototyp
-  - Prototyp wurde in Stufen eingeteilt:
-    - Stufe 1: Der Player kann sich Bewegen und Springen. 2 statische Plattformen, ein Hebel, ein Button, 2 Türen und eine Wippe als Brücke.
-    - Stufe 2: Plattformen hängen an Ketten an Wippe.
-    - Stufe 3: Spieler kann Cubes levitieren, Button nur true, wenn Gewicht darauf.
-    - Stufe 4: Spieler kann Cubes beschwören. Nur ein Cube kann gleichzeitig existieren.
-
 ### bis 30.10.2018
 
 - [x] Artikel zu Designdokumentation lesen
@@ -28,6 +19,15 @@
 - [x] PBS/WBS erstellen
 - [x] Zeitschätzung
 - [x] Priorisierung
+
+### bis 6.11.
+
+- [x] vorzeigbarer Prototyp
+  - Prototyp wurde in Stufen eingeteilt:
+    - Stufe 1: Der Player kann sich Bewegen und Springen. 2 statische Plattformen, ein Hebel, ein Button, 2 Türen und eine Wippe als Brücke.
+    - Stufe 2: Plattformen hängen an Ketten an Wippe.
+    - Stufe 3: Spieler kann Cubes levitieren, Button nur true, wenn Gewicht darauf.
+    - Stufe 4: Spieler kann Cubes beschwören. Nur ein Cube kann gleichzeitig existieren.
 
 ### bis 13.11.2018
 
