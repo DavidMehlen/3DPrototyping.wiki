@@ -89,3 +89,9 @@ Soll die Funktion der Wippe per Code definiert werden oder kann die Unity Physik
 Wie werden Blender Animationen in Unity angenommen?
 
 Sollen "trockene" Animationen verwendet werden? Beispielsweise warum nicht?
+
+Können vorgegebene Unity Events umgehen werden? (Bsp. OnMouseDown(),usw...)
+
+Wie werden beim Spawnen des Cubes(per Wizard) Partikeleffekte eingebaut werden?
+
+Wie können wir die Grabbable Öberflachen der Plattformen definieren/bestimmen?
