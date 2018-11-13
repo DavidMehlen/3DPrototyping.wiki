@@ -1,6 +1,32 @@
 # Allgemein:
 
-Benutzen wir eine Engine? Wenn ja, welche?
+Website selbst schreiben oder Template benutzen?
+
+Fühlt sich das Papier-Prototyp nach Trine an?
+
+Brauchen wir in der Mind Map Querverbindung zwischen den Punkten?
+
+Für welche Plattform Zielgruppe entwickeln wir?
+
+Ist Cola vegan?
+
+Potentielles Game-Icon Schild+Zauberstab+Steinschleuder?
+
+Screenshot aus dem original Spiel um Prototype Argumente zu begründen!
+
+
+
+
+
+
+
+
+
+Muss die Website online sein?
+
+___________________________________________________________________________________________________________
+
+# Kreativ-Direktion:
 
 Was macht Trine zu Trine? Gibt es verschiedene Meinungen?
 
@@ -12,8 +38,6 @@ Was könnten wir besser machen?
 
 Was ist ein Klon? Was eine Kopie?
 
-Ist das Setting wichtig?
-
 Ist der Erzähler unersetzlich?
 
 Müssen es mehrere Charaktere sein oder reicht ein Charakter mit wechselbaren Toolkits?
@@ -22,47 +46,22 @@ Haben wir zu viel weggeschnitten?
 
 Gehen wir den sicheren Weg oder riskieren wir etwas und sind kreativ?
 
-Website selbst schreiben oder Template benutzen?
-
-Fühlt sich das Papier-Prototyp nach Trine an?
-
-Wie kriegen wir dieses "Märchengefühl" mit unserem niedrigen gestalterischen Niveau hin?
-
-Brauchen wir in der Mind Map Querverbindung zwischen den Punkten?
-
-Für welche Plattform Zielgruppe entwickeln wir?
-
-Ist Cola vegan?
-
-Potentielles Icon Schild+Zauberstab+Steinschleuder?
-
-Screenshot aus dem original Spiel um Prototype Argumente zu begründen!
-
-Wie checkt man die geometrischen Formen des Wizards ab bevor die spawnen(Left click)?
+# Art-Direktion:
 
 Ist Unity's Toon Shader für uns nützlich?
 
-Hat Unity einen Animation Manager?
+Ist das Setting wichtig?
 
-Wie implementiert man den Animation Manager + wie funktioniert es in Unity?
-
-Müssen wir unsere eigene Physikengine schreiben?
-
-Können wir Unitys Physikengine nutzen?
-
-Können wir die Unity Physikengine ausbauen?
-
-Muss die Website online sein?
-
-___________________________________________________________________________________________________________
-
-# Kreativ-Direktion:
-
-
-# Art-Direktion:
-
+Wie kriegen wir dieses "Märchengefühl" mit unserem niedrigen gestalterischen Niveau hin?
 
 # Technische Direktion:
+
+
+Hat Unity einen Animation Manager?
+
+Wie checkt man die geometrischen Formen des Wizards ab bevor die spawnen(Left click)?
+
+Benutzen wir eine Engine? Wenn ja, welche?
 
 Der Rigibody von Player kann mit `rb.AddForce(0, playermovement * Time.deltaTime, 0)` oder mit `GetComponent<Rigidbody>().velocity = Vector3.up * jumpVelocity;` bewegt werden, aber warum haben wir uns für `GetComponent<Rigidbody>().velocity = Vector3.up * jumpVelocity;` entschieden?
 
