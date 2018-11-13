@@ -465,3 +465,11 @@ Eva Goodnight
 *Themen:*
 
 Vorlesung + Entwicklungsstandpitch 
+  * Vorbereitung für morgige Gruppenbesprechungen:
+   
+   * Fragenkatalog + Einteilung in die Direktions
+   * PBS / WBS + Zeitplanung
+
+*Was wurde erledigt:*
+
+*
