@@ -1,35 +1,23 @@
 ### Eva:
 
-- [x] In Wiki einarbeiten
-- [x] Persönlichkeitsfragen beantworten
-- [x] Trello anlegen
+
 
 ### David:
 
-- [ ] Website aufsetzen
-- [ ] in Unity einarbeiten
 
 ### Marco:
 
-- [x] Zielgruppenmodell "Trine"
-- [x] Zielgruppenmodell "Manikins"
-- [x] Zielgruppe: Plattformanalyse
-- [x] Persona herleiten (+ Polaritätsprofile?)
-- [x] Sitzungsprotokoll überarbeiten
-- [x] Korrekturlesen
-- [x] Wiki vereinheitlichen (DDD?)
-- [x] Einarbeitung in Blender
 
 ### bis 6.11.
 
-- [ ] vorzeigbarer Prototyp
+- [x] vorzeigbarer Prototyp
   - Prototyp wurde in Stufen eingeteilt:
     - Stufe 1: Der Player kann sich Bewegen und Springen. 2 statische Plattformen, ein Hebel, ein Button, 2 Türen und eine Wippe als Brücke.
     - Stufe 2: Plattformen hängen an Ketten an Wippe.
     - Stufe 3: Spieler kann Cubes levitieren, Button nur true, wenn Gewicht darauf.
     - Stufe 4: Spieler kann Cubes beschwören. Nur ein Cube kann gleichzeitig existieren.
 
-### bis 30.10.
+### bis 30.10.2018
 
 - [x] Artikel zu Designdokumentation lesen
 - [x] Review Slogan/Name etc
@@ -40,3 +28,19 @@
 - [x] PBS/WBS erstellen
 - [x] Zeitschätzung
 - [x] Priorisierung
+
+### bis 13.11.2018
+
+- [x] In Wiki einarbeiten
+- [x] Persönlichkeitsfragen beantworten
+- [x] Trello anlegen
+- [ ] Website aufsetzen
+- [ ] in Unity einarbeiten
+- [x] Zielgruppenmodell "Trine"
+- [x] Zielgruppenmodell "Manikins"
+- [x] Zielgruppe: Plattformanalyse
+- [x] Persona herleiten (+ Polaritätsprofile?)
+- [x] Sitzungsprotokoll überarbeiten
+- [x] Korrekturlesen
+- [x] Wiki vereinheitlichen (DDD?)
+- [x] Einarbeitung in Blender
