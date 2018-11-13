@@ -14,14 +14,6 @@ Potentielles Game-Icon Schild+Zauberstab+Steinschleuder?
 
 Screenshot aus dem original Spiel um Prototype Argumente zu begründen!
 
-
-
-
-
-
-
-
-
 Muss die Website online sein?
 
 ___________________________________________________________________________________________________________
@@ -56,6 +48,13 @@ Wie kriegen wir dieses "Märchengefühl" mit unserem niedrigen gestalterischen N
 
 # Technische Direktion:
 
+Wie implementiert man den Animation Manager + wie funktioniert es in Unity?
+
+Müssen wir unsere eigene Physikengine schreiben?
+
+Können wir Unitys Physikengine nutzen?
+
+Können wir die Unity Physikengine ausbauen?
 
 Hat Unity einen Animation Manager?
 
