@@ -450,3 +450,18 @@ Keine neuen Themen, da Besprechung mit Herrn Hebel erst am Dienstag stattfindet.
   * Art Design festgesetzt
   * Trello ergänzt
   * Aufgabenverteilung an Kursbuch orientiert
+  * Eigene Milestones festgelegt 
+
+## 13.11.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight 
+
+*Themen:*
+
+Vorlesung + Entwicklungsstandpitch 
