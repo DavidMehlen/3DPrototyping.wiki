@@ -1,8 +1,14 @@
+# Ziel
+
 Der FPP beinhaltet ein einzelnes Level, in dem alle Rätseltypen vorkommen. Das Leveldesign muss von der Positionierung seiner Assets an ein echtes Zimmer erinnern. Die Objekte eines Zimmers sind aktiv zu nutzen.
+
+# Maßnahme
 
 Wir haben folgendes Leveldesign entwickelt:
 
 ![](https://imgur.com/OS3KIzu.png)
+
+# Walkthrough
 
 Der Spieler startet am linken Ende des Levels auf einem Nachtschrank. Auf dem Nachtschrank befindet sich eine Lampe mit einem Hebel. Der Hebel ist prominent platziert. Der Spieler soll erkennen, dass er diesen Hebel betätigen soll. Er kann die Plattform mit dem Hebel jedoch nicht erreichen, sondern muss nach rechts.
 
