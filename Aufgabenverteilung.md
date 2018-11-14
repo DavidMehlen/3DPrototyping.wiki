@@ -45,8 +45,8 @@
 - [x] In Wiki einarbeiten
 - [x] Persönlichkeitsfragen beantworten
 - [x] Trello anlegen
-- [ ] Website aufsetzen
-- [ ] in Unity einarbeiten
+- [x] Website aufsetzen
+- [x] in Unity einarbeiten
 - [x] Zielgruppenmodell "Trine"
 - [x] Zielgruppenmodell "Manikins"
 - [x] Zielgruppe: Plattformanalyse
