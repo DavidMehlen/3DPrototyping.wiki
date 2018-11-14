@@ -59,5 +59,3 @@
 * [Entwicklungsplattform & Tools](https://github.com/ChibiTaneki/3DPrototyping/wiki/Entwicklungsplattform-&-Tools)
 
 # Reflexion
-
-![](https://media.giphy.com/media/xU9TT471DTGJq/giphy.gif)
