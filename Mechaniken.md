@@ -1,5 +1,11 @@
 # Charakterfähigkeiten
 
+## Ritter
+
+## Räuber
+
+## Zauberer
+
 # Objektinteraktionen
 
 ## Objekte
