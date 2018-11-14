@@ -17,16 +17,16 @@ Der Pitch soll unterhalten, um das Publikum den Änderungen gegenüber positiv z
 * Der Aufbau des Pitches ist eine Beweisführung:
   * Erst stellen wir heraus, was den Kern von Trine ausmacht und welche Bedürfnisse das Spiel erfüllt.
   * Danach zeigen wir unsere Idee und gleichen ihre Kernpunkte mit den Kernpunkten von Trine ab.
-* Nach der Beweisführung und dem Reveal beenden wir relativ abrupt, um nicht vom Kern abzulenken.
+* Nach der Beweisführung und dem Reveal beenden wir relativ abrupt, um den Wow-Effekt nicht zu dämpfen.
 * Wir nutzen PowerPoint kreativ und mit Timing, um unsere Kernpunkte zu visualisieren und den Wow-Effekt zu verstärken.
 * Wir bereiten uns auf Fragestellungen in folgenden Bereichen vor:
-  * Technik (Unity, Entwicklungsplattform)
+  * Technikwahl (Unity, Entwicklungsplattform)
   * Unser Potenzial
   * Projektplanung
-* Wir bereiten uns _intensiv_ auf folgende Fragen vor:
-  * "Wie ist das Spiel noch ein Klon trotz anderem Setting?"
-  * "Wie ist das Spiel ein Klon ohne Action-Teil?"
-  * "Weshalb habt ihr das Bartle-Modell nicht benutzt?"
+* Wir bereiten uns **intensiv** auf folgende Fragen vor:
+  * _"Wie ist das Spiel noch ein Klon trotz anderem Setting?"_
+  * _"Wie ist das Spiel ein Klon ohne Action-Teil?"_
+  * _"Weshalb habt ihr das Bartle-Modell nicht benutzt?"_
 
 ## Skript
 
@@ -67,6 +67,10 @@ Wir wollen Trine nicht nur klonen, wir wollen die Essenz destillieren und das Sp
 Wir hoffen wir konnten euch damit einen informativen und unterhaltenden Einblick in unser Projekt geben. Wir sind die "Technomancer" und stehen nun offen für Fragen.
 
 # Pitch: Milestone 1
+
+Wir stellen den Prototypen vor den Dozenten vor und erfüllen die Ziele des Meilensteins. Hierzu zeigen wir den Prototypen mit seinen Features.
+
+**Nachtrag:** Missverständnis. Milestone Pitches sind wie der Proof-of-Concept Pitch Teil des Rollenspiels. Wird in zukünftigen Pitches berücksichtigt.
 
 # Pitch: Milestone 2
 
