@@ -10,12 +10,20 @@
 
 ## Objekte
 
+### Plattformen
+
 ### Tragbare Objekte
 
-### Trigger & Türen
+### Trigger
 
-### Checkpoints
+### Türen
 
 ## Hazards
+
+### Traps
+
+### Environment
+
+## Items
 
 ## Rätselelemente
