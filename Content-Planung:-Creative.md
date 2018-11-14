@@ -1,22 +1,24 @@
+# Rätseltypen
+
 Der FPP beinhaltet _ein_ Level. Dieses Level soll folgende Rätseltypen beinhalten:
 
-**Wippe**
+## Wippe
 
 Die Wippe ist eine lange Plattform an einem Drehgelenk. Ihre Funktion gleicht der eines Ventils: Je nach Ausrichtung ist dem Spieler ein anderer Weg zugänglich.
 
-**Waage**
+## Waage
 
 Eine Waage ist eine Wippe mit 2 von ihr hängenden Plattformen. Durch austarieren der Waage können die Plattformen wie Fahrstühle benutzt werden.
 
-**Brückenbau**
+## Brückenbau
 
 Der Spieler muss eine Schlucht überqueren. Hierzu baut er sich eine Brücke mit den ihm zur Verfügung stehenden Ressourcen.
 
-**Klettern**
+## Klettern
 
 Der Spieler muss in die Höhe. Hierzu baut er sich einen Turm, an dem er hinaufklettern kann.
 
-**Türöffner**
+## Türöffner
 
 Der Spieler steht vor einer verschlossenen Türe. Um die Türe zu öffnen, muss er den dazugehörigen Trigger finden. Folgende Triggertypen sind vorhanden:
 
