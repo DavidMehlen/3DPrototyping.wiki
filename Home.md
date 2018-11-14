@@ -26,9 +26,9 @@
 * [PBS, WBS, Aufwandsschätzung & Priorisierung](https://github.com/ChibiTaneki/3DPrototyping/wiki/PBS,-WBS,-Aufwandssch%C3%A4tzung-&-Priorisierung)
 * [Proof of Concept Pitch: Skript](https://github.com/ChibiTaneki/3DPrototyping/wiki/Proof-of-Concept-Pitch:-Skript)
 
-![](https://imgur.com/Mwq6bws.png)
-
 ## Pre-Prototype
+
+![](https://imgur.com/Mwq6bws.png)
 
 ## Detailed Design Document
 
