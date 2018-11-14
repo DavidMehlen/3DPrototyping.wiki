@@ -14,7 +14,6 @@
 - [ ] Kreativ-Direktion
 - [ ] Art-Direktion
 - [ ] Technische Direktion
-- [ ] Milestoneplanung
 
 ### bis 30.10.2018
 
