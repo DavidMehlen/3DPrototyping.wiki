@@ -10,8 +10,8 @@ Der FPP beinhaltet _ein_ Level. Dieses Level soll folgende Rätseltypen beinhalt
   * Der Spieler muss in die Höhe. Hierzu baut er sich einen Turm, an dem er hinaufklettern kann.
 * **Türöffner**
   * Der Spieler steht vor einer verschlossenen Türe. Um die Türe zu öffnen, muss er den dazugehörigen Trigger finden. Folgende Triggertypen sind vorhanden:
-    * Schlüssel: Wird der Schlüssel in das Schlüsselloch gesteckt, öffnet sich die Tür.
-    * Hebel: Der Hebel wird manuell betätigt. Steht er auf "1", ist die Tür offen. Auf "0" ist sie geschlossen.
-    * Gewalt: Die Tür kann durch schiere Gewalt geöffnet werden. Hierzu muss ein schweres Gewicht mit hoher Geschwindigkeit auf sie treffen. Die Tür wird zerstört, ist danach dauerhaft geöffnet.
-    * Druckplatte: Liegt ein Gewicht auf der Druckplatte, ist die Tür offen. Wird es entfernt, schließt sie sich wieder.
-    * Button: Wird der Button gedrückt, manuell oder durch Beschuss, steht die Tür für eine begrenzte Zeit offen.
+    * **Schlüssel:** Wird der Schlüssel in das Schlüsselloch gesteckt, öffnet sich die Tür.
+    * **Hebel:** Der Hebel wird manuell betätigt. Steht er auf "1", ist die Tür offen. Auf "0" ist sie geschlossen.
+    * **Gewalt:** Die Tür kann durch schiere Gewalt geöffnet werden. Hierzu muss ein schweres Gewicht mit hoher Geschwindigkeit auf sie treffen. Die Tür wird zerstört, ist danach dauerhaft geöffnet.
+    * **Druckplatte:** Liegt ein Gewicht auf der Druckplatte, ist die Tür offen. Wird es entfernt, schließt sie sich wieder.
+    * **Button:** Wird der Button gedrückt, manuell oder durch Beschuss, steht die Tür für eine begrenzte Zeit offen.
