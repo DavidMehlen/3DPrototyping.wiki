@@ -2,9 +2,9 @@
 
 Der FPP beinhaltet ein einzelnes Level, in dem alle Rätseltypen vorkommen. Das Leveldesign muss von der Positionierung seiner Assets an ein echtes Zimmer erinnern. Die Objekte eines Zimmers sind aktiv zu nutzen. Um das "Der Boden ist Lava"-Gefühl einzufangen, soll der Spieler sich von Möbelstück zu Möbelstück bewegen.
 
-# Maßnahme
+# Map
 
-Wir haben folgendes Leveldesign entwickelt:
+Wir haben folgendes Level entwickelt:
 
 ![](https://imgur.com/OS3KIzu.png)
 
