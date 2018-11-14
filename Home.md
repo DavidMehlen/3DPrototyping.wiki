@@ -35,7 +35,7 @@
 
 ## Projektdokumentation
 
-* [Präsentationsziele](https://github.com/ChibiTaneki/3DPrototyping/wiki/Präsentationsziele)
+* [Pitches](https://github.com/ChibiTaneki/3DPrototyping/wiki/Präsentationsziele)
 * [Pre Prototype: Dokumentation](https://github.com/ChibiTaneki/3DPrototyping/wiki/Pre-Prototype:-Dokumentation)
 
 ## Detailed Design Document
