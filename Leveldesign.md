@@ -1,4 +1,6 @@
-Der FPP beinhaltet ein einzelnes Level, in dem alle Rätseltypen vorkommen. Wir haben folgendes Leveldesign entwickelt:
+Der FPP beinhaltet ein einzelnes Level, in dem alle Rätseltypen vorkommen. Das Leveldesign muss von der Positionierung seiner Assets an ein echtes Zimmer erinnern. Die Objekte eines Zimmers sind aktiv zu nutzen.
+
+Wir haben folgendes Leveldesign entwickelt:
 
 ![](https://imgur.com/OS3KIzu.png)
 
