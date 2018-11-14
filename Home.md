@@ -29,6 +29,10 @@
 
 * [Proof of Concept Pitch: Skript](https://github.com/ChibiTaneki/3DPrototyping/wiki/Proof-of-Concept-Pitch:-Skript)
 
+# Projektplanung
+
+* [Risikoplanung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Risikoplanung)
+
 # Detailed Design Document
 
 # Reflexion
