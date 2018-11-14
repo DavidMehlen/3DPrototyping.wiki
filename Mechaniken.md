@@ -1,10 +1,14 @@
-# Charakterfähigkeiten
+# Charakter
 
-## Ritter
+## Bewegung
 
-## Räuber
+## 3 Charaktere
 
-## Zauberer
+### Ritter
+
+### Räuber
+
+### Zauberer
 
 # Objektinteraktionen
 
