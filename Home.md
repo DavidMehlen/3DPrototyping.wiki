@@ -27,10 +27,6 @@
 
 ![](https://imgur.com/Mwq6bws.png)
 
-## Pre Prototype
-
-* [Pre Prototype: Dokumentation](https://github.com/ChibiTaneki/3DPrototyping/wiki/Pre-Prototype:-Dokumentation)
-
 ## Projektplanung
 
 * [PBS, WBS & Priorisierung nach MoSCoW](https://github.com/ChibiTaneki/3DPrototyping/wiki/PBS,-WBS-&-Priorisierung-nach-MoSCoW)
@@ -48,5 +44,9 @@
 ### Art Direction
 
 ### Technical Direction
+
+## Pre Prototype
+
+* [Pre Prototype: Dokumentation](https://github.com/ChibiTaneki/3DPrototyping/wiki/Pre-Prototype:-Dokumentation)
 
 # Reflexion
