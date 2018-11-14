@@ -33,8 +33,8 @@
 
 ## Projektplanung
 
-* [PBS, WBS, Aufwandsschätzung & Priorisierung](https://github.com/ChibiTaneki/3DPrototyping/wiki/PBS,-WBS,-Aufwandssch%C3%A4tzung-&-Priorisierung)
-* [Risikoplanung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Risikoplanung)
+* [PBS, WBS, Aufwandsschätzung, Priorisierung & Risikoplanung](https://github.com/ChibiTaneki/3DPrototyping/wiki/PBS,-WBS,-Aufwandssch%C3%A4tzung,-Priorisierung-&-Risikoplanung)
+
 
 ## Detailed Design Document
 
