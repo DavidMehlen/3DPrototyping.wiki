@@ -51,7 +51,7 @@
 ### Art Direction
 
 * [Styleguide](https://github.com/ChibiTaneki/3DPrototyping/wiki/Styleguide)
-* [Assets](https://github.com/ChibiTaneki/3DPrototyping/wiki/Assets)
+* [Content Planung & Asset List](https://github.com/ChibiTaneki/3DPrototyping/wiki/Content-Planung-&-Asset-List)
 
 ### Technical Direction
 
