@@ -37,4 +37,6 @@
 
 ## Detailed Design Document
 
+* [Vision & Core Gameplay](https://github.com/ChibiTaneki/3DPrototyping/wiki/Risikoplanung)
+
 # Reflexion
