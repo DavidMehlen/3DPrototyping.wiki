@@ -7,9 +7,9 @@
 * [Mitschrieb der Vorlesung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Mitschrieb-der-Vorlesung)
 * [Sitzungsprotokoll](https://github.com/ChibiTaneki/Project_Glom/wiki/Sitzungsprotokoll)
 * [Fragenkatalog](https://github.com/ChibiTaneki/Project_Glom/wiki/Fragenkatalog)
-* [Quellen](https://github.com/ChibiTaneki/Project_Glom/wiki/Quellen)
 * [Aufgabenverteilung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Aufgabenverteilung)
 * [Website: Manikins](https://github.com/ChibiTaneki/3DPrototyping/wiki/Proof-of-Concept-Pitch:-Skript)
+* [Quellen](https://github.com/ChibiTaneki/Project_Glom/wiki/Quellen)
 
 ## Vorbereitung
 
