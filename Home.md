@@ -7,6 +7,7 @@
 * [Fragenkatalog](https://github.com/ChibiTaneki/Project_Glom/wiki/Fragenkatalog)
 * [Aufgabenverteilung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Aufgabenverteilung)
 * [Website: Manikins](https://github.com/ChibiTaneki/3DPrototyping/wiki/Proof-of-Concept-Pitch:-Skript)
+* [Proof of Concept Pitch: Skript](https://github.com/ChibiTaneki/3DPrototyping/wiki/Proof-of-Concept-Pitch:-Skript)
 * [Quellen](https://github.com/ChibiTaneki/Project_Glom/wiki/Quellen)
 
 # Recherche
@@ -27,8 +28,6 @@
 # Unser Spiel: "Manikins"
 
 ![](https://imgur.com/Mwq6bws.png)
-
-* [Proof of Concept Pitch: Skript](https://github.com/ChibiTaneki/3DPrototyping/wiki/Proof-of-Concept-Pitch:-Skript)
 
 ## Projektplanung
 
