@@ -18,6 +18,10 @@ Wir schätzen unseren Aufwand auf 150 Arbeitsstunden pro Person. Einarbeitungsze
 
 https://docs.google.com/spreadsheets/d/1dsO7YIBaL0YBeEDNQHbA4y_45nnQga7XHDtebmQHJHI/edit?usp=sharing
 
+# Risikoplanung
+
+[https://docs.google.com/spreadsheets/d/1Jf8t3iCVWicV4JwvHxDCV7Pw6adPv4NPUfbRKanIJ3A/edit#gid=1123852290](https://docs.google.com/spreadsheets/d/1Jf8t3iCVWicV4JwvHxDCV7Pw6adPv4NPUfbRKanIJ3A/edit#gid=1123852290)
+
 # Priorisierung nach "MoSCoW"
 
 Bei der Priorisierung sind wir mit den Features und Tasks sehr hart ins Gericht gegangen. Wir versuchten aktiv, "_Must_" und "_Should_" möglichst klein zu halten: Waren wir uns bei einer Priorisierung nicht einig, entschieden wir uns prinzipiell für die niedrigere Priorität.
