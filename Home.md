@@ -33,6 +33,10 @@
 * [Aufwandsschätzung](https://docs.google.com/spreadsheets/d/1dsO7YIBaL0YBeEDNQHbA4y_45nnQga7XHDtebmQHJHI/edit#gid=1798007648)
 * [Risikoschätzung](https://docs.google.com/spreadsheets/d/1Jf8t3iCVWicV4JwvHxDCV7Pw6adPv4NPUfbRKanIJ3A/edit#gid=1123852290)
 
+## Projektdokumentation
+
+* [Pre Prototype: Dokumentation](https://github.com/ChibiTaneki/3DPrototyping/wiki/Pre-Prototype:-Dokumentation)
+
 ## Detailed Design Document
 
 ### Grundlagen
@@ -44,9 +48,5 @@
 ### Art Direction
 
 ### Technical Direction
-
-## Pre Prototype
-
-* [Pre Prototype: Dokumentation](https://github.com/ChibiTaneki/3DPrototyping/wiki/Pre-Prototype:-Dokumentation)
 
 # Reflexion
