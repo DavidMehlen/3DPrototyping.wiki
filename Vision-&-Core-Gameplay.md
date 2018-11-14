@@ -16,3 +16,6 @@ Wir wollen ein Spiel kreieren, welches bei Spielern ein nostalgisches Gefühl he
 * Lava visuell auf dem Boden eines Kinderzimmers darstellen.
 * Spielerische Lösungen im Game Design berücksichtigen und keinen festen Lösungsweg vorgeben.
 * Spieler wird als Erwachsener adressiert und respektiert.
+
+# Core Gameplay
+
