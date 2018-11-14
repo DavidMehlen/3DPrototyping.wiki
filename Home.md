@@ -53,9 +53,8 @@
 * [Styleguide](https://github.com/ChibiTaneki/3DPrototyping/wiki/Styleguide)
 * [Assets](https://github.com/ChibiTaneki/3DPrototyping/wiki/Assets)
 
-
 ### Technical Direction
 
-
+* [Tools](https://github.com/ChibiTaneki/3DPrototyping/wiki/Tools)
 
 # Reflexion
