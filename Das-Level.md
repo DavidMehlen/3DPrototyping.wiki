@@ -28,7 +28,7 @@ Der Spieler steht vor einer verschlossenen Türe. Um die Türe zu öffnen, muss 
 * **Druckplatte:** Liegt ein Gewicht auf der Druckplatte, ist die Tür offen. Wird es entfernt, schließt sie sich wieder.
 * **Button:** Wird der Button gedrückt, manuell oder durch Beschuss, steht die Tür für eine begrenzte Zeit offen.
 
-# Das Level
+# Leveldesign
 
 Der FPP beinhaltet ein einzelnes Level, in dem alle Rätseltypen vorkommen. Wir haben folgendes Leveldesign entwickelt:
 
