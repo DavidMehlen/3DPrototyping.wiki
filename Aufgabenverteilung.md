@@ -7,7 +7,7 @@
 
 ### Marco:
 
-### Bis morgen im Wiki:
+### bis morgen im Wiki:
 
 - [ ] Milestoneplanung
 - [ ] Risikomanagement
