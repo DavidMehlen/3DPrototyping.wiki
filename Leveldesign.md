@@ -1,6 +1,6 @@
 # Ziel
 
-Der FPP beinhaltet ein einzelnes Level, in dem alle Rätseltypen vorkommen. Das Leveldesign muss von der Positionierung seiner Assets an ein echtes Zimmer erinnern. Die Objekte eines Zimmers sind aktiv zu nutzen.
+Der FPP beinhaltet ein einzelnes Level, in dem alle Rätseltypen vorkommen. Das Leveldesign muss von der Positionierung seiner Assets an ein echtes Zimmer erinnern. Die Objekte eines Zimmers sind aktiv zu nutzen. Um das "Der Boden ist Lava"-Gefühl einzufangen, soll der Spieler sich von Möbelstück zu Möbelstück bewegen.
 
 # Maßnahme
 
