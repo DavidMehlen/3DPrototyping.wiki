@@ -25,9 +25,9 @@
 
 # Pre-Prototype
 
-* [Proof of Concept Pitch: Skript](https://github.com/ChibiTaneki/3DPrototyping/wiki/Proof-of-Concept-Pitch:-Skript)
-
 ![](https://imgur.com/Mwq6bws.png)
+
+* [Proof of Concept Pitch: Skript](https://github.com/ChibiTaneki/3DPrototyping/wiki/Proof-of-Concept-Pitch:-Skript)
 
 # Detailed Design Document
 
