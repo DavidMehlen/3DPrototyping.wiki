@@ -25,14 +25,16 @@
 
 # Pre-Prototype
 
+# Unser Spiel: "Manikins"
+
 ![](https://imgur.com/Mwq6bws.png)
 
 * [Proof of Concept Pitch: Skript](https://github.com/ChibiTaneki/3DPrototyping/wiki/Proof-of-Concept-Pitch:-Skript)
 
-# Projektplanung
+## Projektplanung
 
 * [Risikoplanung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Risikoplanung)
 
-# Detailed Design Document
+## Detailed Design Document
 
 # Reflexion
