@@ -1,5 +1,33 @@
 # Proof-of-Concept Pitch
 
+## Ziele
+
+Hauptziel des Pitches ist es, grünes Licht für die Produktion des FPP zu erhalten. Herauszustellen und überzeugend darzulegen sind insbesondere:
+* Änderung des Settings
+* Streichung der Action
+
+Der Pitch soll unterhalten, um das Publikum den Änderungen gegenüber positiv zu stimmen. Er soll zudem beweisen, dass unsere Idee ein Klon von Trine ist.
+
+**Dauer:** 5 Minuten
+
+## Maßnahmen
+
+* Der Pitch wird einen Spannungsbogen haben, der im Reveal des neuen Settings gipfelt. 
+* Wir halten die technischen Details auf einem Minimum, um den Unterhaltungsfaktor nicht zu gefährden.
+* Der Aufbau des Pitches ist eine Beweisführung:
+  * Erst stellen wir heraus, was den Kern von Trine ausmacht und welche Bedürfnisse das Spiel erfüllt.
+  * Danach zeigen wir unsere Idee und gleichen ihre Kernpunkte mit den Kernpunkten von Trine ab.
+* Nach der Beweisführung und dem Reveal beenden wir relativ abrupt, um nicht vom Kern abzulenken.
+* Wir nutzen PowerPoint kreativ und mit Timing, um unsere Kernpunkte zu visualisieren und den Wow-Effekt zu verstärken.
+* Wir bereiten uns auf Fragestellungen in folgenden Bereichen vor:
+  * Technik (Unity, Entwicklungsplattform)
+  * Unser Potenzial
+  * Projektplanung
+* Wir bereiten uns _intensiv_ auf folgende Fragen vor:
+  * "Wie ist das Spiel noch ein Klon trotz anderem Setting?"
+  * "Wie ist das Spiel ein Klon ohne Action-Teil?"
+  * "Weshalb habt ihr das Bartle-Modell nicht benutzt?"
+
 ## Skript
 
 Jetzt sind wir dran! Wir sind die "Technomancers" und unsere Aufgabe ist es, Trine zu klonen.
