@@ -23,7 +23,7 @@
 * [Logline & Tagline](https://github.com/ChibiTaneki/3DPrototyping/wiki/Logline-&-Tagline)
 * [Namensgebung, Slogan & Vision](https://github.com/ChibiTaneki/3DPrototyping/wiki/Namensgebung,-Slogan-&-Vision)
 
-# Pre-Prototype
+# Pre Prototype
 
 [Pre Prototype: Dokumentation](https://github.com/ChibiTaneki/3DPrototyping/wiki/Pre-Prototype:-Dokumentation)
 
