@@ -10,7 +10,7 @@
 
 ### Marco:
 
-- [ ] Artwork "Leveldesign" überarbeiten
+- [x] Artwork "Leveldesign" überarbeiten
 - [ ] Kreativ-Direktion
 - [ ] Art-Direktion
 - [ ] Technische Direktion
