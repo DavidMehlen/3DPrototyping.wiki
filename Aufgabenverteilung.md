@@ -10,7 +10,7 @@
 ### bis morgen im Wiki:
 
 - [ ] Milestoneplanung
-- [ ] Risikomanagement
+- [x] Risikomanagement
 - [ ] Kreativ-Direktion
 - [ ] Art-Direktion
 - [ ] Technische Direktion
