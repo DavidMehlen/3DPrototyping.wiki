@@ -6,7 +6,7 @@ Der FPP beinhaltet ein einzelnes Level, in dem alle Rätseltypen vorkommen. Das 
 
 Wir haben folgendes Level entwickelt:
 
-![](https://imgur.com/OS3KIzu.png)
+![](https://imgur.com/xPgua9H.png)
 
 ## Legende:
 
