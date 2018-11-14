@@ -41,7 +41,7 @@
 
 ### Grundlagen
 
-* [Vision & Core Gameplay](https://github.com/ChibiTaneki/3DPrototyping/wiki/Risikoplanung)
+* [Vision & Core Gameplay](https://github.com/ChibiTaneki/3DPrototyping/wiki/Vision-&-Core-Gameplay)
 
 ### Creative Direction
 
