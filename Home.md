@@ -45,8 +45,8 @@
 
 ### Creative Direction
 
-* [Mechaniken](https://github.com/ChibiTaneki/3DPrototyping/wiki/Mechaniken)
 * [Content Planung: Creative](https://github.com/ChibiTaneki/3DPrototyping/wiki/Content-Planung:-Creative)
+* [Mechaniken](https://github.com/ChibiTaneki/3DPrototyping/wiki/Mechaniken)
 
 ### Art Direction
 
