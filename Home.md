@@ -33,8 +33,9 @@
 
 ## Projektplanung
 
-* [PBS, WBS, Aufwandsschätzung, Priorisierung & Risikoplanung](https://github.com/ChibiTaneki/3DPrototyping/wiki/PBS,-WBS,-Aufwandssch%C3%A4tzung,-Priorisierung-&-Risikoplanung)
-
+* [PBS, WBS & Priorisierung nach MoSCoW](https://github.com/ChibiTaneki/3DPrototyping/wiki/PBS,-WBS-&-Priorisierung-nach-MoSCoW)
+* [Aufwandsschätzung](https://docs.google.com/spreadsheets/d/1dsO7YIBaL0YBeEDNQHbA4y_45nnQga7XHDtebmQHJHI/edit#gid=1798007648)
+* [Risikoschätzung](https://docs.google.com/spreadsheets/d/1Jf8t3iCVWicV4JwvHxDCV7Pw6adPv4NPUfbRKanIJ3A/edit#gid=1123852290)
 
 ## Detailed Design Document
 
