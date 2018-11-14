@@ -37,6 +37,14 @@
 
 ## Detailed Design Document
 
+### Grundlagen
+
 * [Vision & Core Gameplay](https://github.com/ChibiTaneki/3DPrototyping/wiki/Risikoplanung)
+
+### Creative Direction
+
+### Art Direction
+
+### Technical Direction
 
 # Reflexion
