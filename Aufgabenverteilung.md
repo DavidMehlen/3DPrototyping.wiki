@@ -12,6 +12,7 @@
 - [ ] Milestoneplanung
 - [x] Risikomanagement
 - [ ] Kreativ-Direktion
+  - [ ] Artwork "Leveldesign" überarbeiten
 - [ ] Art-Direktion
 - [ ] Technische Direktion
 
