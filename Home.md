@@ -25,6 +25,8 @@
 
 # Pre-Prototype
 
+[Pre Prototype: Dokumentation](https://github.com/ChibiTaneki/3DPrototyping/wiki/Pre-Prototype:-Dokumentation)
+
 # Unser Spiel: "Manikins"
 
 ![](https://imgur.com/Mwq6bws.png)
