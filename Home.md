@@ -21,7 +21,6 @@
 * [Zielgruppe & Persona](https://github.com/ChibiTaneki/Project_Glom/wiki/Zielgruppe-&-Persona)
 * [Logline & Tagline](https://github.com/ChibiTaneki/3DPrototyping/wiki/Logline-&-Tagline)
 * [Namensgebung, Slogan & Vision](https://github.com/ChibiTaneki/3DPrototyping/wiki/Namensgebung,-Slogan-&-Vision)
-* [PBS, WBS, Aufwandsschätzung & Priorisierung](https://github.com/ChibiTaneki/3DPrototyping/wiki/PBS,-WBS,-Aufwandssch%C3%A4tzung-&-Priorisierung)
 
 # Pre-Prototype
 
@@ -33,6 +32,7 @@
 
 ## Projektplanung
 
+* [PBS, WBS, Aufwandsschätzung & Priorisierung](https://github.com/ChibiTaneki/3DPrototyping/wiki/PBS,-WBS,-Aufwandssch%C3%A4tzung-&-Priorisierung)
 * [Risikoplanung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Risikoplanung)
 
 ## Detailed Design Document
