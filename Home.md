@@ -56,7 +56,6 @@
 
 ### Technical Direction
 
-* [Entwicklungsplattform](https://github.com/ChibiTaneki/3DPrototyping/wiki/Entwicklungsplattform)
-* [Tools](https://github.com/ChibiTaneki/3DPrototyping/wiki/Tools)
+* [Entwicklungsplattform & Tools](https://github.com/ChibiTaneki/3DPrototyping/wiki/Entwicklungsplattform-&-Tools)
 
 # Reflexion
