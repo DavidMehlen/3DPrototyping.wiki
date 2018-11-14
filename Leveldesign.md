@@ -8,6 +8,20 @@ Wir haben folgendes Level entwickelt:
 
 ![](https://imgur.com/OS3KIzu.png)
 
+## Legende:
+
+### Rectangles
+
+* **Blau:** Plattformen
+* **Grün:** Spieler
+* **Purpur:** Objekte
+* **Rot:** Hazards
+
+### Arrows
+
+* **Grün:** muss begehbar sein
+* **Rot:** darf nicht begehbar sein
+
 # Walkthrough
 
 Der Spieler startet am linken Ende des Levels auf einem Nachtschrank. Auf dem Nachtschrank befindet sich eine Lampe mit einem Hebel. Der Hebel ist prominent platziert. Der Spieler soll erkennen, dass er diesen Hebel betätigen soll. Er kann die Plattform mit dem Hebel jedoch nicht erreichen, sondern muss nach rechts.
