@@ -1,8 +1,6 @@
 ![](https://imgur.com/xvFZTtw.png)
 
-# Inhaltsverzeichnis
-
-## Allgemeines
+# Allgemeines
 
 * [Mitschrieb der Vorlesung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Mitschrieb-der-Vorlesung)
 * [Sitzungsprotokoll](https://github.com/ChibiTaneki/Project_Glom/wiki/Sitzungsprotokoll)
@@ -11,7 +9,7 @@
 * [Website: Manikins](https://github.com/ChibiTaneki/3DPrototyping/wiki/Proof-of-Concept-Pitch:-Skript)
 * [Quellen](https://github.com/ChibiTaneki/Project_Glom/wiki/Quellen)
 
-## Vorbereitung
+# Vorbereitung
 
 * [Trine: Erste Spielanalyse](https://github.com/ChibiTaneki/3DPrototyping/wiki/Trine:-Erste-Spielanalyse)
 * [Trine: Ausführliche Spielanalyse](https://github.com/ChibiTaneki/3DPrototyping/wiki/Trine:-Ausf%C3%BChrliche-Spielanalyse)
@@ -26,10 +24,10 @@
 * [PBS, WBS, Aufwandsschätzung & Priorisierung](https://github.com/ChibiTaneki/3DPrototyping/wiki/PBS,-WBS,-Aufwandssch%C3%A4tzung-&-Priorisierung)
 * [Proof of Concept Pitch: Skript](https://github.com/ChibiTaneki/3DPrototyping/wiki/Proof-of-Concept-Pitch:-Skript)
 
-## Pre-Prototype
+# Pre-Prototype
 
 ![](https://imgur.com/Mwq6bws.png)
 
-## Detailed Design Document
+# Detailed Design Document
 
-## Reflexion
+# Reflexion
