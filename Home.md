@@ -9,7 +9,7 @@
 * [Website: Manikins](https://github.com/ChibiTaneki/3DPrototyping/wiki/Proof-of-Concept-Pitch:-Skript)
 * [Quellen](https://github.com/ChibiTaneki/Project_Glom/wiki/Quellen)
 
-# Vorbereitung
+# Recherche
 
 * [Trine: Erste Spielanalyse](https://github.com/ChibiTaneki/3DPrototyping/wiki/Trine:-Erste-Spielanalyse)
 * [Trine: Ausführliche Spielanalyse](https://github.com/ChibiTaneki/3DPrototyping/wiki/Trine:-Ausf%C3%BChrliche-Spielanalyse)
@@ -22,9 +22,10 @@
 * [Logline & Tagline](https://github.com/ChibiTaneki/3DPrototyping/wiki/Logline-&-Tagline)
 * [Namensgebung, Slogan & Vision](https://github.com/ChibiTaneki/3DPrototyping/wiki/Namensgebung,-Slogan-&-Vision)
 * [PBS, WBS, Aufwandsschätzung & Priorisierung](https://github.com/ChibiTaneki/3DPrototyping/wiki/PBS,-WBS,-Aufwandssch%C3%A4tzung-&-Priorisierung)
-* [Proof of Concept Pitch: Skript](https://github.com/ChibiTaneki/3DPrototyping/wiki/Proof-of-Concept-Pitch:-Skript)
 
 # Pre-Prototype
+
+* [Proof of Concept Pitch: Skript](https://github.com/ChibiTaneki/3DPrototyping/wiki/Proof-of-Concept-Pitch:-Skript)
 
 ![](https://imgur.com/Mwq6bws.png)
 
