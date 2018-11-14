@@ -2,19 +2,20 @@
 
 - [ ] Fragenkatalog + Einteilung in Direktions bearbeiten
 - [ ] Gruppenbesprechung vorbereiten
+- [ ] Milestoneplanung
 
 ### David:
 
 ### Marco:
 
-### bis morgen im Wiki:
-
-- [ ] Milestoneplanung
-- [x] Risikomanagement
+- [ ] Artwork "Leveldesign" überarbeiten
 - [ ] Kreativ-Direktion
-  - [ ] Artwork "Leveldesign" überarbeiten
 - [ ] Art-Direktion
 - [ ] Technische Direktion
+
+### bis morgen im Wiki:
+
+- [x] Risikomanagement
 
 ### bis 30.10.2018
 
