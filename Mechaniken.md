@@ -14,6 +14,8 @@
 
 ### Trigger & Türen
 
+### Checkpoints
+
 ## Hazards
 
 ## Rätselelemente
