@@ -1,4 +1,4 @@
-# Proof-of-Concept Pitch
+# Pitch: Milestone 1 (Proof of Concept)
 
 ## Ziele
 
@@ -66,16 +66,14 @@ Wir wollen Trine nicht nur klonen, wir wollen die Essenz destillieren und das Sp
 
 Wir hoffen wir konnten euch damit einen informativen und unterhaltenden Einblick in unser Projekt geben. Wir sind die "Technomancer" und stehen nun offen für Fragen.
 
-# Pitch: Milestone 1
+# Pitch: Milestone 2 (Core Gameplay)
 
 Wir stellen den Prototypen vor den Dozenten vor und erfüllen die Ziele des Meilensteins. Hierzu zeigen wir den Prototypen mit seinen Features.
 
-**Nachtrag:** Missverständnis. Milestone Pitches sind wie der Proof-of-Concept Pitch Teil des Rollenspiels. Wird in zukünftigen Pitches berücksichtigt.
+**Nachtrag:** Missverständnis. Milestone Pitches sind wie der Proof-of-Concept Pitch Teil des Rollenspiels. Wird in zukünftigen Pitches berücksichtigt und besser vorbereitet.
 
-# Pitch: Milestone 2
+# Pitch: Milestone 3 (Function Complete)
 
-# Pitch: Milestone 3
+# Pitch: Milestone 4 (Content Complete)
 
-# Pitch: Milestone 4
-
-# FPP-Präsentation
+# Pitch: FPP-Präsentation
