@@ -1,3 +1,12 @@
+## Bis morgen im Wiki:
+
+- [ ] Milestoneplanung
+- [ ] Risikomanagement
+- [ ] Kreativ-Direktion
+- [ ] Art-Direktion
+- [ ] Technische Direktion
+- [ ] Milestoneplanung
+
 ### Eva:
 
 - [ ] Fragenkatalog + Einteilung in Direktions bearbeiten
@@ -5,10 +14,7 @@
 
 ### David:
 
-
 ### Marco:
-
-
 
 ### bis 30.10.2018
 
