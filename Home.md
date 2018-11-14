@@ -45,7 +45,7 @@
 
 ### Creative Direction
 
-* [Menübäume](https://github.com/ChibiTaneki/3DPrototyping/wiki/Menübäume)
+* [Menübaum](https://github.com/ChibiTaneki/3DPrototyping/wiki/Menübaum)
 * [Leveldesign](https://github.com/ChibiTaneki/3DPrototyping/wiki/Leveldesign)
 * [Mechaniken](https://github.com/ChibiTaneki/3DPrototyping/wiki/Mechaniken)
 
