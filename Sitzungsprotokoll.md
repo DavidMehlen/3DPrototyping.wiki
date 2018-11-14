@@ -489,7 +489,18 @@ Vorlesung + Entwicklungsstandpitch
 
 * Dritter Betreuter Kontakt.
 
+* Projektmanament/ Balancing
+* Vision, Maßnahmen / Ziele
+* Milestone-Planung, Taskplanung, Priorisierung
+* Präsentationsziele / Pitch
+* Risikomanagement
+* Kreativ-Direktion (Mechaniken, Diagramme, Content-Planung)
+* Art-Direktion (Stilfindung/ -Definition, Content-Planung)
+* Techn.-Direktion (Restriktionen)
+* Prototypenerstellung, Testing, Testkriterien
+
 **Folgende Aufgabenstellungen haben wir erhalten:**
+
 
 
 *Was wurde erledigt:*
