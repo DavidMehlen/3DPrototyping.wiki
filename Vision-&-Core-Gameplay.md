@@ -27,26 +27,19 @@ _"Manikins" ist ein physikbasiertes Jump'n'Run Spiel. Es handelt von drei hölze
 
 * Sidescroller
 * Jump'n'Run
+* Physik
 
 ## Secondary Mechanics (sortiert nach Wichtigkeit)
 
 1. Fähigkeiten
 2. Character wechseln
 3. Hazards
-4. Gegner töten
-5. Character Death & Checkpoints
-6. Pickups (Energy/Health)
-7. Bosse
+4. Pickups (Health)
 
 ## Progession
 
-* Collectables (PowerUp durch Skills und Items/Erfahrung)
-* Ende immer schwierigerer Level erreichen
-* Aufleveln & Fähigkeiten upgraden
+* Rätseltypen
 
 ## Narrative
 
-* Das Trine 
-* Fantasy Mittelalter
-* Untote
-* Märchenerzählung/Erzähler
+* Baukasten finden
