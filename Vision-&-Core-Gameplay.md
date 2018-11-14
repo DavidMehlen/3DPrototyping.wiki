@@ -19,3 +19,34 @@ Wir wollen ein Spiel kreieren, welches bei Spielern ein nostalgisches Gefühl he
 
 # Core Gameplay
 
+![](https://camo.githubusercontent.com/f905f0aeac836bbb634bd23e041e06646fdbda7c/68747470733a2f2f696d6775722e636f6d2f576470414c67752e706e67)
+
+_"Manikins" ist ein physikbasiertes Jump'n'Run Spiel. Es handelt von drei hölzernen Helden, die sich durch das Königreich der Fantasie (dieses Kinderzimmer) kämpfen, um sich von dem Zauber zu befreien, der ihre Seelen in einem Körper vereint. Man findet kreative Lösungen für die vollständig physikbasierten Puzzles, indem man die einzigartigen Fähigkeiten der drei Helden miteinander kombiniert. Doch Vorsicht! Der Boden ist Lava!_
+
+## Core Mechanics
+
+* Sidescroller
+* Jump'n'Run
+
+## Secondary Mechanics (sortiert nach Wichtigkeit)
+
+1. Fähigkeiten
+2. Character wechseln
+3. Hazards
+4. Gegner töten
+5. Character Death & Checkpoints
+6. Pickups (Energy/Health)
+7. Bosse
+
+## Progession
+
+* Collectables (PowerUp durch Skills und Items/Erfahrung)
+* Ende immer schwierigerer Level erreichen
+* Aufleveln & Fähigkeiten upgraden
+
+## Narrative
+
+* Das Trine 
+* Fantasy Mittelalter
+* Untote
+* Märchenerzählung/Erzähler
