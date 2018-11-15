@@ -26,7 +26,7 @@ Der Spieler kann per Tastendruck jederzeit zwischen den 3 Charakteren wechseln.
 
 #### Schildblock
 
-![](https://imgur.com/L8GRImr.png)
+![](https://imgur.com/90SZ9VK.png)
 
 Der Ritter kann sein Schild vor sich in Richtung Mousecursor heben und Projektile blocken, die es treffen.
 
