@@ -54,11 +54,15 @@ Der Räuber kann mit seiner Steinschleuder von Schwerkraft beeinflusste Projekti
 
 #### Levitation
 
-![](https://imgur.com/ZsKssnv.png)
+![](https://imgur.com/wziAmR6.png)
 
 Der Zauberer kann tragbare Objekte mit Linksklick levitieren. Levitierte Objekte sind von Schwerkraft befreit. Ist der Mauscursor nicht direkt auf dem Objekt, bewegt eine Kraft das Objekt langsam in Richtung des Mauscursors. Wird die Maustaste losgelassen, wird die Levitation abgebrochen und die Schwerkraft wirkt wieder auf das Objekt ein.
 
 #### Conjuration
+
+![](https://imgur.com/4NJhdQN.png)
+
+Der Zauberer kann eine Box, eine Plattform und ein Brett beschwören. Maximal ein Objekt je Typ kann gleichzeitig existieren.
 
 # Objektinteraktionen
 
