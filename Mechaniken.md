@@ -98,7 +98,15 @@ Befindet sich der korrekte Schlüssel im Keyhole, sendet er "true". Wenn nicht, 
 
 #### Triggered
 
+![](https://imgur.com/160KMoz.png)
+
+Die Tür ist geschlossen, wenn ihr dazugehöriger Trigger "false" sendet. Sie ist offen, wenn er "true" sendet.
+
 #### Destructible
+
+![](https://imgur.com/hz2DOiK.png)
+
+Zerstörbare Türen haben keine Trigger die sie öffnen. Sie müssen zerstört werden, indem ein schweres Objekt mit genügend Momentum mit ihnen kollidiert.
 
 ## Hazards
 
