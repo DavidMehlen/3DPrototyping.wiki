@@ -312,3 +312,36 @@
 
 * Trigger Sound
 * Door Open Sound
+
+## Hazards
+
+### Traps
+
+#### Art
+
+* Spike Model
+* Spike Damage Effect
+* Flamethrower Model
+* Flamethrower Projectile Model
+* Flamethrower Projectile Explosion Effect
+* Spikeball Model
+
+#### Sound
+
+* Spike Damage Sound
+* Flamethrower Shoot Sound
+* Flamethrower Projectile Flying Sound
+* Flamethrower Projectile Explosion Sound
+
+### Environmental
+
+#### Art
+
+* Lava Model
+* Lava Animation
+* Lava Burn Effect
+
+#### Sound
+
+* Lava Sound Idle
+* Lava Sound Burn
