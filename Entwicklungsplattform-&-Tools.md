@@ -1,15 +1,13 @@
-# Entwicklungstools
-
-## Entwicklungsplattform
+# Entwicklungsplattform
 
 * PC
 
-## Tools
+# Tools
 
 * Unity
 * Blender
 * Paint.NET
 
-## Versionierung
+# Versionierung
 
 * GitHub
