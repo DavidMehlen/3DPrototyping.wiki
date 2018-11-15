@@ -14,7 +14,7 @@ Diese Illustration eines Kinderzimmer diente als erster Anhaltspunkt für Formen
 
 Ein weiteres für uns wichtiges Merkmal aus diesem Bild ist die Farbpalette. Wenn technisch möglich, wollen wir das Zimmer in einen Ähnlichen Blauton tauchen und das Gefühl von Dämmerung einfangen. Mit kontrastierenden Lichtquellen, beispielsweise der orangefarbenen Nachttischlampe, fangen wir das Gefühl eines abendlichen Kinderzimmers ein.
 
-Die Möbel bilden gleichzeitig Spielebene und Hintergrund, dass das Gefühl von "Der Boden ist Lava" möglichst originalgetreu eingefangen werden kann. Der Spieler soll beispielsweise vom Bett über das Fensterbrett zum Schreibtisch gelangen, ohne den Boden zu berühren.
+Die Möbel bilden gleichzeitig Spielebene und Hintergrund, dass das Gefühl von "Der Boden ist Lava" möglichst originalgetreu eingefangen werden kann. Der Spieler soll beispielsweise vom Bett über das Fensterbrett zum Schreibtisch gelangen, ohne den Boden zu berühren. Die Lava soll dabei tatsächlich auf dem Boden sichtbar sein und die untere Hälfte des Zimmers beleuchten.
 
 ![](https://imgur.com/2wOwBAB.png)
 
@@ -27,3 +27,7 @@ Die Plattformen und interaktive Objekte richten sich nach lackierten Holzbauklö
 ![](https://imgur.com/Gzacwbw.png)
 
 Physikalische Verbindungen zwischen einzelnen Objekten - Ketten in Trine - sind bei uns Spielzeugschnur. Sie passen besser ins Setting und sind ebenfalls charakteristisch für Kinderzimmer und Spielzeuge aus Holz.
+
+Zusammengeführt ergeben alle oben genannten Bausteine etwa dies:
+
+![](https://imgur.com/OGWBJoy.png)
