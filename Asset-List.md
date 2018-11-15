@@ -125,6 +125,91 @@
 
 * Blocking Sound
 
+### Objekte tragen
+
+#### Art
+
+* Pickup Animation
+* Drop Animation
+* Animation Carry Idle
+* Animation Carry Move
+
+#### Sound
+
+* Pickup Sound
+* Drop Sound
+
 ## Räuber
 
+### Allgemein
+
+#### Art
+
+* Model Räuber
+
+### Grapple Hook
+
+#### Art
+
+* Animation Hängen
+* Animation Schuss
+* Animation Schwingen
+* Animation Blocking Idle
+* Animation Blocking Move
+* Seil Model
+* Hook Model
+
+#### Sound
+
+* Seilzurren Sound
+* Shoot Sound
+* Impact Sound
+* Ascent/Descent Sound
+
+### Slingshot
+
+#### Art
+
+* Slingshot Effekt
+* Slingshot Model
+* Projektil Model
+* Animation Shoot
+* Animation Draw
+
+#### Sound
+
+* Shoot Sounds
+* Draw Sound
+
 ## Zauberer
+
+### Allgemein
+
+#### Art
+
+* Model Zauberer
+
+### Levitation
+
+#### Art
+
+* Levitate Animation
+* Levitate Effekt
+
+#### Sound
+
+* Levitate Sound
+
+### Conjuration
+
+#### Art
+
+* Spawn Effect
+* Destroy Effect
+* Draw Shape Effect
+
+#### Sound
+
+* Spawn Sound
+* Destroy Sound
+* Draw Shape Sound
