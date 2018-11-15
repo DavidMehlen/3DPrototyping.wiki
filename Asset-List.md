@@ -47,13 +47,14 @@
 
 #### Art
 
-#### Sound
+* Credit Text
+* Background
 
 ## Pause
 
 #### Art
 
-#### Sound
+* [ ] Overlay Icon
 
 # Game
 
