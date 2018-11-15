@@ -24,6 +24,6 @@ Die Spielercharaktere sind Spielzeuge aus Holz - sie sollen einfach gehalten, je
 
 Die Plattformen und interaktive Objekte richten sich nach lackierten Holzbauklötzen. Sie verkörpern unser Paradigma von "Shapes and Colors", sind einfach zu modellieren und texturieren und sind nicht aus Kinderzimmern wegzudenken. Sie symbolisieren Spieltrieb und Kreativität und eignen sich dadurch hervorragend als Spielobjekte.
 
-![](https://imgur.com/evJc2xT.png)
+![](https://imgur.com/Gzacwbw.png)
 
 Physikalische Verbindungen zwischen einzelnen Objekten - Ketten in Trine - sind bei uns Spielzeugschnur. Sie passen besser ins Setting und sind ebenfalls charakteristisch für Kinderzimmer und Spielzeuge aus Holz.
