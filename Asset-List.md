@@ -65,11 +65,11 @@
 #### Art
 
 * Idle Animation
-* Move Animation
+* Run Animation
 
 #### Sound
 
-* Sound: Move
+* Run Sound
 
 ### Jump
 
@@ -83,3 +83,11 @@
 * Jump Sound
 
 ### Ledge Grab
+
+#### Art
+
+* Ledge Grab Animation
+
+#### Sound
+
+* Ledge Grab Sound
