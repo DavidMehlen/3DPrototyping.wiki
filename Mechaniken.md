@@ -18,9 +18,21 @@ Der Spieler ist der Schwerkraft unterworfen und kann per Tastendruck Springen. S
 
 ### Ritter
 
+#### Schildblock
+
+#### Wurf
+
 ### Räuber
 
+#### Grapple Hook
+
+#### Steinschleuder
+
 ### Zauberer
+
+#### Levitation
+
+#### Conjuration
 
 # Objektinteraktionen
 
