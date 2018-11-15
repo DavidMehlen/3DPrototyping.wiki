@@ -56,6 +56,15 @@
 
 * [ ] Overlay Icon
 
+# User Interface
+
+#### Art
+
+* Character Portraits
+* Background
+* Highlight Effect
+* Health Bars
+
 # Character
 
 ## Allgemein
@@ -340,8 +349,12 @@
 * Lava Model
 * Lava Animation
 * Lava Burn Effect
+* Fumes Model
+* Fumes Animation
 
 #### Sound
 
 * Lava Sound Idle
 * Lava Sound Burn
+* Fumes Sound
+* Fumes Effect
