@@ -216,3 +216,27 @@
 * Spawn Sound
 * Destroy Sound
 * Draw Shape Sound
+
+# Items
+
+## Checkpoint
+
+#### Art
+
+* Checkpoint Model
+* Checkpoint Effect
+
+#### Sound
+
+* Checkpoint Sound
+
+## Health
+
+#### Art
+
+* Health Model
+* Pickup Effect
+
+#### Sound
+
+* Pickup Sound
