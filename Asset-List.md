@@ -27,13 +27,21 @@
 
 ### Art
 
+* [ ] Background
+
 ### Sound
+
+* [ ] Sound (Victory Fanfare)
 
 ## Game Over Screen
 
 ### Art
 
+* [ ] Background
+
 ### Sound
+
+* [ ] Sound (Loss Fanfare)
 
 ## Credits
 
