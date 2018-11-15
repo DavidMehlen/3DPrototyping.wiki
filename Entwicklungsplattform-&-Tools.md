@@ -11,3 +11,8 @@
 # Versionierung
 
 * GitHub
+
+# Projektmanagement
+
+* Trello
+* GitHub-Wiki
