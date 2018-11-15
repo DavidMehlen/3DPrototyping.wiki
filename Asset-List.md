@@ -104,6 +104,27 @@
 
 ## Ritter
 
+### Allgemein
+
+#### Art
+
+* Model Ritter
+
+### Schildblock
+
+#### Art
+
+* Model Schild
+* Animation Shield Up
+* Animation Shield Down
+* Animation Blocking Idle
+* Animation Blocking Move
+* Blocken Effekt
+
+#### Sound
+
+* Blocking Sound
+
 ## Räuber
 
 ## Zauberer
