@@ -4,16 +4,33 @@
 
 # Menüfunktionen
 
-* Nach dem Spielstart und dem Splashscreen öffnet sich automatisch das Hauptmenü. 
+## Hauptmenü
 
-* Im Hauptmenü hat der Spieler die Wahl, das Spiel zu starten, die Credits einzusehen oder das Programm zu schließen. 
+* **Button "Play":** Der Spieler startet das Spiel.
+* **Button "Credits":** Die Credits werden abgespielt.
+* **Button "Quit":** Das Spiel wird geschlossen.
 
-* Die Credits führen nach ihrem Durchlauf zurück ins Hauptmenü. 
+## Credits
 
-* Im Spiel kann der Spieler das Spiel gewinnen, sterben und das Spiel pausieren.
+* **Timed:** Nach Ablauf der Credits gelangt der Spieler automatisch zurück in das Hauptmenü.
 
-* Im Victory-Screen kann der Spieler ins Hauptmenü zurückkehren.
+## In Game
 
-* Im Game-Over-Screen kann der Spieler das Spiel neu starten oder ins Hauptmenü zurückkehren.
+* **Key Press "Pause":** Der Spieler kann das Spiel pausieren.
+* **Win Condition:** Gewinnt der Spieler das Spiel, zeigt sich der Victory Screen.
+* **Loss Condition:** Verliert der Spieler das Spiel (z.B. durch Tod), zeigt sich der Game Over Screen.
 
-* Im Pause-Screen kann der Spieler das Spiel fortsetzen oder ins Hauptmenü zurückkehren.
+## Pause
+
+* **Button Click "Continue":** Der Spieler kann das Spiel fortsetzen.
+* **Button Click "Main Menu":** Der Spieler kann ins Hauptmenü zurückkehren.
+
+## Victory Screen
+
+* **Button Click "Main Menu":** Der Spieler kann ins Hauptmenü zurückkehren.
+* **Button "Quit":** Das Spiel wird geschlossen.
+
+## Game Over Screen
+
+* **Button Click "Main Menu":** Der Spieler kann ins Hauptmenü zurückkehren.
+* **Button "Quit":** Das Spiel wird geschlossen.
