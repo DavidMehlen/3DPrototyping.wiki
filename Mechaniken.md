@@ -46,6 +46,10 @@ Der Räuber kann einen Enterhaken samt Seil über sich feuern. Der Haken fliegt 
 
 #### Steinschleuder
 
+![](https://imgur.com/TmUctCE.png)
+
+Der Räuber kann mit seiner Steinschleuder von Schwerkraft beeinflusste Projektile feuern. Hierzu hält er die Taste gedrückt, um den Schuss aufzuladen. Lässt er sie los, fliegt der Schuss in Richtung des Mauscursors. Je länger die Aufladephase, desto schneller der Schuss.
+
 ### Zauberer
 
 #### Levitation
