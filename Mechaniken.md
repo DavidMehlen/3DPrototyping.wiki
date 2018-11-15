@@ -40,6 +40,10 @@ Der Ritter kann tragbare Objekte aufnehmen und tragen. Er kann die Objekte wiede
 
 #### Grapple Hook
 
+![](https://imgur.com/PWcz3sD.png)
+
+Der Räuber kann einen Enterhaken samt Seil über sich feuern. Der Haken fliegt in Richtung des Mauscursors. Trifft er auf keine oder eine Oberfläche, an die er sich nicht klammern kann, verschwindet er und der Spieler kann erneut feuern. Trifft er auf eine passende Oberfläche, bleibt er stecken. Der Spieler hängt nun an dem Seil und kann das Seil verlängern und verkürzen. Er kann sich ebenfalls in eine Richtung schwingen und springen. Feuert oder springt er im hängenden Zustand, wird die bestehende Verbindung gelöst.
+
 #### Steinschleuder
 
 ### Zauberer
