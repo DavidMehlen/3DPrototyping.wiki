@@ -1,18 +1,20 @@
-# Entwicklungsplattform
+# Plattformen
 
 * PC
 
 # Tools
 
+## Entwicklung
+
 * Unity
 * Blender
 * Paint.NET
 
-# Versionierung
+## Versionierung
 
 * GitHub
 
-# Projektmanagement
+## Projektmanagement
 
 * Trello
 * GitHub-Wiki
