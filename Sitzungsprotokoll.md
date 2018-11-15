@@ -512,6 +512,7 @@ Eva Goodnight
 *Was wurde erledigt:*
 
 * Risikoplanung
+* Taskplanung
 * Teil der Milestoneplanung
 * Teil des DDDs
 
@@ -519,7 +520,7 @@ Eva Goodnight
 
 *Anwesend:*
 
-David Mehlen (Programmiert zu Hause, nach Absprache)
+David Mehlen
 
 Marco Stano
 
@@ -539,3 +540,7 @@ Eva Goodnight
 
 *Was wurde erledigt:*
 
+* Rest der Milestone Planung
+* Trello angepasst
+* Rest des DDDs
+* Programmierung des Räubers
