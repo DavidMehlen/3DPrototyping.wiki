@@ -76,7 +76,7 @@
 #### Art
 
 * Jump Animation
-* Fall Animation
+* [ ] Fall Animation
 
 #### Sound
 
@@ -101,3 +101,9 @@
 #### Sound
 
 * Charakterwechsel Sound
+
+## Ritter
+
+## Räuber
+
+## Zauberer
