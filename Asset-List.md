@@ -41,7 +41,7 @@
 
 ### Sound
 
-* [ ] Sound (Loss Fanfare)
+* [ ] Sound (Sad Fanfare)
 
 ## Credits
 
