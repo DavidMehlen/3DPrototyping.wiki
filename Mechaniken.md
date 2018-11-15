@@ -16,6 +16,8 @@ Der Spieler ist der Schwerkraft unterworfen und kann per Tastendruck Springen. S
 
 ## 3 Charaktere
 
+#### Charakterwechsel
+
 ### Ritter
 
 #### Schildblock
