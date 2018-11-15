@@ -68,20 +68,38 @@ Der Zauberer kann eine Box, eine Plattform und ein Brett beschwören. Maximal ei
 
 ## Objekte
 
-### Plattformen
-
-### Tragbare Objekte
-
 ### Trigger
 
+#### Druckplatte
+
+#### Button
+
+#### Hebel
+
+#### Keyhole
+
 ### Türen
+
+#### Triggered
+
+#### Destructible
 
 ## Hazards
 
 ### Traps
 
+#### Flamethrower
+
+#### Spikes
+
 ### Environment
 
+#### Lava
+
 ## Items
+
+#### Health
+
+#### Checkpoint
 
 ## Rätselelemente
