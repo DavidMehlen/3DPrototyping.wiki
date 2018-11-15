@@ -240,3 +240,75 @@
 #### Sound
 
 * Pickup Sound
+
+# Environment
+
+## 3D-Umgebung
+
+#### Art
+
+* Nachttisch Model
+* Lampe Model
+* Bett Model
+* Bild Model
+* Fenster Model
+* Regal Model
+* Schreibtisch Model
+* Schrank Model
+* Spielzeugecke noch offen
+
+## Skybox
+
+#### Art
+
+* Skybox Grafik
+
+# Game World
+
+## Objects
+
+### Kugelförmiger Schlüssel
+
+#### Art
+
+* Schlüssel Model
+
+### Schnur
+
+#### Art
+
+* Schnur Model
+
+### Gewicht
+
+#### Art
+
+* Gewicht Model
+* Gewicht leicht Texture
+* Gewicht schwer Texture
+
+### Plattformen
+
+#### Art
+
+* Platform an Drehgelenk
+* Platform an Schnur
+* Platform stationary
+
+### Trigger
+
+#### Art
+
+* Button Model
+* Keyhole Model
+* Level Model
+* Switch Model
+* Door Model
+* Trigger Door Texture
+* Destructible Door Texture
+* Door Open Animation
+
+#### Sound
+
+* Trigger Sound
+* Door Open Sound
