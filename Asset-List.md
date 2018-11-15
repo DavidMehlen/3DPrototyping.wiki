@@ -27,21 +27,21 @@
 
 #### Art
 
-* [ ] Background
+* Background
 
 #### Sound
 
-* [ ] Sound (Victory Fanfare)
+* Sound (Victory Fanfare)
 
 ## Game Over Screen
 
 #### Art
 
-* [ ] Background
+* Background
 
 #### Sound
 
-* [ ] Sound (Sad Fanfare)
+* Sound (Sad Fanfare)
 
 ## Credits
 
@@ -54,7 +54,7 @@
 
 #### Art
 
-* [ ] Overlay Icon
+* Overlay Icon
 
 # User Interface
 
@@ -85,7 +85,7 @@
 #### Art
 
 * Jump Animation
-* [ ] Fall Animation
+* Fall Animation
 
 #### Sound
 
