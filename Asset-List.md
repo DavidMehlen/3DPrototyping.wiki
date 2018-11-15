@@ -2,11 +2,11 @@
 
 ## Allgemein
 
-### Art
+#### Art
 
 * Buttongrafik
 
-### Sound
+#### Sound
 
 * Buttonsound
   * Hover
@@ -14,46 +14,46 @@
 
 ## Hauptmenü
 
-### Art
+#### Art
 
 * Game Logo
 * Background
 
-### Sound
+#### Sound
 
 * Musik (Theme Song)
 
 ## Victory Screen
 
-### Art
+#### Art
 
 * [ ] Background
 
-### Sound
+#### Sound
 
 * [ ] Sound (Victory Fanfare)
 
 ## Game Over Screen
 
-### Art
+#### Art
 
 * [ ] Background
 
-### Sound
+#### Sound
 
 * [ ] Sound (Sad Fanfare)
 
 ## Credits
 
-### Art
+#### Art
 
-### Sound
+#### Sound
 
 ## Pause
 
-### Art
+#### Art
 
-### Sound
+#### Sound
 
 # Game
 
