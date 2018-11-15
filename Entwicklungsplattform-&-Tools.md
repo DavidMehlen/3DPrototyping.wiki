@@ -1,11 +1,10 @@
-# Entwicklung
+# Entwicklungstools
 
-Wir entwickeln in Unity. Versionierung des Unity-Projekts geschieht über GitHub.
+## Entwicklungsplattform
 
-# Projektmanagement
+* PC
+* Unity
 
-Unser Projektmanagement geschieht über Trello und die Projekt-Wiki.
+## Versionierung
 
-# Kommunikation
-
-Wir kommunizieren im Großraumbüro und über die WhatsApp-Gruppe.
+* GitHub
