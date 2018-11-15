@@ -4,7 +4,11 @@
 
 ### Art
 
+* Buttongrafik
+
 ### Sound
+
+* Buttonsounds
 
 ## Hauptmenü
 
@@ -40,3 +44,12 @@
 
 ## Charaktere
 
+## User Interface
+
+## Game World
+
+### Environment
+
+### Objects
+
+### Hazards
