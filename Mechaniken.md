@@ -145,5 +145,3 @@ Health Pickups sind verbrauchbare Items, die den aktiven Spielercharakter bei Be
 ![](https://imgur.com/6CUvczF.png)
 
 Checkpoints sind Meilensteine innerhalb des Levels. Wurde ein Checkpoint aktiviert, bringt die Funktion "Continue" des Game Over Screens den Spieler an die Position des Checkpoints zurück, anstatt zum Anfang des Levels.
-
-## Rätselelemente
