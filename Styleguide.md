@@ -22,4 +22,4 @@ Die Spielercharaktere sind Spielzeuge aus Holz - sie sollen einfach gehalten, je
 
 ![](https://imgur.com/h6kODMv.png)
 
-Die Plattformen und Objekte richten sich nach lackierten Holzbauklötzen. Sie verkörpern unser Paradigma von "Shapes and Colors", sind einfach zu modellieren und texturieren und sind nicht aus Kinderzimmern wegzudenken. Sie eignen sich
+Die Plattformen und interaktive Objekte richten sich nach lackierten Holzbauklötzen. Sie verkörpern unser Paradigma von "Shapes and Colors", sind einfach zu modellieren und texturieren und sind nicht aus Kinderzimmern wegzudenken. Sie symbolisieren Spieltrieb und Kreativität und eignen sich dadurch hervorragend als Spielobjekte.
