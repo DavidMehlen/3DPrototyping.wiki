@@ -18,6 +18,10 @@ Der Spieler ist der Schwerkraft unterworfen und kann per Tastendruck Springen. S
 
 #### Charakterwechsel
 
+![](https://imgur.com/tMAK1b3.png)
+
+Der Spieler kann per Tastendruck jederzeit zwischen den 3 Charakteren wechseln.
+
 ### Ritter
 
 #### Schildblock
