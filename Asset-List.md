@@ -8,7 +8,9 @@
 
 ### Sound
 
-* Buttonsounds
+* Buttonsound
+  * Hover
+  * Click
 
 ## Hauptmenü
 
