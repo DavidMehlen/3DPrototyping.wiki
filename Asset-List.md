@@ -1,11 +1,21 @@
-# Art
+# Menüs
 
-## Menüs
+## Allgemein
 
-## Game
+### Art
 
-# Sound
+### Sound
 
-## Menüs
+## Hauptmenü
 
-## Game
+## Victory Screen
+
+## Game Over Screen
+
+## Credits
+
+## Pause
+
+# Game
+
+## Charaktere
