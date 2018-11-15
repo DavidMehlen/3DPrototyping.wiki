@@ -9,6 +9,7 @@
 * Unity
 * Blender
 * Paint.NET
+* Krita
 
 ## Versionierung
 
