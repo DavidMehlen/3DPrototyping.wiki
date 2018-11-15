@@ -56,16 +56,30 @@
 
 * [ ] Overlay Icon
 
-# Game
+# Character
 
-## Charaktere
+## Allgemein
 
-## User Interface
+### Run
 
-## Game World
+#### Art
 
-### Environment
+* Idle Animation
+* Move Animation
 
-### Objects
+#### Sound
 
-### Hazards
+* Sound: Move
+
+### Jump
+
+#### Art
+
+* Jump Animation
+* Fall Animation
+
+#### Sound
+
+* Jump Sound
+
+### Ledge Grab
