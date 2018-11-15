@@ -1,6 +1,6 @@
 # Menübaum
 
-![](https://imgur.com/V4KyETN.png)
+![](https://imgur.com/WWiLlgV.png)
 
 # Menüfunktionen
 
