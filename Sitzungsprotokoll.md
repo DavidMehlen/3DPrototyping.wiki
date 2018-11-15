@@ -481,9 +481,11 @@ Vorlesung + Entwicklungsstandpitch
 
 *Anwesend:*
 
+David Mehlen
 
+Marco Stano
 
-
+Eva Goodnight
 
 *Themen:*
 
@@ -501,8 +503,39 @@ Vorlesung + Entwicklungsstandpitch
 
 **Folgende Aufgabenstellungen haben wir erhalten:**
 
-
+1. Milestoneplanung, Taskplanung, Priorierung
+2. Risikomanagement
+3. Kreativ-Direktion (Mechaniken, Diagramme, Content-Planung)
+4. Art-Direktion (Stilfindung /-Definition, Content-Planung)
+5. Techn. Direktion (Restriktionen)
 
 *Was wurde erledigt:*
 
-* 
+* Risikoplanung
+* Teil der Milestoneplanung
+* Teil des DDDs
+
+## 15.11.2018
+
+*Anwesend:*
+
+David Mehlen (Programmiert zu Hause, nach Absprache)
+
+Marco Stano
+
+Eva Goodnight
+
+*Themen:*
+
+* Projektmanament/ Balancing
+* Vision, Maßnahmen / Ziele
+* Milestone-Planung, Taskplanung, Priorisierung
+* Präsentationsziele / Pitch
+* Risikomanagement
+* Kreativ-Direktion (Mechaniken, Diagramme, Content-Planung)
+* Art-Direktion (Stilfindung/ -Definition, Content-Planung)
+* Techn.-Direktion (Restriktionen)
+* Prototypenerstellung, Testing, Testkriterien
+
+*Was wurde erledigt:*
+
