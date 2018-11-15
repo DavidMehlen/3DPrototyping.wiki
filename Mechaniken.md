@@ -114,11 +114,23 @@ Zerstörbare Türen haben keine Trigger die sie öffnen. Sie müssen zerstört w
 
 #### Flamethrower
 
+![](https://imgur.com/hVZGUiR.png)
+
+Der Flamethrower schießt ein Projektil in regelmäßigen Abständen nach vorne. Das Projektil bewegt sich linear in die gefeuerte Richtung, bis es auf ein Hindernis trifft. Trifft es den Spielercharakter, nimmt dieser Schaden.
+
 #### Spikes
+
+![](https://imgur.com/4n6eqT1.png)
+
+Spikes sind Objekte, die dem aktiven Spielercharakter bei Berührung Schaden zufügen.
 
 ### Environment
 
 #### Lava
+
+![](https://imgur.com/J3DVbFx.png)
+
+Lava ist ein Objekt, welches den aktiven Spielercharakter bei Berührung tötet.
 
 ## Items
 
