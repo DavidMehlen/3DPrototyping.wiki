@@ -204,6 +204,9 @@
 
 #### Art
 
+* Box Model
+* Plank Model
+* Platform Model
 * Spawn Effect
 * Destroy Effect
 * Draw Shape Effect
