@@ -29,3 +29,7 @@ Die Plattformen und interaktive Objekte richten sich nach lackierten Holzbauklö
 ![](https://imgur.com/Gzacwbw.png)
 
 Physikalische Verbindungen zwischen einzelnen Objekten - Ketten in Trine - sind bei uns Spielzeugschnur. Sie passen besser ins Setting und sind ebenfalls charakteristisch für Kinderzimmer und Spielzeuge aus Holz.
+
+![](https://imgur.com/Y6jRqt5.png)
+
+Die Kameraperspektive ist seitlich auf die Spielebene, um das Genre eines 2,5D-Sidescrollers zu wahren.
