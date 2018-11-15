@@ -13,3 +13,7 @@ Wir wollen ein Kinderzimmer visuell darstellen und das Spielgefühl von "Der Bod
 Diese Illustration eines Kinderzimmer diente als erster Anhaltspunkt für Formen und Farben. Wir wollen unseren Style cartoony und unrealistisch halten. Nachtschrank und Fenster sind hier ein gutes Beispiel: Anstelle von parallelen Linien finden sich unregelmäßige Winkel, Rechtecke werden verzerrt.
 
 Ein weiteres für uns wichtiges Merkmal aus diesem Bild ist die Farbpalette. Wenn technisch möglich, wollen wir das Zimmer in einen Ähnlichen Blauton tauchen und das Gefühl von Dämmerung einfangen. Mit kontrastierenden Lichtquellen, beispielsweise der orangefarbenen Nachttischlampe, fangen wir das Gefühl eines abendlichen Kinderzimmers ein.
+
+![](https://imgur.com/2wOwBAB.png)
+
+Die Spielercharaktere sind Spielzeuge aus Holz - sie sollen einfach gehalten, jedoch charakteristisch sein. Man soll das Gefühl bekommen, dass sie von einem spielenden Kind mit Liebe und Geduld selbst gebaut wurden. Die Charaktere sollen durch ihre Detailfarben (rot, blau und grün) und Grundformen leicht voneinander unterschieden werden können. Sie Teilen einige Bausteine untereinander (Hände, Füße), um den Plot im Artstyle wiederzuspiegeln. Ungefärbte Stellen zeigen eine einfache Holztextur. Arme und Füße sind freischwebend, ähnlich wie Rayman, um Animationsaufwand zu sparen.
