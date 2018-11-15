@@ -4,6 +4,8 @@
 
 * PC
 * Unity
+* Blender
+* Paint.NET
 
 ## Versionierung
 
