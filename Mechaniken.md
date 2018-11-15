@@ -78,13 +78,19 @@ Befindet sich ein Gewicht auf der Druckplatte, sendet sie "true". Wenn nicht, "f
 
 #### Button
 
+![](https://imgur.com/yaTGUHa.png)
+
 Wird der Button manuell oder durch Beschuss durch Steinschleuder betätigt, sendet er für begrenzte Zeit "true". Ansonsten "false".
 
 #### Hebel
 
+![](https://imgur.com/160KMoz.png)
+
 Sendet der Hebel "false" und wird manuell betätigt, sendet er danach "true". Sendet der Hebel "true" und wird manuell betätigt, sendet er danach "false". 
 
 #### Keyhole
+
+![](https://imgur.com/hz2DOiK.png)
 
 Befindet sich der korrekte Schlüssel im Keyhole, sendet er "true". Wenn nicht, "false".
 
