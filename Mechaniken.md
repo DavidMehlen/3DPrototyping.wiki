@@ -30,7 +30,11 @@ Der Spieler kann per Tastendruck jederzeit zwischen den 3 Charakteren wechseln.
 
 Der Ritter kann sein Schild vor sich in Richtung Mousecursor heben und Projektile blocken, die es treffen.
 
-#### Wurf
+#### Objekte tragen & werfen
+
+![](https://imgur.com/7YyAbt4.png)
+
+Der Ritter kann tragbare Objekte aufnehmen und tragen. Er kann die Objekte wieder ablegen oder in eine Richtung werfen.
 
 ### Räuber
 
