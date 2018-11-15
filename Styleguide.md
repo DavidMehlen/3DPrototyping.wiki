@@ -14,6 +14,12 @@ Diese Illustration eines Kinderzimmer diente als erster Anhaltspunkt für Formen
 
 Ein weiteres für uns wichtiges Merkmal aus diesem Bild ist die Farbpalette. Wenn technisch möglich, wollen wir das Zimmer in einen Ähnlichen Blauton tauchen und das Gefühl von Dämmerung einfangen. Mit kontrastierenden Lichtquellen, beispielsweise der orangefarbenen Nachttischlampe, fangen wir das Gefühl eines abendlichen Kinderzimmers ein.
 
+Die Möbel bilden gleichzeitig Spielebene und Hintergrund, dass das Gefühl von "Der Boden ist Lava" möglichst originalgetreu eingefangen werden kann. Der Spieler soll beispielsweise vom Bett über das Fensterbrett zum Schreibtisch gelangen, ohne den Boden zu berühren.
+
 ![](https://imgur.com/2wOwBAB.png)
 
 Die Spielercharaktere sind Spielzeuge aus Holz - sie sollen einfach gehalten, jedoch charakteristisch sein. Man soll das Gefühl bekommen, dass sie von einem spielenden Kind mit Liebe und Geduld selbst gebaut wurden. Die Charaktere sollen durch ihre Detailfarben (rot, blau und grün) und Grundformen leicht voneinander unterschieden werden können. Sie Teilen einige Bausteine untereinander (Hände, Füße), um den Plot im Artstyle wiederzuspiegeln. Ungefärbte Stellen zeigen eine einfache Holztextur. Arme und Füße sind freischwebend, ähnlich wie Rayman, um Animationsaufwand zu sparen.
+
+![](https://imgur.com/h6kODMv.png)
+
+Die Plattformen und Objekte richten sich nach lackierten Holzbauklötzen. Sie verkörpern unser Paradigma von "Shapes and Colors", sind einfach zu modellieren und texturieren und sind nicht aus Kinderzimmern wegzudenken. Sie eignen sich
