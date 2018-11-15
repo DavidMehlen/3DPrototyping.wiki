@@ -91,3 +91,13 @@
 #### Sound
 
 * Ledge Grab Sound
+
+### Charakterwechsel
+
+#### Art
+
+* Charakterwechsel Effekt
+
+#### Sound
+
+* Charakterwechsel Sound
