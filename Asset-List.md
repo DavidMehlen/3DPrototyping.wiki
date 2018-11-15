@@ -16,7 +16,12 @@
 
 ### Art
 
+* Game Logo
+* Background
+
 ### Sound
+
+* Musik (Theme Song)
 
 ## Victory Screen
 
