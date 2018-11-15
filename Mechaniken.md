@@ -60,7 +60,7 @@ Der Zauberer kann tragbare Objekte mit Linksklick levitieren. Levitierte Objekte
 
 #### Conjuration
 
-![](https://imgur.com/4NJhdQN.png)
+![](https://imgur.com/G0C65Uw.png)
 
 Der Zauberer kann eine Box, eine Plattform und ein Brett beschwören. Maximal ein Objekt je Typ kann gleichzeitig existieren.
 
