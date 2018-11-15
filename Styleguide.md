@@ -14,7 +14,7 @@ Wir wollen ein Kinderzimmer visuell darstellen und das Spielgefühl von "Der Bod
 
 Diese Illustration eines Kinderzimmer diente als erster Anhaltspunkt für Formen und Farben. Wir wollen unseren Style cartoony und unrealistisch halten. Nachtschrank und Fenster sind hier ein gutes Beispiel: Anstelle von parallelen Linien finden sich unregelmäßige Winkel und Rechtecke werden verzerrt.
 
-Ein weiteres für uns wichtiges Merkmal aus diesem Bild ist die Farbpalette. Wenn technisch möglich, wollen wir das Zimmer in einen Ähnlichen Blauton tauchen und das Gefühl von Dämmerung einfangen. Mit kontrastierenden Lichtquellen, beispielsweise der orangefarbenen Nachttischlampe, fangen wir das Gefühl eines abendlichen Kinderzimmers ein.
+Ein weiteres für uns wichtiges Merkmal aus diesem Bild ist die Farbpalette. Wenn technisch möglich, wollen wir das Zimmer in einen ähnlichen Blauton tauchen und das Gefühl von Dämmerung einfangen. Mit kontrastierenden Lichtquellen, beispielsweise der orangefarbenen Nachttischlampe, fangen wir das Gefühl eines abendlichen Kinderzimmers ein.
 
 Die Möbel bilden gleichzeitig Spielebene und Hintergrund, dass das Gefühl von "Der Boden ist Lava" möglichst originalgetreu eingefangen werden kann. Der Spieler soll beispielsweise vom Bett über das Fensterbrett zum Schreibtisch gelangen, ohne den Boden zu berühren. Die Lava soll dabei tatsächlich auf dem Boden sichtbar sein und die untere Hälfte des Zimmers beleuchten.
 
