@@ -22,39 +22,37 @@
 * [Logline & Tagline](https://github.com/ChibiTaneki/3DPrototyping/wiki/Logline-&-Tagline)
 * [Namensgebung, Slogan & Vision](https://github.com/ChibiTaneki/3DPrototyping/wiki/Namensgebung,-Slogan-&-Vision)
 
-# Unser Spiel: "Manikins"
-
 ![](https://imgur.com/Mwq6bws.png)
 
-## Projektplanung
+# Projektplanung
 
 * [PBS, WBS & Priorisierung nach MoSCoW](https://github.com/ChibiTaneki/3DPrototyping/wiki/PBS,-WBS-&-Priorisierung-nach-MoSCoW)
 * [Aufwandsschätzung](https://docs.google.com/spreadsheets/d/1dsO7YIBaL0YBeEDNQHbA4y_45nnQga7XHDtebmQHJHI/edit#gid=1798007648)
 * [Risikoschätzung](https://docs.google.com/spreadsheets/d/1Jf8t3iCVWicV4JwvHxDCV7Pw6adPv4NPUfbRKanIJ3A/edit#gid=1123852290)
 
-## Projektdokumentation
+# Projektdokumentation
 
 * [Pitches](https://github.com/ChibiTaneki/3DPrototyping/wiki/Pitches)
 * [Pre Prototype: Dokumentation](https://github.com/ChibiTaneki/3DPrototyping/wiki/Pre-Prototype:-Dokumentation)
 
-## Designdokument
+# Designdokument
 
-### Grundlagen
+## Grundlagen
 
 * [Vision & Core Gameplay](https://github.com/ChibiTaneki/3DPrototyping/wiki/Vision-&-Core-Gameplay)
 
-### Creative Direction
+## Creative Direction
 
 * [Menüs](https://github.com/ChibiTaneki/3DPrototyping/wiki/Menüs)
 * [Leveldesign](https://github.com/ChibiTaneki/3DPrototyping/wiki/Leveldesign)
 * [Mechaniken](https://github.com/ChibiTaneki/3DPrototyping/wiki/Mechaniken)
 
-### Art Direction
+## Art Direction
 
 * [Styleguide](https://github.com/ChibiTaneki/3DPrototyping/wiki/Styleguide)
 * [Asset List](https://github.com/ChibiTaneki/3DPrototyping/wiki/Asset-List)
 
-### Technical Direction
+## Technical Direction
 
 * [Entwicklungsplattform & Tools](https://github.com/ChibiTaneki/3DPrototyping/wiki/Entwicklungsplattform-&-Tools)
 
