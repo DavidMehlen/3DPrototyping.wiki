@@ -40,10 +40,10 @@
 #### Grundlagen
 
 * [Vision & Core Gameplay](https://github.com/ChibiTaneki/3DPrototyping/wiki/Vision-&-Core-Gameplay)
+* [Menüs](https://github.com/ChibiTaneki/3DPrototyping/wiki/Menüs)
 
 #### Creative Direction
 
-* [Menüs](https://github.com/ChibiTaneki/3DPrototyping/wiki/Menüs)
 * [Leveldesign](https://github.com/ChibiTaneki/3DPrototyping/wiki/Leveldesign)
 * [Mechaniken](https://github.com/ChibiTaneki/3DPrototyping/wiki/Mechaniken)
 
