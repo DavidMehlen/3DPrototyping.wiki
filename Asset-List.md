@@ -255,6 +255,9 @@
 
 #### Art
 
+* Boden Model
+* Wand Model
+* Decke Model
 * Nachttisch Model
 * Lampe Model
 * Bett Model
