@@ -27,7 +27,7 @@
 # Projektplanung
 
 * [PBS, WBS & Priorisierung nach MoSCoW](https://github.com/ChibiTaneki/3DPrototyping/wiki/PBS,-WBS-&-Priorisierung-nach-MoSCoW)
-* [Aufwandsschätzung](https://docs.google.com/spreadsheets/d/1dsO7YIBaL0YBeEDNQHbA4y_45nnQga7XHDtebmQHJHI/edit#gid=1798007648)
+* [Aufwandsschätzung](https://docs.google.com/spreadsheets/d/1hzHo1RctvUFabzDEVP6dvJpOUUSJwYjoZFu-IFlQmz8/edit?usp=sharing)
 * [Risikoschätzung](https://docs.google.com/spreadsheets/d/1Jf8t3iCVWicV4JwvHxDCV7Pw6adPv4NPUfbRKanIJ3A/edit#gid=1123852290)
 
 # Projektdokumentation
