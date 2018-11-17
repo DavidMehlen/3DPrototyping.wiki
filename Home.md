@@ -2,7 +2,6 @@
 
 # Allgemeines
 
-* [Mitschrieb der Vorlesung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Mitschrieb-der-Vorlesung)
 * [Sitzungsprotokoll](https://github.com/ChibiTaneki/Project_Glom/wiki/Sitzungsprotokoll)
 * [Fragenkatalog](https://github.com/ChibiTaneki/Project_Glom/wiki/Fragenkatalog)
 * Website: Manikins
