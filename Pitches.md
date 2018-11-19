@@ -74,6 +74,59 @@ Wir stellen den Prototypen vor den Dozenten vor und erfüllen die Ziele des Meil
 
 # Pitch: Milestone 3 (Function Complete)
 
+
+## Ziele
+
+Logistische Ziele des Pitches:
+* Komplettierung der Function Completeness beweisen
+* Versäumtes aus Milestone 2 nachholen
+
+Nach dem Pitch sollen wir so wenig Nacharbeit leisten müssen wie möglich, da wir vor Milestone 4 bereits voll ausgelastet sind.
+
+Narrative Ziele:
+* Gedankengang herausstellen
+* Ausrichtung des Projektes an unserer Vision visualisieren
+* Prototyp hervorheben
+* Pitch soll unterhalten
+
+**Dauer:** 5 Minuten + 10-15 Minuten Fragerunde
+
+## Maßnahmen
+
+* Fokus auf den Prototypen und das Playthrough legen.
+* Wir halten die technischen Details auf einem Minimum, um den Unterhaltungsfaktor nicht zu gefährden.
+* Der Aufbau des Pitches ist vom Erdachten zum Umgesetzten.
+* Wir beginnen zur Gruppenvorstellung und Visualisierung der Vision in PowerPoint.
+* Wir leiten zügig auf Unity weiter, um dem Prototypen möglichst viel Zeit einzuräumen.
+* Wir bereiten uns auf Fragestellungen in folgenden Bereichen vor:
+  * DDD
+  * Zukunftsprojektion "Komplettes Spiel"
+  * Projektmanagement (Milestoneplanung)
+
+## Skript
+
+### Vorstellung
+
+Jetzt sind wir dran! Wir sind die Technomancers und wir entwickeln das 2,5D-Sidescroller-Puzzle-Jump'n'Run "Manikins" - einen Trine Klon.
+
+### Vision
+
+Wie bereits erwähnt handelt "Manikins" von 3 hölzernen Spielfiguren, die sich nach dem Prinzip "Der Boden ist Lava" durch ein Kinderzimmer puzzlen. Der Spieler soll hier in seine Kindheit zurückversetzt werden und seinen Spieltrieb und seine Kreativität ausleben. Wir gehen zurück Kinderzimmer von damals, mit der Technik von heute - und diese Technik ermöglicht uns das, was wir uns vorgestellt haben, auf dem Bildschirm zu zeigen.
+
+### Prototyp
+
+Der Spieler bewegt sich von Möbelstück zu Möbelstück mithilfe von physikalischen Rätseln, die er lösen muss. Unser Prototyp soll genau dieses Spielerlebnis darstellen - die Funktionalität hierfür hat er bereits.
+
+(Öffnen des Prototypen)
+
+(Durchspielen des Prototypen)
+
+### Outro
+
+Wie wir sehen, sind alle wichtigen Funktionen soweit vorhanden. Für den nächsten Meilenstein konzentrieren wir uns darauf, das Kinderzimmer visuell ansprechend darzustellen und unsere beabsichtigte Atmosphäre zu treffen. Nachdem das abgeschlossen und die letzten Falten aus der Programmierung gebügelt wurden, ist unser FPP auch schon präsentabel.
+
+Wir hoffen, wir konnten ihnen hiermit einen unterhaltenden und informativen Einblick in unseren Fortschritt geben. Wir sind die Technomancers; für technische Fragen steht ihnen Herr Mehlen zur Verfügung, bezüglich Projektmanagement die Frau Goodnight und zu Creative und Art Direction meine Wenigkeit. *Ende*
+
 # Pitch: Milestone 4 (Content Complete)
 
 # Pitch: FPP-Präsentation
