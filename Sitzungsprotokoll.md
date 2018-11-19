@@ -428,6 +428,8 @@ Keine neuen Themen, da Herr Hebel weiterhin krank ist.
 
 * Prototyp weiter verfeinert (Problem mit der Wippe gefixt) 
 
+# Woche 5
+
 ## 12.11.2018
 
 *Anwesend:*
@@ -548,6 +550,8 @@ Eva Goodnight
 ## 16.11.2018
 
 **Frei**
+
+# Woche 6
 
 ## 19.11.2018
 
