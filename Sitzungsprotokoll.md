@@ -544,3 +544,35 @@ Eva Goodnight
 * Trello angepasst
 * Rest des DDDs
 * Programmierung des Räubers
+
+## 16.11.2018
+
+**Frei**
+
+## 19.11.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Themen:*
+
+* Projektmanament/ Balancing
+* Vision, Maßnahmen / Ziele
+* Milestone-Planung, Taskplanung, Priorisierung
+* Präsentationsziele / Pitch
+* Risikomanagement
+* Kreativ-Direktion (Mechaniken, Diagramme, Content-Planung)
+* Art-Direktion (Stilfindung/ -Definition, Content-Planung)
+* Techn.-Direktion (Restriktionen)
+* Prototypenerstellung, Testing, Testkriterien
+
+*Was wurde erledigt:*
+
+* Trello überprüft und bearbeitet
+* Pitch MS 3 (20.11.2018) vorbereitet
+* Milestone 3 Rest des "must" vollständig abgearbeitet
