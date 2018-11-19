@@ -581,3 +581,4 @@ Eva Goodnight
 * Pitch MS 3 (20.11.2018) vorbereitet
 * Pitchskript geschrieben
 * Milestone 3 Rest des "must" vollständig abgearbeitet
+* Prototyp (Level Design) für MS 3-Pitch aufgebaut 
