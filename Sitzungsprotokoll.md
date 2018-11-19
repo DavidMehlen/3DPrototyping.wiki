@@ -579,4 +579,5 @@ Eva Goodnight
 
 * Trello überprüft und bearbeitet
 * Pitch MS 3 (20.11.2018) vorbereitet
+* Pitchskript geschrieben
 * Milestone 3 Rest des "must" vollständig abgearbeitet
