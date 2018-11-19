@@ -16,6 +16,8 @@ Screenshot aus dem original Spiel um Prototype Argumente zu begründen!
 
 Muss die Website online sein?
 
+Was dürfen / können wir noch nach Milestone 5 ändern bearbeiten?
+
 ___________________________________________________________________________________________________________
 
 # Kreativ-Direktion:
