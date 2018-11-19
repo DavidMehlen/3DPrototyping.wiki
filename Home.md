@@ -27,7 +27,7 @@
 * [PBS, WBS & Priorisierung nach MoSCoW](https://github.com/ChibiTaneki/3DPrototyping/wiki/PBS,-WBS-&-Priorisierung-nach-MoSCoW)
 * [Aufwandsschätzung & Milestoneplanung](https://docs.google.com/spreadsheets/d/1AEVOxUnCt8vrlF2rx7WHQr3TJVwxhpRB8N-hhdJ84TA/edit?usp=sharing)
 * [Risikoschätzung](https://docs.google.com/spreadsheets/d/1Jf8t3iCVWicV4JwvHxDCV7Pw6adPv4NPUfbRKanIJ3A/edit#gid=1123852290)
-* [Trello](https://trello.com/b/3cBjAl23/manikins-tasks)
+* [Trello (Manikins Tasks)](https://trello.com/b/3cBjAl23/manikins-tasks)
 
 # Projektdokumentation
 
