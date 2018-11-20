@@ -107,11 +107,11 @@ Narrative Ziele:
 
 ### Vorstellung
 
-Jetzt sind wir dran! Wir sind die Technomancers und wir entwickeln das 2,5D-Sidescroller-Puzzle-Jump'n'Run "Manikins" - einen Trine Klon.
+Jetzt sind wir dran! Wir sind die Technomancers und wir entwickeln das 2,5D-Sidescroller-Puzzle-Jump'n'Run "Manikins" für den PC - einen Trine Klon.
 
 ### Vision
 
-Wie bereits erwähnt handelt "Manikins" von 3 hölzernen Spielfiguren, die sich nach dem Prinzip "Der Boden ist Lava" durch ein Kinderzimmer puzzlen. Der Spieler bewegt sich von Möbelstück zu Möbelstück mithilfe von physikalischen Rätseln, die er lösen muss. Er soll hier in seine Kindheit zurückversetzt werden und seinen Spieltrieb und seine Kreativität ausleben. Wir gehen also zurück ins Kinderzimmer von damals, mit der Technik von heute - und diese Technik ermöglicht uns das, was wir uns vorgestellt haben, auf dem Bildschirm sichtbar zu machen.
+"Manikins" handelt ja von 3 hölzernen Spielfiguren, die sich nach dem Prinzip "Der Boden ist Lava" durch ein Kinderzimmer puzzlen. Der Spieler bewegt sich in unserer Vision von Möbelstück zu Möbelstück - mithilfe von physikalischen Rätseln, die er lösen muss. Er soll hier in seine Kindheit zurückversetzt werden und seinen Spieltrieb und seine Kreativität ausleben. Wir gehen also zurück ins Kinderzimmer von damals, mit der Technik von heute - und diese Technik von heute ermöglicht uns das, was wir uns vorgestellt haben, auf dem Bildschirm sichtbar zu machen.
 
 ### Prototyp
 
