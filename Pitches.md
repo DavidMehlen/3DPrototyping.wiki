@@ -111,11 +111,11 @@ Jetzt sind wir dran! Wir sind die Technomancers und wir entwickeln das 2,5D-Side
 
 ### Vision
 
-Wie bereits erwähnt handelt "Manikins" von 3 hölzernen Spielfiguren, die sich nach dem Prinzip "Der Boden ist Lava" durch ein Kinderzimmer puzzlen. Der Spieler soll hier in seine Kindheit zurückversetzt werden und seinen Spieltrieb und seine Kreativität ausleben. Wir gehen zurück Kinderzimmer von damals, mit der Technik von heute - und diese Technik ermöglicht uns das, was wir uns vorgestellt haben, auf dem Bildschirm zu zeigen.
+Wie bereits erwähnt handelt "Manikins" von 3 hölzernen Spielfiguren, die sich nach dem Prinzip "Der Boden ist Lava" durch ein Kinderzimmer puzzlen. Der Spieler bewegt sich von Möbelstück zu Möbelstück mithilfe von physikalischen Rätseln, die er lösen muss. Er soll hier in seine Kindheit zurückversetzt werden und seinen Spieltrieb und seine Kreativität ausleben. Wir gehen also zurück ins Kinderzimmer von damals, mit der Technik von heute - und diese Technik ermöglicht uns das, was wir uns vorgestellt haben, auf dem Bildschirm sichtbar zu machen.
 
 ### Prototyp
 
-Der Spieler bewegt sich von Möbelstück zu Möbelstück mithilfe von physikalischen Rätseln, die er lösen muss. Unser Prototyp soll genau dieses Spielerlebnis darstellen - die Funktionalität hierfür hat er bereits.
+Unser Prototyp soll genau dieses Spielerlebnis darstellen - die Funktionalität hierfür hat er bereits.
 
 (Öffnen des Prototypen)
 
@@ -123,9 +123,9 @@ Der Spieler bewegt sich von Möbelstück zu Möbelstück mithilfe von physikalis
 
 ### Outro
 
-Wie wir sehen, sind alle wichtigen Funktionen soweit vorhanden. Für den nächsten Meilenstein konzentrieren wir uns darauf, das Kinderzimmer visuell ansprechend darzustellen und unsere beabsichtigte Atmosphäre zu treffen. Nachdem das abgeschlossen und die letzten Falten aus der Programmierung gebügelt wurden, ist unser FPP auch schon präsentabel.
+Wie wir sehen, sind alle wichtigen Funktionen - das UI, die Spiellogik, die Rätsel und die Fähigkeiten - soweit vorhanden. Für den nächsten Meilenstein konzentrieren wir uns darauf, das Kinderzimmer visuell ansprechend darzustellen und unsere beabsichtigte Atmosphäre zu treffen. Nachdem das abgeschlossen und die letzten Falten aus der Programmierung gebügelt wurden, ist unser FPP auch schon präsentabel.
 
-Wir hoffen, wir konnten ihnen hiermit einen unterhaltenden und informativen Einblick in unseren Fortschritt geben. Wir sind die Technomancers; für technische Fragen steht ihnen Herr Mehlen zur Verfügung, bezüglich Projektmanagement die Frau Goodnight und zu Creative und Art Direction meine Wenigkeit. *Ende*
+Wir hoffen, wir konnten ihnen hiermit einen unterhaltenden und informativen Einblick in unseren Fortschritt geben. Wir sind die "Technomancers" und stehen ihnen für Fragen nun zur Verfügung.
 
 # Pitch: Milestone 4 (Content Complete)
 
