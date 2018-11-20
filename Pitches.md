@@ -107,7 +107,7 @@ Narrative Ziele:
 
 ### Vorstellung
 
-Jetzt sind wir dran! Wir sind die Technomancers und wir entwickeln das 2,5D-Sidescroller-Puzzle-Jump'n'Run "Manikins" für den PC - einen Trine Klon.
+Jetzt sind wir dran! Wir sind die Technomancers und heute zeigen wir ihnen die Function Completion das 2,5D-Sidescroller-Puzzle-Jump'n'Run "Manikins" für den PC - einen Trine Klon.
 
 ### Vision
 
