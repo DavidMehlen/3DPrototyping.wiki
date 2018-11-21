@@ -98,6 +98,7 @@ Narrative Ziele:
 * Der Aufbau des Pitches ist vom Erdachten zum Umgesetzten.
 * Wir beginnen zur Gruppenvorstellung und Visualisierung der Vision in PowerPoint.
 * Wir leiten zügig auf Unity weiter, um dem Prototypen möglichst viel Zeit einzuräumen.
+* Wir beenden zügig nach dem Spielen des Prototypen.
 * Wir bereiten uns auf Fragestellungen in folgenden Bereichen vor:
   * DDD
   * Zukunftsprojektion "Komplettes Spiel"
