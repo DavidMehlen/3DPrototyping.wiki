@@ -39,7 +39,7 @@ Wichtig bei der Wippe und der Waage ist, dass sie ein gewisses Maß an Trägheit
 
 ## Lava
 
-Lava ist ein zentrales Feature des Spiels. Sie soll das gefährlichste Hindernis des Spielers darstellen. Ein Schritt in Lava verursacht 2 Schaden am Spieler. Bei 5 Health stirbt der Spieler folglich bei der dritten Berührung mit Lava.
+Lava ist ein zentrales Feature des Spiels. Sie soll das gefährlichste Hindernis für den Spieler darstellen. Ein Schritt in Lava verursacht 2 Schaden am Spieler. Bei 5 Health stirbt der Spieler folglich bei der dritten Berührung mit Lava.
 
 ## Flamethrower
 
