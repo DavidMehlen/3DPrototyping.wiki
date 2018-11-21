@@ -42,9 +42,9 @@ _"Manikins" ist ein physikbasiertes Jump'n'Run Spiel. Es handelt von drei hölze
 
 ## Core Mechanics
 
-* Sidescroller
-* Jump'n'Run
-* Physik
+* **Sidescroller**
+* **Jump'n'Run**
+* **Physik**
 
 ## Secondary Mechanics (sortiert nach Wichtigkeit)
 
@@ -62,4 +62,4 @@ _"Manikins" ist ein physikbasiertes Jump'n'Run Spiel. Es handelt von drei hölze
 
 ## Narrative
 
-* Baukasten finden
+* **Baukasten finden**
