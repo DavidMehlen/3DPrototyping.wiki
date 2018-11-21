@@ -53,7 +53,7 @@ _"Manikins" ist ein physikbasiertes Jump'n'Run Spiel. Es handelt von drei hölze
 3. Hazards
 4. Pickups (Health)
 
-## Progession
+## Progression
 
 * Rätseltypen
 
