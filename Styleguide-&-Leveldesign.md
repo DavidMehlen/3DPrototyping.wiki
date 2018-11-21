@@ -57,3 +57,7 @@ Während des Spiels soll die Musik Gedankengänge unterstützen und nicht störe
 Optimale erste Reaktion auf die Musik ist ein _"Oh, das ist ja schön."_. Eine zweite ist nicht vorhanden, da die Musik nicht mehr bewusst wahrgenommen wird. Schließlich erhoffen wir uns eine letzte Reaktion bei Schließen des Spiels, wenn die Musik abbricht und der Spieler in die kalte, traurige Realität zurückgeworfen wird.
 
 Momentaner Favorit ist: [Lucas King - Toy Town](https://www.youtube.com/watch?v=j0ttf9F1yQY)
+
+## Soundeffekte
+
+Die Soundeffekte erfüllen zwei Zwecke. Einerseits sollen sie zur Immersion beitragen, andererseits direktes Feedback für Spieleraktionen liefern. Unsere visuelle Darstellung ist zwar einem Cartoon nachempfunden, jedoch wollen wir keine lauten "Cartoonsounds" verwenden. Im Optimalfall sind die Sounds realitätsnah und weich, um die Immersion zu verstärken und die Ruhe des Spiels nicht zu stören.
