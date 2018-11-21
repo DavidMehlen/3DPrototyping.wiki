@@ -14,6 +14,7 @@ Wir wollen ein Spiel kreieren, welches bei Spielern ein nostalgisches Gefühl he
 
 * Identifizieren, was "Toy Story" ausmacht.
 * Lava visuell auf dem Boden eines Kinderzimmers darstellen.
+* Spielwelt bedient sich an Klischees aus Kindheiten der späten 80er und 90er Jahre.
 * Spielerische Lösungen im Game Design berücksichtigen und keinen festen Lösungsweg vorgeben.
 * Spieler wird als Erwachsener adressiert und respektiert.
 
