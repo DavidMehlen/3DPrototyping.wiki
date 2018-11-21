@@ -44,7 +44,7 @@
 #### Creative Direction
 
 * [Vision & Core Gameplay](https://github.com/ChibiTaneki/3DPrototyping/wiki/Vision-&-Core-Gameplay)
-* Narration
+* [Narration](https://github.com/ChibiTaneki/3DPrototyping/wiki/Narration)
 * [Contentdesign](https://github.com/ChibiTaneki/3DPrototyping/wiki/Contentdesign)
 * [Mechaniken & Balancing](https://github.com/ChibiTaneki/3DPrototyping/wiki/Mechaniken-&-Balancing)
 
