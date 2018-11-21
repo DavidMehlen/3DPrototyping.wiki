@@ -1,5 +1,7 @@
 # Pipeline
 
+![](https://imgur.com/SQcAG0n.png)
+
 Der Workflow für die Asseterstellung richtet sich nach folgenden Schritten:
 
 1. **Dummymodell erstellen:** Zuallererst wird ein Dummymodell erstellt. Durch das Dummymodell wird die Funktionalität im Prototypen implementiert und die Größenskalierung festgelegt.
