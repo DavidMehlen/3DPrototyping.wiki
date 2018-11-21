@@ -8,7 +8,7 @@ Der Style begründet sich aus zwei Dingen:
 
 Wir wollen ein Kinderzimmer visuell darstellen und das Spielgefühl von "Der Boden ist Lava" nachahmt. Toy Story ist eine guter Orientierungspunkt, da dessen Zielgruppe sich trotz seines Settings nicht nur auf Kinder beschränkt - ein Ziel, welches wir teilen. Durch unser niedriges gestalterisches Potenzial beschränken wir uns hauptsächlich auf "Colors and Shapes". Wir wollen Modelle so einfach wie möglich halten. Glücklicherweise sind Kinderspielzeuge von ihrer Gestaltung ähnlich, was uns vieles vereinfacht.
 
-# Moodboard
+# Video
 
 ![](https://imgur.com/DLweWKU.png)
 
@@ -46,9 +46,9 @@ Die Plattformen und interaktive Objekte richten sich nach lackierten Holzbauklö
 
 Physikalische Verbindungen zwischen einzelnen Objekten - Ketten in Trine - sind bei uns Spielzeugschnur. Sie passen besser ins Setting und sind ebenfalls charakteristisch für Kinderzimmer und Spielzeuge aus Holz.
 
-## Audio
+# Audio
 
-### Musik
+## Musik
 
 Die Musik wird die hauptsächliche Soundquelle des Spiels darstellen und ist von enormer Wichtigkeit. Sie soll die Vision untermalen und ständiger Begleiter des Spielers sein. Sie soll ihn unmittelbar in das Setting hineinversetzen und dort für die gesamte Dauer der Spielsession halten. Auffällige Wiederholungen sind zu vermeiden, da sie die Immersion stören.
 
