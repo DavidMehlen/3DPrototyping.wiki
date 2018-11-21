@@ -1,6 +1,6 @@
 # Pipeline
 
-![](https://imgur.com/SQcAG0n.png)
+![](https://imgur.com/1ocM4LS.png)
 
 Der Workflow für die Asseterstellung richtet sich nach folgenden Schritten:
 
