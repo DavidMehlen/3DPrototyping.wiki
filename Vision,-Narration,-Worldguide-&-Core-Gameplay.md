@@ -22,7 +22,7 @@ Wir wollen ein Spiel kreieren, welches bei Spielern ein nostalgisches Gefühl he
 
 ## Setting
 
-* Kinderzimmer
+Das Kinderzimmer eines Jungen zur Abendstunde.
 
 ## Story
 
