@@ -4,10 +4,6 @@
 
 **Health:** 5
 
-**"Game Over" bei:**
-* max. 3 Berührungen mit Lava (2 Schaden) und/oder
-* ca. 4-6 Berührungen mit Feuerbällen (1 Schaden)
-
 ## Bewegung
 
 Die Bewegungs- und Fallgeschwindigkeit soll schnell genug sein, dass der Spieler sich nicht durch die Bewegungsgeschwindigkeit eingeschränkt fühlt. Die Fallgeschwindigkeit soll so gewählt sein, dass ein Sprung von Absprung bis Landung etwa eine Sekunde Zeit beansprucht. "Floatyness", also das Gefühl, zu schwimmen, ist zu vermeiden.
@@ -43,15 +39,15 @@ Die physikalischen Rätsel sollen eine vorgesehene Lösungsstrategie besitzen, j
 
 Wichtig bei der Wippe und der Waage ist, dass sie ein gewisses Maß an Trägheit haben. Der Spieler soll die Zeit haben, auf Änderungen, die sich aus seinen Handlungen ergeben, reagieren zu können.
 
-# Damage & Health
+# Hazards
 
 ## Lava
 
-Lava ist ein zentrales Feature des Spiels. Sie soll das gefährlichste Hindernis für den Spieler darstellen. Ein Schritt in Lava verursacht 2 Schaden.
+Lava ist ein zentrales Feature des Spiels. Sie soll das gefährlichste Hindernis für den Spieler darstellen und omnipräsent sein. Ein Schritt in Lava verursacht 2 Schaden.
 
 ## Flamethrower
 
-Die Flamethrower und ihre Projektile sollen den Rätseln eine zusätzliche Ebene verleihen. Die Bewegungsgeschwindigkeit der Feuerbälle soll schnell genug sein, dass man nicht vor ihnen davonlaufen kann, jedoch auch langsam genug, dass der Spieler Zeit hat zu reagieren, sollte ein Feuerball auf ihn zu fliegen. Die Kadenz der Flamethrower ist so zu wählen, dass der Spieler sich mit etwas Geschick zwischen den Feuerbällen hindurchbewegen kann. Er soll jedoch trotzdem dazu angehalten sein, sich den Weg freizuräumen (beispielsweise durch sein Schild des Ritters), statt es durch schieres Ausweichen zu versuchen. Feuerbälle kollidieren mit der Spielumgebung und interaktiven Objekten und werden daraufhin zerstört. Ein Treffer verursacht 1 Schaden - halb so viel wie eine Berührung mit Lava.
+Die Flamethrower und ihre Projektile sollen den Rätseln eine zusätzliche Ebene verleihen. Die Bewegungsgeschwindigkeit der Feuerbälle soll schnell genug sein, dass man nicht vor ihnen davonlaufen kann, jedoch auch langsam genug, dass der Spieler Zeit hat zu reagieren, sollte ein Feuerball auf ihn zu fliegen. Die Kadenz der Flamethrower ist so zu wählen, dass der Spieler sich mit etwas Geschick zwischen den Feuerbällen hindurchbewegen kann. Er soll jedoch trotzdem dazu angehalten sein, sich den Weg freizuräumen (beispielsweise durch sein Schild des Ritters), statt es durch schieres Ausweichen zu versuchen. Feuerbälle kollidieren mit der Spielumgebung und interaktiven Objekten und werden daraufhin zerstört. Ein Treffer verursacht 1 Schaden.
 
 ## Health Pickup
 
