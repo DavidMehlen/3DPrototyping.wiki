@@ -4,7 +4,7 @@
 
 **Health:** 5
 
-**Game Over bei: **
+**Game Over bei:**
 * max. 3 Berührungen mit Lava und/oder
 * ca. 5 Berührungen mit Feuerbällen
 
