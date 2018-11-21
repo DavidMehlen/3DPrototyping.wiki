@@ -2,9 +2,9 @@
 
 ## Health Values
 
-**Ritter:** 5
-**Räuber:** 3
-**Zauberer:** 3
+* **Ritter:** 5
+* **Räuber:** 3
+* **Zauberer:** 3
 
 ## Bewegung
 
