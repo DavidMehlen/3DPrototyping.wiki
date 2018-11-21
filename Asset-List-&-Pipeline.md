@@ -2,21 +2,13 @@
 
 Der Workflow für die Asseterstellung richtet sich nach folgenden Schritten:
 
-1. Dummymodell erstellen
+1. **Dummymodell erstellen:** Zuallererst wird ein Dummymodell erstellt. Durch das Dummymodell wird die Funktionalität im Prototypen implementiert und die Größenskalierung festgelegt.
 
-Zuallererst wird ein Dummymodell erstellt. Durch das Dummymodell wird die Funktionalität im Prototypen implementiert und die Größenskalierung festgelegt.
+2. **Concept Art:** Nun wird 2D-Concept-Art für das Asset erstellt. Aus mindestens 2, besser 3 Varianten wird sich in der Gruppe für eine Variante entschieden. Kann dadurch keine Entscheidung erzielt werden, entscheidet die Person, die das Asset modelliert und animiert.
 
-2. Concept Art
+3. **Modelling & Texturing:** Nun wird das Asset modelliert und texturiert. Das fertige Modell wird der TD übergeben.
 
-Nun wird 2D-Concept-Art für das Asset erstellt. Aus mindestens 2, besser 3 Varianten wird sich in der Gruppe für eine Variante entschieden. Kann dadurch keine Entscheidung erzielt werden, entscheidet die Person, die das Asset modelliert und animiert.
-
-3. Modelling & Texturing
-
-Nun wird das Asset modelliert und texturiert. Das fertige Modell wird der TD übergeben.
-
-4. Animation, Sound, Polishing
-
-Falls nötig, wird das Asset nun animiert, mit Sound versehen oder anderweitig gepolished. Schritt 4 eines Assets findet erst statt, wenn Schritt 3 für alle Assets derselben Priorität erfüllt ist. Das animierte Asset wird nun der TD übergeben.
+4. **Animation, Sound, Polishing:** Falls nötig, wird das Asset nun animiert, mit Sound versehen oder anderweitig gepolished. Schritt 4 eines Assets findet erst statt, wenn Schritt 3 für alle Assets derselben Priorität erfüllt ist. Das animierte Asset wird nun der TD übergeben.
 
 # Menüs
 
