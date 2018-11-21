@@ -44,9 +44,9 @@
 #### Creative Direction
 
 * [Vision, Narration, Worldguide & Core Gameplay](https://github.com/ChibiTaneki/3DPrototyping/wiki/Vision,-Narration,-Worldguide-&-Core-Gameplay)
-* [Leveldesign](https://github.com/ChibiTaneki/3DPrototyping/wiki/Leveldesign)
 * [Mechaniken](https://github.com/ChibiTaneki/3DPrototyping/wiki/Mechaniken)
 * [Balancing](https://github.com/ChibiTaneki/3DPrototyping/wiki/Balancing)
+* [Leveldesign](https://github.com/ChibiTaneki/3DPrototyping/wiki/Leveldesign)
 
 #### Art Direction
 
