@@ -51,7 +51,7 @@
 #### Art Direction
 
 * [Styleguide & Sounddesign](https://github.com/ChibiTaneki/3DPrototyping/wiki/Styleguide-&-Sounddesign)
-* [Asset List](https://github.com/ChibiTaneki/3DPrototyping/wiki/Asset-List)
+* [Asset List & Pipeline](https://github.com/ChibiTaneki/3DPrototyping/wiki/Asset-List-&-Pipeline)
 
 #### Technical Direction
 
