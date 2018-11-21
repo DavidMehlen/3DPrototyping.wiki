@@ -39,11 +39,11 @@
 
 #### Grundlagen
 
-* [Vision & Core Gameplay](https://github.com/ChibiTaneki/3DPrototyping/wiki/Vision-&-Core-Gameplay)
 * [Menüs](https://github.com/ChibiTaneki/3DPrototyping/wiki/Menüs)
 
 #### Creative Direction
 
+* [Vision & Core Gameplay](https://github.com/ChibiTaneki/3DPrototyping/wiki/Vision-&-Core-Gameplay)
 * Narration
 * [Contentdesign](https://github.com/ChibiTaneki/3DPrototyping/wiki/Contentdesign)
 * [Mechaniken & Balancing](https://github.com/ChibiTaneki/3DPrototyping/wiki/Mechaniken-&-Balancing)
