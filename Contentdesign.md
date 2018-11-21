@@ -3,10 +3,11 @@
 Der FPP beinhaltet ein einzelnes Level, in dem alle Rätseltypen vorkommen. Das Leveldesign muss von der Positionierung seiner Assets an ein echtes Zimmer erinnern. Die Objekte eines Zimmers sind aktiv zu nutzen. Um das "Der Boden ist Lava"-Gefühl einzufangen, soll der Spieler sich von Möbelstück zu Möbelstück bewegen.
 
 Das Level soll folgende Dramaturgie besitzen:
-* Das Level soll mit einem physikalischen Rätsel starten, um den Spieler schnellstmöglich dazu zu zwingen, sich mit der Physikbasiertheit der Rätsel vertraut zu machen und den Ton zu bestimmen.
+* Das Level soll mit einem physikalischen Rätsel starten, um den Spieler schnellstmöglich dazu zu zwingen, sich mit der Physikbasiertheit der Rätsel vertraut zu machen.
 * Der Spieler soll bei intuitivem "nach Rechts spielen" vereinzelt in einer Sackgasse landen, um ihn dazu zu bringen, seinen Blick zu öffnen, die gesamte Spielwelt wahrzunehmen und sie nach einem Ausweg durch die Sackgasse zu durchsuchen.
 * Das Level soll sich nicht wiederholen und möglichst wenige Redundanzen aufweisen. Es ist ein FPP, folglich soll gleich beim ersten Spielen das volle Potenzial sichtbar gemacht werden.
 * Kurz vor Ende des Levels soll ein besonders schweres Rätsel den Spieler am Vorankommen hindern, um das Erfolgserlebnis bei Komplettierung zu stärken.
+* **"Go at your own pace."** - Die Hazards sollen den Spieler zwar unter Druck setzen, jedoch nicht stressen oder antreiben. Er soll sich beim Spielen Zeit zum Nachdenken nehmen können.
 
 # Map
 
