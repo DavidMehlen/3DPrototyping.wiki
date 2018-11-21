@@ -18,3 +18,33 @@ Die Charaktere und ihre Fähigkeiten erfüllen stets **eine** Rolle:
 * Der Zauberer manipuliert die Spielwelt. Er kann Gegenstände (eine Box und ein Brett) beschwören und diese sowie andere Objekte der Spielwelt levitieren. Der Spieler soll sich als Zauberer "magisch" fühlen - als könnte er mithilfe des Zauberers die Spielwelt nach Belieben verändern und sich den Weg freiräumen - jedoch auch unmobil und verletzlich.
 
 Im Spielfluss sollen die Fähigkeiten der Charaktere sich gegenseitig unterstützen und nicht gegenseitig in ihrer Funktion ausstechen. Beispielsweise benötigt die Levitation des Zauberers benötigt eine Maximalgeschwindigkeit, sodass der Objektwurf des Ritters nicht obsolet wird. Die Levitation des Zauberers darf dem Zauberer ebenfalls in keinster Weise die Option geben, sich selbst zu levitieren; beispielsweise wenn er auf einem Gegenstand steht, den er levitiert. Hierdurch entsteht die Gefahr, dass die Mobilität des Räubers an Bedeutung verliert. Gleichzeitig darf der Grapple Hook des Räubers jedoch auch nicht so viel Mobilität verleihen, dass das Level durch den Räuber alleine durchquert werden kann, ohne dass der Zauberer es manipulieren muss.
+
+# Objektinteraktionen
+
+## Trigger
+
+Die Triggerrätsel sind so designed, dass es für jeden Trigger mindestens ein interaktives Spielobjekt (Gewicht) zur Verfügung steht. Welches der Spieler benutzt, steht im frei, jedoch darf nicht die Situation entstehen, dass der Spieler zur Lösung des Rätsels seine Zauberer-Box permanent auf dem Trigger parken muss - temporär ist akzeptabel.
+
+Der Spieler darf durch die Triggerrätsel leicht verwirrt werden. Herauszufinden, welcher Trigger welche Tür öffnet, ist Teil der gewollten Spielerfahrung.
+
+## Physikalische Rätsel
+
+Die physikalischen Rätsel sollen eine vorgesehene Lösungsstrategie besitzen, jedoch auch auf andere Weisen lösbar sein. Finden Tester mehrere Lösungen für ein Rätsel, ist dies vorerst als Teil der gewollten Spielerfahrung zu interpretieren. Ob eine Lösung legitim ist oder nicht, muss von Fall zu Fall entschieden werden. Beispielkriterium für eine nicht legitime Lösung wäre beispielsweise das vollständige Überspringen eines Abschnittes durch eine nicht vorhergesehene Route.
+
+## Wippe/Waage
+
+Wichtig bei der Wippe und der Waage ist, dass sie ein gewisses Maß an Trägheit haben. Der Spieler soll die Zeit haben, auf Änderungen, die sich aus seinen Handlungen ergeben, reagieren zu können.
+
+# Damage & Health
+
+## Lava
+
+Lava ist ein zentrales Feature des Spiels. Sie soll das gefährlichste Hindernis des Spielers darstellen. Ein Schritt in Lava verursacht 2 Schaden am Spieler. Bei 5 Health stirbt der Spieler folglich bei der dritten Berührung mit Lava.
+
+## Flamethrower
+
+Die Flamethrower und ihre Projektile sollen den Rätseln eine zusätzliche Ebene verleihen. Die Bewegungsgeschwindigkeit der Feuerbälle soll schnell genug sein, dass man nicht vor ihnen davonlaufen kann, jedoch auch langsam genug, dass der Spieler Zeit hat zu reagieren, sollte ein Feuerball auf ihn zu fliegen. Die Kadenz der Flamethrower ist so zu wählen, dass der Spieler sich mit etwas Geschick zwischen den Feuerbällen hindurchbewegen kann. Er soll jedoch trotzdem dazu angehalten sein, sich den Weg freizuräumen (beispielsweise durch sein Schild des Ritters), statt es durch schieres Ausweichen zu versuchen. Feuerbälle kollidieren mit der Spielumgebung und interaktiven Objekten und werden daraufhin zerstört. Ein Treffer verursacht 1 Schaden am Spieler - halb so viel wie eine Berührung mit Lava.
+
+## Health Pickup
+
+Es gibt zwei Variablen, die bei Health Pickups eine Rolle spielen: ihre Häufigkeit und ihre Stärke. Health Pickups sollen in Manikins etwas Besonderes sein - eine Chance, einen vorhergehenden Fehler rückgängig zu machen. Sie sollen jedoch nicht so stark und zahlreich sein, dass das Spiel sämtliche Schwierigkeit und die für die Vision so wichtige Lava an Bedeutung verliert. Ein Health Pickup heilt 1 Leben, also einen einzelnen Feuerballtreffer und weniger, als ein Schritt in Lava. Im Level sollen ebenfalls Maximal 3 Health Pickups vorhanden sein, dass der Spieler spätestens bei der vierten Berührung mit Lava stirbt.
