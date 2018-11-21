@@ -110,9 +110,9 @@ Zerstörbare Türen haben keine Trigger die sie öffnen. Sie müssen zerstört w
 
 ## Physikalische Rätsel
 
-### Wippe/Waage
+#### Wippe/Waage
 
-### Pendel
+#### Pendel
 
 ## Hazards
 
