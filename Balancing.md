@@ -1,8 +1,10 @@
 # Charakter
 
-## Stats
+## Health Values
 
-**Health:** 5
+**Ritter:** 5
+**Räuber:** 3
+**Zauberer:** 3
 
 ## Bewegung
 
