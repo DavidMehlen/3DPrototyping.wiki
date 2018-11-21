@@ -25,7 +25,7 @@ Die Charaktere und ihre Fähigkeiten erfüllen stets **eine** Rolle:
 
 Im Spielfluss sollen die Fähigkeiten der Charaktere sich gegenseitig unterstützen und nicht gegenseitig in ihrer Funktion ausstechen. Beispielsweise benötigt die Levitation des Zauberers benötigt eine Maximalgeschwindigkeit, sodass der Objektwurf des Ritters nicht obsolet wird. Die Levitation des Zauberers darf dem Zauberer ebenfalls in keinster Weise die Option geben, sich selbst zu levitieren; beispielsweise wenn er auf einem Gegenstand steht, den er levitiert. Hierdurch entsteht die Gefahr, dass die Mobilität des Räubers an Bedeutung verliert. Gleichzeitig darf der Grapple Hook des Räubers jedoch auch nicht so viel Mobilität verleihen, dass das Level durch den Räuber alleine durchquert werden kann, ohne dass der Zauberer es manipulieren muss.
 
-# Objektinteraktionen
+# Objekte & Rätsel
 
 ## Trigger
 
@@ -37,9 +37,13 @@ Der Spieler darf durch die Triggerrätsel leicht verwirrt werden. Herauszufinden
 
 Die physikalischen Rätsel sollen eine vorgesehene Lösungsstrategie besitzen, jedoch auch auf andere Weisen lösbar sein. Finden Tester mehrere Lösungen für ein Rätsel, ist dies vorerst als Teil der gewollten Spielerfahrung zu interpretieren. Ob eine Lösung legitim ist oder nicht, muss von Fall zu Fall entschieden werden. Beispielkriterium für eine nicht legitime Lösung wäre beispielsweise das vollständige Überspringen eines Abschnittes durch eine nicht vorhergesehene Route.
 
-## Wippe/Waage
+### Wippe/Waage
 
 Wichtig bei der Wippe und der Waage ist, dass sie ein gewisses Maß an Trägheit haben. Der Spieler soll die Zeit haben, auf Änderungen, die sich aus seinen Handlungen ergeben, reagieren zu können.
+
+### Zerstörbare Wand
+
+Zerstörung von zerstörbaren Wänden soll nur durch den Ritter und von Pendeln möglich sein. Hierzu wird ein Gewicht schweren Typs benötigt. Der Zauberer darf nicht in der Lage sein, die Wand durch Levitation eines schweren Gewichtes zu zerstören.
 
 # Hazards
 
