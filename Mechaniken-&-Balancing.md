@@ -108,6 +108,14 @@ Die Tür ist geschlossen, wenn ihr dazugehöriger Trigger "false" sendet. Sie is
 
 Zerstörbare Türen haben keine Trigger die sie öffnen. Sie müssen zerstört werden, indem ein schweres Objekt mit genügend Momentum mit ihnen kollidiert.
 
+## Physikalische Rätsel
+
+### Wippe
+
+### Waage
+
+### Pendel
+
 ## Hazards
 
 ### Traps
