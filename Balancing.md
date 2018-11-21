@@ -47,11 +47,11 @@ Wichtig bei der Wippe und der Waage ist, dass sie ein gewisses Maß an Trägheit
 
 ## Lava
 
-Lava ist ein zentrales Feature des Spiels. Sie soll das gefährlichste Hindernis für den Spieler darstellen. Ein Schritt in Lava verursacht 2 Schaden am Spieler. Bei 5 Health stirbt der Spieler folglich bei der dritten Berührung mit Lava.
+Lava ist ein zentrales Feature des Spiels. Sie soll das gefährlichste Hindernis für den Spieler darstellen. Ein Schritt in Lava verursacht 2 Schaden.
 
 ## Flamethrower
 
-Die Flamethrower und ihre Projektile sollen den Rätseln eine zusätzliche Ebene verleihen. Die Bewegungsgeschwindigkeit der Feuerbälle soll schnell genug sein, dass man nicht vor ihnen davonlaufen kann, jedoch auch langsam genug, dass der Spieler Zeit hat zu reagieren, sollte ein Feuerball auf ihn zu fliegen. Die Kadenz der Flamethrower ist so zu wählen, dass der Spieler sich mit etwas Geschick zwischen den Feuerbällen hindurchbewegen kann. Er soll jedoch trotzdem dazu angehalten sein, sich den Weg freizuräumen (beispielsweise durch sein Schild des Ritters), statt es durch schieres Ausweichen zu versuchen. Feuerbälle kollidieren mit der Spielumgebung und interaktiven Objekten und werden daraufhin zerstört. Ein Treffer verursacht 1 Schaden am Spieler - halb so viel wie eine Berührung mit Lava.
+Die Flamethrower und ihre Projektile sollen den Rätseln eine zusätzliche Ebene verleihen. Die Bewegungsgeschwindigkeit der Feuerbälle soll schnell genug sein, dass man nicht vor ihnen davonlaufen kann, jedoch auch langsam genug, dass der Spieler Zeit hat zu reagieren, sollte ein Feuerball auf ihn zu fliegen. Die Kadenz der Flamethrower ist so zu wählen, dass der Spieler sich mit etwas Geschick zwischen den Feuerbällen hindurchbewegen kann. Er soll jedoch trotzdem dazu angehalten sein, sich den Weg freizuräumen (beispielsweise durch sein Schild des Ritters), statt es durch schieres Ausweichen zu versuchen. Feuerbälle kollidieren mit der Spielumgebung und interaktiven Objekten und werden daraufhin zerstört. Ein Treffer verursacht 1 Schaden - halb so viel wie eine Berührung mit Lava.
 
 ## Health Pickup
 
