@@ -8,7 +8,7 @@ Der Workflow für die Asseterstellung richtet sich nach folgenden Schritten:
 
 3. **Modelling & Texturing:** Nun wird das Asset modelliert und texturiert. Das fertige Modell wird der TD übergeben.
 
-4. **Animation, Sound, Polishing:** Falls nötig, wird das Asset nun animiert, mit Sound versehen oder anderweitig gepolished. Schritt 4 eines Assets findet erst statt, wenn Schritt 3 für alle Assets derselben Priorität erfüllt ist. Das animierte Asset wird nun der TD übergeben.
+4. **Animation, Sound, Polishing:** Falls nötig, wird das Asset nun animiert, mit Sound versehen oder anderweitig gepolished. Das fertige Asset wird nun der TD übergeben. _Schritt 4 eines Assets findet erst statt, wenn alle Schritte 3 aller Assets derselben Priorität erfüllt ist._
 
 # Menüs
 
