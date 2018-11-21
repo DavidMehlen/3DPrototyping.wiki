@@ -5,8 +5,8 @@
 **Health:** 5
 
 **"Game Over" bei:**
-* max. 3 Berührungen mit Lava und/oder
-* ca. 5 Berührungen mit Feuerbällen
+* max. 3 Berührungen mit Lava (2 Schaden) und/oder
+* ca. 4-6 Berührungen mit Feuerbällen (1 Schaden)
 
 ## Bewegung
 
