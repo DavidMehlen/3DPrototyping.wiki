@@ -2,7 +2,7 @@
 
 ## Stats
 
-Health: 5
+**Health:** 5
 
 **Game Over bei: **
 * max. 3 Berührungen mit Lava und/oder
