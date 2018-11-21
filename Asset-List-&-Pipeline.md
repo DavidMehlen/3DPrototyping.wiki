@@ -1,4 +1,4 @@
-# Pipeline/Workflow
+# Pipeline
 
 Der Workflow für die Asseterstellung richtet sich nach folgenden Schritten:
 
