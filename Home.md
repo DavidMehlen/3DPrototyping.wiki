@@ -44,12 +44,13 @@
 
 #### Creative Direction
 
-* [Leveldesign](https://github.com/ChibiTaneki/3DPrototyping/wiki/Leveldesign)
-* [Mechaniken](https://github.com/ChibiTaneki/3DPrototyping/wiki/Mechaniken)
+* Narration
+* [Contentdesign](https://github.com/ChibiTaneki/3DPrototyping/wiki/Leveldesign)
+* [Mechaniken & Balancing](https://github.com/ChibiTaneki/3DPrototyping/wiki/Mechaniken)
 
 #### Art Direction
 
-* [Styleguide](https://github.com/ChibiTaneki/3DPrototyping/wiki/Styleguide)
+* [Styleguide & Leveldesign](https://github.com/ChibiTaneki/3DPrototyping/wiki/Styleguide)
 * [Asset List](https://github.com/ChibiTaneki/3DPrototyping/wiki/Asset-List)
 
 #### Technical Direction
@@ -58,4 +59,4 @@
 
 # Reflexion
 
-![](https://media.giphy.com/media/xU9TT471DTGJq/giphy.gif)
+![](https://media.gi[phy.com/media/xU9TT471DTGJq/giphy.gif)
