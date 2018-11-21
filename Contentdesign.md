@@ -7,7 +7,7 @@ Das Level soll folgende Dramaturgie besitzen:
 * Der Spieler soll bei intuitivem "nach Rechts spielen" vereinzelt in einer Sackgasse landen, um ihn dazu zu bringen, seinen Blick zu öffnen, die gesamte Spielwelt wahrzunehmen und sie nach einem Ausweg durch die Sackgasse zu durchsuchen.
 * Das Level soll sich nicht wiederholen und möglichst wenige Redundanzen aufweisen. Es ist ein FPP, folglich soll gleich beim ersten Spielen das volle Potenzial sichtbar gemacht werden.
 * Kurz vor Ende des Levels soll ein besonders schweres Rätsel den Spieler am Vorankommen hindern, um das Erfolgserlebnis bei Komplettierung zu stärken.
-* **"Go at your own pace."** - Die Hazards sollen den Spieler so unter Druck setzen, dass er sich auf _sauberes_ Spielen konzentrieren muss, nicht auf schnelles. Er soll sich beim Spielen Zeit zum Nachdenken nehmen können.
+* **"Go at your own pace."** - Die Hazards sollen den Spieler zu sauberem, nicht zu schnellem Spiel drängen. Er soll sich beim Spielen Zeit zum Nachdenken nehmen können und müssen.
 
 # Map
 
