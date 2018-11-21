@@ -48,14 +48,17 @@ _"Manikins" ist ein physikbasiertes Jump'n'Run Spiel. Es handelt von drei hölze
 
 ## Secondary Mechanics (sortiert nach Wichtigkeit)
 
-1. Fähigkeiten
-2. Character wechseln
-3. Hazards
-4. Pickups (Health)
+1. **Character wechseln:** Durch die in der Story begründete geringe Anzahl an Bausteinen kann nur ein Manikin zeitgleich existieren. Der Spieler kann während des Spiels zwischen den einzelnen Manikins wechseln.
+
+2. **Fähigkeiten:** Jeder der Manikins hat ein einzigartiges Set an Fähigkeiten. 
+
+3. **Hazards:** Gefahren in der Spielwelt können dem Spieler Schaden zufügen. Sie müssen umgangen oder zerstört werden.
+
+4. **Pickups (Health):** Pickups können Schaden, den der Spieler erlitten hat, heilen.
 
 ## Progression
 
-* Rätseltypen
+* **Rätseltypen:** Um das Spiel zu gewinnen, muss der Spieler physikbasierte Rätsel lösen.
 
 ## Narrative
 
