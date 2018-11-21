@@ -1,5 +1,13 @@
 # Charakter
 
+## Stats
+
+Health: 5
+
+**Game Over bei: **
+* max. 3 Berührungen mit Lava und/oder
+* ca. 5 Berührungen mit Feuerbällen
+
 ## Bewegung
 
 Die Bewegungs- und Fallgeschwindigkeit soll schnell genug sein, dass der Spieler sich nicht durch die Bewegungsgeschwindigkeit eingeschränkt fühlt. Die Fallgeschwindigkeit soll so gewählt sein, dass ein Sprung von Absprung bis Landung etwa eine Sekunde Zeit beansprucht. "Floatyness", also das Gefühl, zu schwimmen, ist zu vermeiden.
