@@ -651,3 +651,11 @@ David Mehlen
 Marco Stano
 
 Eva Goodnight
+
+*Themen:*
+
+![Battleplan](https://user-images.githubusercontent.com/40355411/48894528-41441300-ee43-11e8-87b6-8080de2eb9fe.jpeg)
+
+*Was wurde erledigt:*
+
+*
