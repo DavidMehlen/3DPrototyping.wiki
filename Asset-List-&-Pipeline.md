@@ -100,4 +100,48 @@ In der Zauberanimation hält der Zauberer seine Hände nach oben.
 
 Der Heiltrank ist ein Pickup Item, welches den aktiven Spielercharakter heilt. Es sieht aus wie ein Heiltrank, angelehnt an RPGs. Bei Aufsammeln gibt ein roter Glitzernebel Feedback.
 
+## 3D-Umgebung
+
+Die 3D-Umgebung ist das Kinderzimmer. Objekte der 3D-Umgebung sind nicht rechtwinklig, haben jedoch eine Ebene Oberfläche, um ihren Plattformcharakter nicht zu stören.
+
+### Wand
+
+Die Wand ist, falls nicht von anderen Assets verdeckt, der Hintergrund des Spiels. Sie soll nicht vom Spielgeschehen ablenken und ist tapeziert.
+
+### Decke
+
+Die Decke des Zimmers hindert den Spieler daran, Abschnitte des Levels zu überspringen. Sie besteht aus Holz. Sie ist mit der Wand durch eine Holzleiste verbunden, um einen rechten Winkel zu vermeiden.
+
+### Nachttisch
+
+Der Nachttisch ist der Startpunkt des Spiels. Er ist aus Holz und hat 1-3 Schubladen.
+
+### Lampe
+
+Die Lampen befinden sich auf dem Nachttisch und dem Schreibtisch. Sie dienen als diegetische Plattform und als Lichtquelle.
+
+### Bett
+
+Das Bett ist eine tiefliegende, große Plattform. Es soll Klischees bedienen. Eine Möglichkeit wäre ein Rennwagen-Bett.
+
+### Bild
+
+Das Bild hängt über dem Bett und dient als Plattformursprung und zur Dekoration.
+
+### Fenster
+
+Plattformbestandteil des Fensters ist die Fensterbank. Durch das Fenster lässt sich die Skybox erblicken. Das Fenster besteht aus einem Rahmen und einem vierteilenden Fensterkreuz.
+
+### Bücherregal
+
+Das Bücherregal ist ein hoch liegender, dünner Tunnel. Er besteht aus einem oberen, einem unteren Brett und einer Hintergrundplatte aus Holz.
+
+### Schreibtisch
+
+Der Schreibtisch ist aus Holz. Er kann mit Gegenständen aus dem Zimmer dekoriert werden, jedoch muss die Spielebene frei bleiben.
+
+### Schrank
+
+Der Schrank ist ein großes, labyrinthartiges Möbelstück. Er besteht aus Holz und einer dunkleren Hintergrundplatte. Die Form ist unbedingt zu übernehmen, da das Leveldesign davon abhängig ist.
+
 ## Sounds
