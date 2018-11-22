@@ -43,13 +43,35 @@ Das Hauptmenü begrüßt den Spieler bei Starten des Spiels. Im Hintergrund soll
 
 ## Credits
 
+* **Models:**
+  * 2D-Hintergrund
+  * Text
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+
 Die Credits bestehen aus einer verschwommenen Version des Hauptmenü-Hintergunds, auf die der Credit Text gelegt wird.
 
 ## Game Over
 
+* **Models:**
+  * 2D-Hintergrund
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * Sad Fanfare
+
 Der Game Over Screen zeigt die zerstörten Spielercharaktere.
 
 ## Charakterwechsel-Effekt
+
+* **Models:**
+  * keine
+* **Effekte:**
+  * Wolkige Explosion
+* **Sounds:**
+  * "Puff!"
 
 Eine wolkige Explosion verdeckt die Charaktere im Moment des Charakterwechsels. Hierdurch wird der plötzliche Wechsel des Cahraktermodels retuschiert und die Immersion gewahrt.
 
