@@ -626,10 +626,12 @@ Eva Goodnight
 
 **Folgende Aufgabenstellungen haben wir erhalten:**
 
-![Battleplan](https://user-images.githubusercontent.com/40355411/48894528-41441300-ee43-11e8-87b6-8080de2eb9fe.jpeg)
-
 1. Verbesserung und Anpassung der Direktions
 2. Taskplanung überarbeiten (Priorisierung beachten)
+
+**Battleplan:**
+
+![Battleplan](https://user-images.githubusercontent.com/40355411/48894528-41441300-ee43-11e8-87b6-8080de2eb9fe.jpeg)
 
 *Was wurde erledigt:*
 
