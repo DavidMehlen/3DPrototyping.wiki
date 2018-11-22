@@ -170,59 +170,189 @@ Die 3D-Umgebung ist das Kinderzimmer. Objekte der 3D-Umgebung sind nicht rechtwi
 
 ### Wand
 
+* **Models:**
+  * Wand mit Tapete
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
+
 Die Wand ist, falls nicht von anderen Assets verdeckt, der Hintergrund des Spiels. Sie soll nicht vom Spielgeschehen ablenken und ist tapeziert.
 
 ### Decke
+
+* **Models:**
+  * Decke
+  * Holzleiste
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
 
 Die Decke des Zimmers hindert den Spieler daran, Abschnitte des Levels zu überspringen. Sie besteht aus Holz. Sie ist mit der Wand durch eine Holzleiste verbunden, um einen rechten Winkel zu vermeiden.
 
 ### Nachttisch
 
+* **Models:**
+  * Nachttisch
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
+
 Der Nachttisch ist der Startpunkt des Spiels. Er ist aus Holz und hat 1-3 Schubladen.
 
-### Lampe
+### Leuchte
 
-Die Lampen befinden sich auf dem Nachttisch und dem Schreibtisch. Sie dienen als diegetische Plattform und als Lichtquelle.
+* **Models:**
+  * Leuchte
+* **Effekte:**
+  * Lighting, gelb-orange
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
+
+Die Leuchten befinden sich auf dem Nachttisch und dem Schreibtisch. Sie dienen als diegetische Plattform und als Lichtquelle.
 
 ### Bett
+
+* **Models:**
+  * Bett
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
 
 Das Bett ist eine tiefliegende, große Plattform. Es soll Klischees bedienen. Eine Möglichkeit wäre ein Rennwagen-Bett.
 
 ### Bild
 
+* **Models:**
+  * Bild
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
+
 Das Bild hängt über dem Bett und dient als Plattformursprung und zur Dekoration.
 
 ### Fenster
+
+* **Models:**
+  * Fenster
+* **Effekte:**
+  * Lighting, blau
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
 
 Plattformbestandteil des Fensters ist die Fensterbank. Durch das Fenster lässt sich die Skybox erblicken. Das Fenster besteht aus einem Rahmen und einem vierteilenden Fensterkreuz.
 
 ### Bücherregal
 
+* **Models:**
+  * Bücherregal
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
+
 Das Bücherregal ist ein hoch liegender, dünner Tunnel. Er besteht aus einem oberen, einem unteren Brett und einer Hintergrundplatte aus Holz.
 
 ### Schreibtisch
+
+* **Models:**
+  * Schreibtisch
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
 
 Der Schreibtisch ist aus Holz. Er kann mit Gegenständen aus dem Zimmer dekoriert werden, jedoch muss die Spielebene frei bleiben.
 
 ### Schrank
 
+* **Models:**
+  * Schrank
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
+
 Der Schrank ist ein großes, labyrinthartiges Möbelstück. Er besteht aus Holz und einer dunkleren Hintergrundplatte. Die Form ist unbedingt zu übernehmen, da das Leveldesign davon abhängig ist.
 
 ## Plattformen
+
+
+* **Models:**
+  * Holzbaustein, in rot, blau, grün, gelb, türkis, lila, farblos (Holztextur)
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
 
 Die Plattformen sind farbige (lackierte Holzbauklötze) oder mit einer einfachen Holztextur versehene Quader. Sie dienen als interaktive Objekte und sind Hauptbetandteil der physikbasierten Rätsel.
 
 ## Holzperle an Schnur
 
+* **Models:**
+  * Holzperle mit Schnurknoten
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
+
 Die Holzperle an der Schnur dient als realistisches Verbindungsglied zwischen einem Holzbaustein und einer Verbindungsschnur. Es soll der Eindruck erweckt werden, die Schnur ginge durch den Holzbaustein hindurch und würde durch die Perle und einen Knoten an Ort und Stelle gehalten werden.
 
 ## Gewichte
+
+* **Models:**
+  * Alphabet-Holzwürfel in 3 Varianten
+  * Metallgewicht
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
 
 Es gibt 2 Arten von Gewichten, leicht und schwer. Das leichte Gewicht dient primär als Stufe und als Objekt, welches auf einer Druckplatte platziert wird, um sie auszulösen. Sie richten sich nach Alphabet-Holzwürfeln.
 
 Die schweren Gewichte haben die Zusatzfunktion, dass sie geworfen oder an Pendeln zerstörbare Legowände einreißen können. Sie sehen aus wie schwere, metallene Gewichte aus Cartoons.
 
 ## Türen
+
+* **Models:**
+  * Buch
+  * Legowand aus einzelnen Bausteinen in rot, gelb, grün und blau
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
 
 Es gibt 2 Arten von Türen, zerstörbare und jene, die durch einen Auslöser geöffnet werden. Zerstörbare Wände bestehen aus vielen, einzelnen Legosteinen aus Plastik.
 
