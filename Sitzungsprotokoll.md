@@ -597,6 +597,8 @@ Eva Goodnight
 
 Milestone 3 Pitch
 
+![Pitches](https://user-images.githubusercontent.com/40355411/48894711-b1529900-ee43-11e8-9f14-260595ddb0f1.jpeg)
+
 ## 21.11.2018
 
 *Anwesend:*
@@ -625,6 +627,8 @@ Eva Goodnight
    * Besprechung "Wie skripte ich meinen Milestone Pitch?"
 
 **Folgende Aufgabenstellungen haben wir erhalten:**
+
+![Auflistung](https://user-images.githubusercontent.com/40355411/48894713-b1529900-ee43-11e8-8289-141a15abbb29.jpeg)
 
 1. Verbesserung und Anpassung der Direktions
 2. Taskplanung überarbeiten (Priorisierung beachten)
