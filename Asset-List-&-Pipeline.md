@@ -376,6 +376,19 @@ Druckplatten werden dadurch ausgelöst, dass ein Gewicht beliebiger Form auf ihn
 
 Buttons sind ähnlich wie Druckplatten, jedoch hängen diese vertikal an der Wand. Sie werden durch Beschuss ausgelöst. Ihre Farbe ist Grün, dass sie intuitiv mit dem Räuber in Verbindung gebracht werden.
 
+## Spikes
+
+* **Models:**
+  * Bleistift-Spikes
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * "Stab"
+* **Animationen:**
+  * keine
+
+Spikes sind gefährliche Objekte, die der Spieler nicht berühren darf. Fällt er in Spikes, nimmt er Schaden. Spikes können auch an Wänden platziert werden. Sie sehen aus wie Bleistiftspitzen oder andere, scharfe Gegenstände, vor denen sich Kinder fernhalten sollten.
+
 ## Flammenwerfer
 
 * **Models:**
