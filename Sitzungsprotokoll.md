@@ -493,15 +493,15 @@ Eva Goodnight
 
 * Dritter Betreuter Kontakt.
 
-* Projektmanament/ Balancing
-* Vision, Maßnahmen / Ziele
-* Milestone-Planung, Taskplanung, Priorisierung
-* Präsentationsziele / Pitch
-* Risikomanagement
-* Kreativ-Direktion (Mechaniken, Diagramme, Content-Planung)
-* Art-Direktion (Stilfindung/ -Definition, Content-Planung)
-* Techn.-Direktion (Restriktionen)
-* Prototypenerstellung, Testing, Testkriterien
+   * Projektmanament/ Balancing
+   * Vision, Maßnahmen / Ziele
+   * Milestone-Planung, Taskplanung, Priorisierung
+   * Präsentationsziele / Pitch
+   * Risikomanagement
+   * Kreativ-Direktion (Mechaniken, Diagramme, Content-Planung)
+   * Art-Direktion (Stilfindung/ -Definition, Content-Planung)
+   * Techn.-Direktion (Restriktionen)
+   * Prototypenerstellung, Testing, Testkriterien
 
 **Folgende Aufgabenstellungen haben wir erhalten:**
 
@@ -582,3 +582,66 @@ Eva Goodnight
 * Pitchskript geschrieben
 * Milestone 3 Rest des "must" vollständig abgearbeitet
 * Prototyp (Level Design) für MS 3-Pitch aufgebaut 
+
+## 20.11.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Themen:*
+
+Milestone 3 Pitch
+
+## 21.11.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Themen:*
+
+* Vierter Betreuter Kontakt.
+
+   * Besprechung der Art-, Kreativ- und Techn.-Direktion
+   * Besprechung der verschiedenen Sichten auf ein Spiel
+      * Globale Sicht (Bestandteile)
+      * Spielersicht (Customer Journey, User Story)
+      * Mechaniken (Kleinteilig)
+      * Featuresicht
+      * Aufgabenbereiche (Taskliste)
+   * Besprechung der Milestone - Begrifflichkeiten (anhand des Beispiels Tetris)
+     * Feature Complete (Bausteine existieren min. 2 Stück)
+     * Function Complete (Bausteine drehen L/R, Fall ,Fastfall)
+     * Content Complete (6 Bausteine (GD), 6 Farben (Art), Sound (SD), Drehverhalten (PRG)
+   * Besprechung "Wie skripte ich meinen Milestone Pitch?"
+
+**Folgende Aufgabenstellungen haben wir erhalten:**
+
+
+
+1. Verbesserung und Anpassung der Direktions
+2. Taskplanung überarbeiten (Priorisierung beachten)
+
+*Was wurde erledigt:*
+
+* Kreativ-Direktion : Balancing, Narration, Worldguide, Leveldesign überarbeitet
+* Art-Direktion: Styleguide - Größenskallierungen, Sound; Pipeline für Assets definiert
+
+## 22.11.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
