@@ -28,7 +28,7 @@ Maximal 1000 Polygone pro Asset. Charaktermodels bis zu 5000 Polygonen.
   * Hover
   * Click
 * **Animationen:**
-  * keine
+  * -
 
 Hiermit ist die Grafik, das Aussehen der Buttons in jedem Menü gemeint. Der textuelle Inhalt wird in Unity eingefügt. Sein Aussehen soll sich an Buchstaben-Holzwürfeln orientieren.
 
@@ -37,11 +37,11 @@ Hiermit ist die Grafik, das Aussehen der Buttons in jedem Menü gemeint. Der tex
 * **Models:**
   * 2D-Hintergrund
 * **Effekte:**
-  * keine
+  * -
 * **Sounds:**
   * Theme-Song
 * **Animationen:**
-  * keine
+  * -
 
 Das Hauptmenü begrüßt den Spieler bei Starten des Spiels. Im Hintergrund soll das Level sichtbar sein, jedoch aus einem anderen Blickwinkel als im Spiel selbst. Ein Rendering der Spielwelt bietet sich hier an. Es besteht aus dem Game Logo und 4 Buttons.
 
@@ -51,11 +51,11 @@ Das Hauptmenü begrüßt den Spieler bei Starten des Spiels. Im Hintergrund soll
   * 2D-Hintergrund
   * Text
 * **Effekte:**
-  * keine
+  * -
 * **Sounds:**
-  * keine
+  * -
 * **Animationen:**
-  * keine
+  * -
 
 Die Credits bestehen aus einer verschwommenen Version des Hauptmenü-Hintergunds, auf die der Credit Text gelegt wird.
 
@@ -64,24 +64,24 @@ Die Credits bestehen aus einer verschwommenen Version des Hauptmenü-Hintergunds
 * **Models:**
   * 2D-Hintergrund
 * **Effekte:**
-  * keine
+  * -
 * **Sounds:**
   * Sad Fanfare
 * **Animationen:**
-  * keine
+  * -
 
 Der Game Over Screen zeigt die zerstörten Spielercharaktere.
 
 ## Charakterwechsel-Effekt
 
 * **Models:**
-  * keine
+  * -
 * **Effekte:**
   * Wolkige Explosion
 * **Sounds:**
   * "Puff!"
 * **Animationen:**
-  * keine
+  * -
 
 Eine wolkige Explosion verdeckt die Charaktere im Moment des Charakterwechsels. Hierdurch wird der plötzliche Wechsel des Cahraktermodels retuschiert und die Immersion gewahrt.
 
@@ -93,9 +93,9 @@ Eine wolkige Explosion verdeckt die Charaktere im Moment des Charakterwechsels. 
   * Slingshot-Projektil
   * Grappling Hook
 * **Effekte:**
-  * keine
+  * -
 * **Sounds:**
-  * keine
+  * -
 * **Animationen:**
   * Laufen
   * Springen
@@ -131,16 +131,21 @@ Mit seinem Schild kann der Ritter Feuerbälle blocken. Es hat dieselben Grundfar
 
 ## Zauberer
 
+* **Models:**
+  * Charakter
+  * Box
+* **Effekte:**
+  * Levitation
+  * Conjuration
+* **Sounds:**
+  * Levitation
+  * Conjuration
+* **Animationen:**
+  * Cast
+
 Der Körper des Zauberers besteht aus der Grundform "abgeschnittener Konus". Seine Detailfarbe ist ein sattes Blau. Er trägt einen großen, blauen Zauberhut.
 
-### Box
-
 Der Zauberer kann eine Box beschwören. Diese Box dient als interaktives Objekt und kann bewegt, getragen und levitiert werden.
-
-### Zaubereieffekte
-
-* Box beschwören
-* Levitation
 
 Die Zauber des Zauberers sind in Form von hellblauen, glitzernden Wolken sichtbar. Die Beschwörung der Box verursacht eine kleine Explosion dessen, ein Puffen. Levitation verursacht einen gleichmäßigen Nebel um das Objekt und hinterlässt eine glitzernde Spur.
 
