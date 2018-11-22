@@ -12,365 +12,92 @@ Der Workflow für die Asseterstellung richtet sich nach folgenden Schritten:
 
 4. **Animation, Sound, Polishing:** Falls nötig, wird das Asset nun animiert, mit Sound versehen oder anderweitig gepolished. Das fertige Asset wird nun der TD übergeben. _Schritt 4 eines Assets findet erst statt, wenn alle Schritte 1-3 aller Assets derselben Priorität erfüllt wurden._
 
-# Menüs
+# Polygon-Count
+
+Maximal 1000 Polygone pro Asset. Charaktermodels bis zu 5000 Polygonen.
+
+# Asset List
 
 ## Menu Button
 
-#### Art
+Hiermit ist die Grafik, das Aussehen der Buttons in jedem Menü gemeint. Der textuelle Inhalt wird in Unity eingefügt. Sein Aussehen soll sich an Buchstaben-Holzwürfeln orientieren.
 
-* Buttongrafik
+## Hauptmenü-Background
 
-#### Sound
+Das Hauptmenü begrüßt den Spieler bei Starten des Spiels. Im Hintergrund soll das Level sichtbar sein, jedoch aus einem anderen Blickwinkel als im Spiel selbst. Ein Rendering der Spielwelt bietet sich hier an. Es besteht aus dem Game Logo und 4 Buttons.
 
-* Buttonsound Hover
-* Buttonsound Click
+## Credits-Background
 
-## Hauptmenü
+Die Credits bestehen aus einer verschwommenen Version des Hauptmenü-Hintergunds, auf die der Credit Text gelegt wird.
 
-#### Art
+## Game Over
 
-* Game Logo
-* Background
+Der Game Over Screen zeigt die zerstörten Spielercharaktere.
 
-#### Sound
+## Charakterwechsel-Effekt
 
-* Musik (Theme Song)
-
-## Victory Screen
-
-#### Art
-
-* Background
-
-#### Sound
-
-* Sound (Victory Fanfare)
-
-## Game Over Screen
-
-#### Art
-
-* Background
-
-#### Sound
-
-* Sound (Sad Fanfare)
-
-## Credits
-
-#### Art
-
-* Credit Text
-* Background
-
-## Pause
-
-#### Art
-
-* Overlay Icon
-
-# User Interface
-
-#### Art
-
-* Character Portraits
-* Background
-* Highlight Effect
-* Health Bars
-
-# Character
-
-## Allgemein
-
-### Run
-
-#### Art
-
-* Idle Animation
-* Run Animation
-
-#### Sound
-
-* Run Sound
-
-### Jump
-
-#### Art
-
-* Jump Animation
-* Fall Animation
-
-#### Sound
-
-* Jump Sound
-
-### Ledge Grab
-
-#### Art
-
-* Ledge Grab Animation
-
-#### Sound
-
-* Ledge Grab Sound
-
-### Charakterwechsel
-
-#### Art
-
-* Charakterwechsel Effekt
-
-#### Sound
-
-* Charakterwechsel Sound
-
-## Ritter
-
-### Allgemein
-
-#### Art
-
-* Model Ritter
-
-### Schildblock
-
-#### Art
-
-* Model Schild
-* Animation Shield Up
-* Animation Shield Down
-* Animation Blocking Idle
-* Animation Blocking Move
-* Blocken Effekt
-
-#### Sound
-
-* Blocking Sound
-
-### Objekte tragen
-
-#### Art
-
-* Pickup Animation
-* Drop Animation
-* Animation Carry Idle
-* Animation Carry Move
-
-#### Sound
-
-* Pickup Sound
-* Drop Sound
+Eine wolkige Explosion verdeckt die Charaktere im Moment des Charakterwechsels. Hierdurch wird der plötzliche Wechsel des Cahraktermodels retuschiert und die Immersion gewahrt.
 
 ## Räuber
 
-### Allgemein
-
-#### Art
-
-* Model Räuber
-
-### Grapple Hook
-
-#### Art
-
-* Animation Hängen
-* Animation Schuss
-* Animation Schwingen
-* Animation Blocking Idle
-* Animation Blocking Move
-* Seil Model
-* Hook Model
-
-#### Sound
-
-* Seilzurren Sound
-* Shoot Sound
-* Impact Sound
-* Ascent/Descent Sound
+Der Körper des Räubers besteht aus der Grundform "Zylinder". Seine Detailfarbe ist ein sattes Grün. Er soll eine stark abstrahierte Form von Robin Hood darstellen. Er besteht, wie alle Charaktere, nur aus Grundformen. Nichtfarbige Elemente zeigen eine einfache, helle Holztextur.
 
 ### Slingshot
 
-#### Art
+Die Slingshot ist die primäre Waffe des Räubers. Sie verschießt kleine Bauklötze.
 
-* Slingshot Effekt
-* Slingshot Model
-* Projektil Model
-* Animation Shoot
-* Animation Draw
+### Grappling Hook
 
-#### Sound
+Der Grappling Hook ermöglicht dem Räuber, für andere unerreichbare Plätze zu erreichen. Er kann sich damit wie Spiderman über Schluchten schwingen oder an Wänden hinaufklettern. Er besteht aus einer Schnur und einem Haken.
 
-* Shoot Sounds
-* Draw Sound
+### Animationen
+
+* Laufen
+* Springen
+* Schießen
+
+Die Lauf- und Sprunganimation soll an Rayman erinnern und bedient sich der Absenz von Gliedmaßen.
+
+In der Schussanimation zieht der Räuber seine Schleuder, zieht und lässt los.
+
+## Ritter
+
+Der Körper des Ritters besteht aus der Grundform "Kugel". Seine Detailfarbe ist ein sattes Rot. Das Cahraktermodel hat nur eine Hand, da die zweite Hand Teil des Schildes ist. Er trägt einen roten Helm.
+
+### Schild
+
+Mit seinem Schild kann der Ritter Feuerbälle blocken. Es hat dieselben Grundfarben wie der Ritter. Das Schild und die Hand, die es trägt, teilen sich ein Modell.
+
+### Animationen
+
+* Laufen (siehe Räuber)
+* Springen (siehe Räuber)
 
 ## Zauberer
 
-### Allgemein
+Der Körper des Zauberers besteht aus der Grundform "abgeschnittener Konus". Seine Detailfarbe ist ein sattes Blau. Er trägt einen großen, blauen Zauberhut.
 
-#### Art
+### Box
 
-* Model Zauberer
+Der Zauberer kann eine Box beschwören. Diese Box dient als interaktives Objekt und kann bewegt, getragen und levitiert werden.
 
-### Levitation
+### Zaubereieffekte
 
-#### Art
+* Box beschwören
+* Levitation
 
-* Levitate Animation
-* Levitate Effekt
+Die Zauber des Zauberers sind in Form von hellblauen, glitzernden Wolken sichtbar. Die Beschwörung der Box verursacht eine kleine Explosion dessen, ein Puffen. Levitation verursacht einen gleichmäßigen Nebel um das Objekt und hinterlässt eine glitzernde Spur.
 
-#### Sound
+### Animationen
 
-* Levitate Sound
+* Laufen (siehe Räuber)
+* Springen (siehe Räuber)
+* Zaubern
 
-### Conjuration
+In der Zauberanimation hält der Zauberer seine Hände nach oben.
 
-#### Art
+## Heiltrank
 
-* Box Model
-* Plank Model
-* Platform Model
-* Spawn Effect
-* Destroy Effect
-* Draw Shape Effect
+Der Heiltrank ist ein Pickup Item, welches den aktiven Spielercharakter heilt. Es sieht aus wie ein Heiltrank, angelehnt an RPGs. Bei Aufsammeln gibt ein roter Glitzernebel Feedback.
 
-#### Sound
-
-* Spawn Sound
-* Destroy Sound
-* Draw Shape Sound
-
-# Items
-
-## Checkpoint
-
-#### Art
-
-* Checkpoint Model
-* Checkpoint Effect
-
-#### Sound
-
-* Checkpoint Sound
-
-## Health
-
-#### Art
-
-* Health Model
-* Pickup Effect
-
-#### Sound
-
-* Pickup Sound
-
-# Environment
-
-## 3D-Umgebung
-
-#### Art
-
-* Boden Model
-* Wand Model
-* Decke Model
-* Nachttisch Model
-* Lampe Model
-* Bett Model
-* Bild Model
-* Fenster Model
-* Regal Model
-* Schreibtisch Model
-* Schrank Model
-* Spielzeugecke noch offen
-
-## Skybox
-
-#### Art
-
-* Skybox Grafik
-
-# Game World
-
-## Objects
-
-### Kugelförmiger Schlüssel
-
-#### Art
-
-* Schlüssel Model
-
-### Schnur
-
-#### Art
-
-* Schnur Model
-
-### Gewicht
-
-#### Art
-
-* Gewicht Model
-* Gewicht leicht Texture
-* Gewicht schwer Texture
-
-### Plattformen
-
-#### Art
-
-* Platform an Drehgelenk
-* Platform an Schnur
-* Platform stationary
-
-### Trigger
-
-#### Art
-
-* Button Model
-* Keyhole Model
-* Level Model
-* Switch Model
-* Door Model
-* Trigger Door Texture
-* Destructible Door Texture
-* Door Open Animation
-
-#### Sound
-
-* Trigger Sound
-* Door Open Sound
-
-## Hazards
-
-### Traps
-
-#### Art
-
-* Spike Model
-* Spike Damage Effect
-* Flamethrower Model
-* Flamethrower Projectile Model
-* Flamethrower Projectile Explosion Effect
-* Spikeball Model
-
-#### Sound
-
-* Spike Damage Sound
-* Flamethrower Shoot Sound
-* Flamethrower Projectile Flying Sound
-* Flamethrower Projectile Explosion Sound
-
-### Environmental
-
-#### Art
-
-* Lava Model
-* Lava Animation
-* Lava Burn Effect
-* Fumes Model
-* Fumes Animation
-
-#### Sound
-
-* Lava Sound Idle
-* Lava Sound Burn
-* Fumes Sound
-* Fumes Effect
+## Sounds
