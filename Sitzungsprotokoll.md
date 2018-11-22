@@ -658,4 +658,6 @@ Eva Goodnight
 
 *Was wurde erledigt:*
 
-*
+* Zeitschätzung überarbeitet
+* Priorisierung überarbeitet
+* Trello überarbeitet
