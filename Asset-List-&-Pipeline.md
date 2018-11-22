@@ -27,6 +27,8 @@ Maximal 1000 Polygone pro Asset. Charaktermodels bis zu 5000 Polygonen.
 * **Sounds:**
   * Hover
   * Click
+* **Animationen:**
+  * keine
 
 Hiermit ist die Grafik, das Aussehen der Buttons in jedem Menü gemeint. Der textuelle Inhalt wird in Unity eingefügt. Sein Aussehen soll sich an Buchstaben-Holzwürfeln orientieren.
 
@@ -38,6 +40,8 @@ Hiermit ist die Grafik, das Aussehen der Buttons in jedem Menü gemeint. Der tex
   * keine
 * **Sounds:**
   * Theme-Song
+* **Animationen:**
+  * keine
 
 Das Hauptmenü begrüßt den Spieler bei Starten des Spiels. Im Hintergrund soll das Level sichtbar sein, jedoch aus einem anderen Blickwinkel als im Spiel selbst. Ein Rendering der Spielwelt bietet sich hier an. Es besteht aus dem Game Logo und 4 Buttons.
 
@@ -50,6 +54,8 @@ Das Hauptmenü begrüßt den Spieler bei Starten des Spiels. Im Hintergrund soll
   * keine
 * **Sounds:**
   * keine
+* **Animationen:**
+  * keine
 
 Die Credits bestehen aus einer verschwommenen Version des Hauptmenü-Hintergunds, auf die der Credit Text gelegt wird.
 
@@ -61,6 +67,8 @@ Die Credits bestehen aus einer verschwommenen Version des Hauptmenü-Hintergunds
   * keine
 * **Sounds:**
   * Sad Fanfare
+* **Animationen:**
+  * keine
 
 Der Game Over Screen zeigt die zerstörten Spielercharaktere.
 
@@ -72,26 +80,32 @@ Der Game Over Screen zeigt die zerstörten Spielercharaktere.
   * Wolkige Explosion
 * **Sounds:**
   * "Puff!"
+* **Animationen:**
+  * keine
 
 Eine wolkige Explosion verdeckt die Charaktere im Moment des Charakterwechsels. Hierdurch wird der plötzliche Wechsel des Cahraktermodels retuschiert und die Immersion gewahrt.
 
 ## Räuber
 
-Der Körper des Räubers besteht aus der Grundform "Zylinder". Seine Detailfarbe ist ein sattes Grün. Er soll eine stark abstrahierte Form von Robin Hood darstellen. Er besteht, wie alle Charaktere, nur aus Grundformen. Nichtfarbige Elemente zeigen eine einfache, helle Holztextur.
+* **Models:**
+  * Charakter
+  * Slingshot
+  * Slingshot-Projektil
+  * Grappling Hook
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * Laufen
+  * Springen
+  * Schießen
 
-### Slingshot
+Der Körper des Räubers besteht aus der Grundform "Zylinder". Seine Detailfarbe ist ein sattes Grün. Er soll eine stark abstrahierte Form von Robin Hood darstellen. Er besteht, wie alle Charaktere, nur aus Grundformen. Nichtfarbige Elemente zeigen eine einfache, helle Holztextur.
 
 Die Slingshot ist die primäre Waffe des Räubers. Sie verschießt kleine Bauklötze.
 
-### Grappling Hook
-
 Der Grappling Hook ermöglicht dem Räuber, für andere unerreichbare Plätze zu erreichen. Er kann sich damit wie Spiderman über Schluchten schwingen oder an Wänden hinaufklettern. Er besteht aus einer Schnur und einem Haken.
-
-### Animationen
-
-* Laufen
-* Springen
-* Schießen
 
 Die Lauf- und Sprunganimation soll an Rayman erinnern und bedient sich der Absenz von Gliedmaßen.
 
@@ -99,16 +113,21 @@ In der Schussanimation zieht der Räuber seine Schleuder, zieht und lässt los.
 
 ## Ritter
 
+* **Models:**
+  * Charakter
+  * Schild
+* **Effekte:**
+  * Block
+* **Sounds:**
+  * Block
+* **Animationen:**
+  * Laufen
+  * Springen
+  * Tragen
+
 Der Körper des Ritters besteht aus der Grundform "Kugel". Seine Detailfarbe ist ein sattes Rot. Das Cahraktermodel hat nur eine Hand, da die zweite Hand Teil des Schildes ist. Er trägt einen roten Helm.
 
-### Schild
-
 Mit seinem Schild kann der Ritter Feuerbälle blocken. Es hat dieselben Grundfarben wie der Ritter. Das Schild und die Hand, die es trägt, teilen sich ein Modell.
-
-### Animationen
-
-* Laufen (siehe Räuber)
-* Springen (siehe Räuber)
 
 ## Zauberer
 
