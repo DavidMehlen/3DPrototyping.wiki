@@ -164,6 +164,138 @@ In der Zauberanimation hält der Zauberer seine Hände nach oben.
 
 Der Heiltrank ist ein Pickup Item, welches den aktiven Spielercharakter heilt. Es sieht aus wie ein Heiltrank, angelehnt an RPGs. Bei Aufsammeln gibt ein roter Glitzernebel samt passendem Sound Feedback.
 
+## Plattformen
+
+* **Models:**
+  * Holzbaustein, in rot, blau, grün, gelb, türkis, lila, farblos (Holztextur)
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
+
+Die Plattformen sind farbige (lackierte Holzbauklötze) oder mit einer einfachen Holztextur versehene Quader. Sie dienen als interaktive Objekte und sind Hauptbetandteil der physikbasierten Rätsel.
+
+## Holzperle an Schnur
+
+* **Models:**
+  * Holzperle mit Schnurknoten
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
+
+Die Holzperle an der Schnur dient als realistisches Verbindungsglied zwischen einem Holzbaustein und einer Verbindungsschnur. Es soll der Eindruck erweckt werden, die Schnur ginge durch den Holzbaustein hindurch und würde durch die Perle und einen Knoten an Ort und Stelle gehalten werden.
+
+## Gewichte
+
+* **Models:**
+  * Alphabet-Holzwürfel in 3 Varianten
+  * Metallgewicht
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
+
+Es gibt 2 Arten von Gewichten, leicht und schwer. Das leichte Gewicht dient primär als Stufe und als Objekt, welches auf einer Druckplatte platziert wird, um sie auszulösen. Sie richten sich nach Alphabet-Holzwürfeln.
+
+Die schweren Gewichte haben die Zusatzfunktion, dass sie geworfen oder an Pendeln zerstörbare Legowände einreißen können. Sie sehen aus wie schwere, metallene Gewichte aus Cartoons.
+
+## Türen
+
+* **Models:**
+  * Buch
+  * Legowand aus einzelnen Bausteinen in rot, gelb, grün und blau
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
+
+Es gibt 2 Arten von Türen, zerstörbare und jene, die durch einen Auslöser geöffnet werden. Zerstörbare Wände bestehen aus vielen, einzelnen Legosteinen aus Plastik.
+
+Ausgelöste Türen werden durch Bücher dargestellt.
+
+## Auslöser
+
+* **Models:**
+  * Druckplatte, rot
+  * Button, grün
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * "Click!"
+* **Animationen:**
+  * keine
+
+Es gibt 2 Arten von Auslösern: Druckplatten und Buttons. Beide Auslöser dienen dazu, ihre zugehörige Tür zu öffnen.
+
+Druckplatten werden dadurch ausgelöst, dass ein Gewicht beliebiger Form auf ihnen platziert wird. Sie liegen auf dem Boden auf.
+
+Buttons sind ähnlich wie Druckplatten, jedoch hängen diese vertikal an der Wand. Sie werden durch Beschuss ausgelöst. Ihre Farbe ist Grün, dass sie intuitiv mit dem Räuber in Verbindung gebracht werden.
+
+## Spikes
+
+* **Models:**
+  * Bleistift-Spikes
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * "Stab"
+* **Animationen:**
+  * keine
+
+Spikes sind gefährliche Objekte, die der Spieler nicht berühren darf. Fällt er in Spikes, nimmt er Schaden. Spikes können auch an Wänden platziert werden. Sie sehen aus wie Bleistiftspitzen oder andere, scharfe Gegenstände, vor denen sich Kinder fernhalten sollten.
+
+## Flammenwerfer
+
+* **Models:**
+  * Flammenwerferrohr
+  * Feuerball
+* **Effekte:**
+  * Feuerballexplosion
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
+
+Der Flammenwerfer spuckt in regelmäßigen Abständen einen Feuerball in eine Richtung. Dieser Feuerball verursacht schaden und kann geblockt werden. Er kollidiert mit der Umgebung, dem Spieler oder seinem Schild und wird dadurch zerstört.
+
+Der Feuerball explodiert bei Zerstörung in einer feurigen Explosion.
+
+## Lava
+
+* **Models:**
+  * Lava
+* **Effekte:**
+  * Lighting, rot-orange
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * Flüssigkeitsverhalten
+
+Die Lava ist die omnipräsente Gefahr des Spiels. Sie soll extrem auffällig sein und in einem hellen rot-orange aufleuchten.
+
+## User Interface
+
+* **Models:**
+  * 2D-Charakterportraits, Ritter, Räuber, Zauberer
+  * 2D-Rahmen für Gesundheitsbalken
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
+
+Das User Interface besteht aus 3 Cahrakterportraits und grünen Gesundheitsbalken. Der aktive Charakter wird gehighlightet, tote Charaktere werden ausgegraut.
+
 ## 3D-Umgebung
 
 Die 3D-Umgebung ist das Kinderzimmer. Objekte der 3D-Umgebung sind nicht rechtwinklig, haben jedoch eine Ebene Oberfläche, um ihren Plattformcharakter nicht zu stören.
@@ -298,136 +430,3 @@ Der Schreibtisch ist aus Holz. Er kann mit Gegenständen aus dem Zimmer dekorier
   * keine
 
 Der Schrank ist ein großes, labyrinthartiges Möbelstück. Er besteht aus Holz und einer dunkleren Hintergrundplatte. Die Form ist unbedingt zu übernehmen, da das Leveldesign davon abhängig ist.
-
-## Plattformen
-
-
-* **Models:**
-  * Holzbaustein, in rot, blau, grün, gelb, türkis, lila, farblos (Holztextur)
-* **Effekte:**
-  * keine
-* **Sounds:**
-  * keine
-* **Animationen:**
-  * keine
-
-Die Plattformen sind farbige (lackierte Holzbauklötze) oder mit einer einfachen Holztextur versehene Quader. Sie dienen als interaktive Objekte und sind Hauptbetandteil der physikbasierten Rätsel.
-
-## Holzperle an Schnur
-
-* **Models:**
-  * Holzperle mit Schnurknoten
-* **Effekte:**
-  * keine
-* **Sounds:**
-  * keine
-* **Animationen:**
-  * keine
-
-Die Holzperle an der Schnur dient als realistisches Verbindungsglied zwischen einem Holzbaustein und einer Verbindungsschnur. Es soll der Eindruck erweckt werden, die Schnur ginge durch den Holzbaustein hindurch und würde durch die Perle und einen Knoten an Ort und Stelle gehalten werden.
-
-## Gewichte
-
-* **Models:**
-  * Alphabet-Holzwürfel in 3 Varianten
-  * Metallgewicht
-* **Effekte:**
-  * keine
-* **Sounds:**
-  * keine
-* **Animationen:**
-  * keine
-
-Es gibt 2 Arten von Gewichten, leicht und schwer. Das leichte Gewicht dient primär als Stufe und als Objekt, welches auf einer Druckplatte platziert wird, um sie auszulösen. Sie richten sich nach Alphabet-Holzwürfeln.
-
-Die schweren Gewichte haben die Zusatzfunktion, dass sie geworfen oder an Pendeln zerstörbare Legowände einreißen können. Sie sehen aus wie schwere, metallene Gewichte aus Cartoons.
-
-## Türen
-
-* **Models:**
-  * Buch
-  * Legowand aus einzelnen Bausteinen in rot, gelb, grün und blau
-* **Effekte:**
-  * keine
-* **Sounds:**
-  * keine
-* **Animationen:**
-  * keine
-
-Es gibt 2 Arten von Türen, zerstörbare und jene, die durch einen Auslöser geöffnet werden. Zerstörbare Wände bestehen aus vielen, einzelnen Legosteinen aus Plastik.
-
-Ausgelöste Türen werden durch Bücher dargestellt.
-
-## Auslöser
-
-* **Models:**
-  * Druckplatte, rot
-  * Button, grün
-* **Effekte:**
-  * keine
-* **Sounds:**
-  * "Click!"
-* **Animationen:**
-  * keine
-
-Es gibt 2 Arten von Auslösern: Druckplatten und Buttons. Beide Auslöser dienen dazu, ihre zugehörige Tür zu öffnen.
-
-Druckplatten werden dadurch ausgelöst, dass ein Gewicht beliebiger Form auf ihnen platziert wird. Sie liegen auf dem Boden auf.
-
-Buttons sind ähnlich wie Druckplatten, jedoch hängen diese vertikal an der Wand. Sie werden durch Beschuss ausgelöst. Ihre Farbe ist Grün, dass sie intuitiv mit dem Räuber in Verbindung gebracht werden.
-
-## Spikes
-
-* **Models:**
-  * Bleistift-Spikes
-* **Effekte:**
-  * keine
-* **Sounds:**
-  * "Stab"
-* **Animationen:**
-  * keine
-
-Spikes sind gefährliche Objekte, die der Spieler nicht berühren darf. Fällt er in Spikes, nimmt er Schaden. Spikes können auch an Wänden platziert werden. Sie sehen aus wie Bleistiftspitzen oder andere, scharfe Gegenstände, vor denen sich Kinder fernhalten sollten.
-
-## Flammenwerfer
-
-* **Models:**
-  * Flammenwerferrohr
-  * Feuerball
-* **Effekte:**
-  * Feuerballexplosion
-* **Sounds:**
-  * keine
-* **Animationen:**
-  * keine
-
-Der Flammenwerfer spuckt in regelmäßigen Abständen einen Feuerball in eine Richtung. Dieser Feuerball verursacht schaden und kann geblockt werden. Er kollidiert mit der Umgebung, dem Spieler oder seinem Schild und wird dadurch zerstört.
-
-Der Feuerball explodiert bei Zerstörung in einer feurigen Explosion.
-
-## Lava
-
-* **Models:**
-  * Lava
-* **Effekte:**
-  * Lighting, rot-orange
-* **Sounds:**
-  * keine
-* **Animationen:**
-  * Flüssigkeitsverhalten
-
-Die Lava ist die omnipräsente Gefahr des Spiels. Sie soll extrem auffällig sein und in einem hellen rot-orange aufleuchten.
-
-## User Interface
-
-* **Models:**
-  * 2D-Charakterportraits, Ritter, Räuber, Zauberer
-  * 2D-Rahmen für Gesundheitsbalken
-* **Effekte:**
-  * keine
-* **Sounds:**
-  * keine
-* **Animationen:**
-  * keine
-
-Das User Interface besteht aus 3 Cahrakterportraits und grünen Gesundheitsbalken. Der aktive Charakter wird gehighlightet, tote Charaktere werden ausgegraut.
