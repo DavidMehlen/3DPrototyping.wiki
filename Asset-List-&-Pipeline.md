@@ -190,6 +190,19 @@ Die Plattformen sind farbige (lackierte Holzbauklötze) oder mit einer einfachen
 
 Die Holzperle an der Schnur dient als realistisches Verbindungsglied zwischen einem Holzbaustein und einer Verbindungsschnur. Es soll der Eindruck erweckt werden, die Schnur ginge durch den Holzbaustein hindurch und würde durch die Perle und einen Knoten an Ort und Stelle gehalten werden.
 
+## Schnur
+
+* **Models:**
+  * Schnur
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
+
+Die Schnur ist Teil des Pendelrätsels und verbindet eine Plattform mit einem schweren Gewicht.
+
 ## Gewichte
 
 * **Models:**
