@@ -117,9 +117,9 @@ In der Schussanimation zieht der Räuber seine Schleuder, zieht und lässt los.
   * Charakter
   * Schild
 * **Effekte:**
-  * Block
+  * keine
 * **Sounds:**
-  * Block
+  * Block (Feuerballexplosion)
 * **Animationen:**
   * Laufen
   * Springen
@@ -360,6 +360,16 @@ Ausgelöste Türen werden durch Bücher dargestellt.
 
 ## Auslöser
 
+* **Models:**
+  * Druckplatte, rot
+  * Button, grün
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * "Click!"
+* **Animationen:**
+  * keine
+
 Es gibt 2 Arten von Auslösern: Druckplatten und Buttons. Beide Auslöser dienen dazu, ihre zugehörige Tür zu öffnen.
 
 Druckplatten werden dadurch ausgelöst, dass ein Gewicht beliebiger Form auf ihnen platziert wird. Sie liegen auf dem Boden auf.
@@ -368,20 +378,43 @@ Buttons sind ähnlich wie Druckplatten, jedoch hängen diese vertikal an der Wan
 
 ## Flammenwerfer
 
+* **Models:**
+  * Flammenwerferrohr
+  * Feuerball
+* **Effekte:**
+  * Feuerballexplosion
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
+
 Der Flammenwerfer spuckt in regelmäßigen Abständen einen Feuerball in eine Richtung. Dieser Feuerball verursacht schaden und kann geblockt werden. Er kollidiert mit der Umgebung, dem Spieler oder seinem Schild und wird dadurch zerstört.
 
 Der Feuerball explodiert bei Zerstörung in einer feurigen Explosion.
 
 ## Lava
 
+* **Models:**
+  * Lava
+* **Effekte:**
+  * Lighting, rot-orange
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * Flüssigkeitsverhalten
+
 Die Lava ist die omnipräsente Gefahr des Spiels. Sie soll extrem auffällig sein und in einem hellen rot-orange aufleuchten.
-
-#### Animationen
-
-* Flüssigkeitsverhalten (z.B. Wellen)
 
 ## User Interface
 
-Das User Interface besteht aus 3 Cahrakterportraits und grünen Gesundheitsbalken. Der aktive Charakter wird gehighlightet, tote Charaktere werden ausgegraut.
+* **Models:**
+  * 2D-Charakterportraits, Ritter, Räuber, Zauberer
+  * 2D-Rahmen für Gesundheitsbalken
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
 
-## Sounds
+Das User Interface besteht aus 3 Cahrakterportraits und grünen Gesundheitsbalken. Der aktive Charakter wird gehighlightet, tote Charaktere werden ausgegraut.
