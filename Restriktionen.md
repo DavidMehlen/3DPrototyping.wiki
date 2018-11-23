@@ -16,16 +16,17 @@
 
 ## Namenskonventionen
 
-*Characters
- *Charakterbezogene Objektmodelle mit dem jeweiligen Charakter-Typen und den Objektm spezifizieren.
-  * knightShield.fbx
-  * wizardCube.fbx
-  * thiefHook.fbx
-  * thiefProjectile.fbx
- *Characterbezogene UI Icon
-  * knightIcon.png
-  * wizardIcon.png
-  * thiefIcon.png 
+* Characters
+
+  * Charakterbezogene Objektmodelle mit dem jeweiligen Charakter-Typen und den Objektm spezifizieren.
+     * knightShield.fbx
+     * wizardCube.fbx
+     * thiefHook.fbx
+     * thiefProjectile.fbx
+  * Characterbezogene UI Icon
+     * knightIcon.png
+     * wizardIcon.png
+     * thiefIcon.png 
 
 
 ## Dateiformate
