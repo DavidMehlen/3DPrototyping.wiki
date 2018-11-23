@@ -18,35 +18,6 @@ Maximal 1000 Polygone pro Asset. Charaktermodels bis zu 5000 Polygonen.
 
 # Asset List
 
-## Menu Button
-
-* **Models:**
-  * 2D-Grafik
-* **Effekte:**
-  * Highlight
-* **Sounds:**
-  * Hover
-  * Click
-* **Animationen:**
-  * keine
-
-Hiermit ist die Grafik, das Aussehen der Buttons in jedem Menü gemeint. Der textuelle Inhalt wird in Unity eingefügt. Sein Aussehen soll sich an Buchstaben-Holzwürfeln orientieren.
-
-![](https://imgur.com/ijcTg8Z.png)
-
-## Charakterwechsel-Effekt
-
-* **Models:**
-  * keine
-* **Effekte:**
-  * Wolkige Explosion
-* **Sounds:**
-  * "Puff!"
-* **Animationen:**
-  * keine
-
-Eine wolkige Explosion verdeckt die Charaktere im Moment des Charakterwechsels. Hierdurch wird der plötzliche Wechsel des Cahraktermodels retuschiert und die Immersion gewahrt.
-
 ## Räuber
 
 * **Models:**
@@ -487,3 +458,19 @@ Die Credits bestehen aus einer verschwommenen Version des Hauptmenü-Hintergunds
   * keine
 
 Der Game Over Screen zeigt die zerstörten Spielercharaktere.
+
+## Menu Button
+
+* **Models:**
+  * 2D-Grafik
+* **Effekte:**
+  * Highlight
+* **Sounds:**
+  * Hover
+  * Click
+* **Animationen:**
+  * keine
+
+Hiermit ist die Grafik, das Aussehen der Buttons in jedem Menü gemeint. Der textuelle Inhalt wird in Unity eingefügt. Sein Aussehen soll sich an Buchstaben-Holzwürfeln orientieren.
+
+![](https://imgur.com/ijcTg8Z.png)
