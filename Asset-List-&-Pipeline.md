@@ -34,46 +34,6 @@ Hiermit ist die Grafik, das Aussehen der Buttons in jedem Menü gemeint. Der tex
 
 ![](https://imgur.com/ijcTg8Z.png)
 
-## Hauptmenü
-
-* **Models:**
-  * 2D-Hintergrund
-* **Effekte:**
-  * keine
-* **Sounds:**
-  * Theme-Song
-* **Animationen:**
-  * keine
-
-Das Hauptmenü begrüßt den Spieler bei Starten des Spiels. Im Hintergrund soll das Level sichtbar sein, jedoch aus einem anderen Blickwinkel als im Spiel selbst. Ein Rendering der Spielwelt bietet sich hier an. Es besteht aus dem Game Logo und 4 Buttons.
-
-## Credits
-
-* **Models:**
-  * 2D-Hintergrund
-  * Text
-* **Effekte:**
-  * keine
-* **Sounds:**
-  * keine
-* **Animationen:**
-  * keine
-
-Die Credits bestehen aus einer verschwommenen Version des Hauptmenü-Hintergunds, auf die der Credit Text gelegt wird.
-
-## Game Over
-
-* **Models:**
-  * 2D-Hintergrund
-* **Effekte:**
-  * keine
-* **Sounds:**
-  * Sad Fanfare
-* **Animationen:**
-  * keine
-
-Der Game Over Screen zeigt die zerstörten Spielercharaktere.
-
 ## Charakterwechsel-Effekt
 
 * **Models:**
@@ -487,3 +447,43 @@ Der Schreibtisch ist aus Holz. Er kann mit Gegenständen aus dem Zimmer dekorier
   * keine
 
 Der Schrank ist ein großes, labyrinthartiges Möbelstück. Er besteht aus Holz und einer dunkleren Hintergrundplatte. Die Form ist unbedingt zu übernehmen, da das Leveldesign davon abhängig ist.
+
+## Hauptmenü
+
+* **Models:**
+  * 2D-Hintergrund
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * Theme-Song
+* **Animationen:**
+  * keine
+
+Das Hauptmenü begrüßt den Spieler bei Starten des Spiels. Im Hintergrund soll das Level sichtbar sein, jedoch aus einem anderen Blickwinkel als im Spiel selbst. Ein Rendering der Spielwelt bietet sich hier an. Es besteht aus dem Game Logo und 4 Buttons.
+
+## Credits
+
+* **Models:**
+  * 2D-Hintergrund
+  * Text
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * keine
+* **Animationen:**
+  * keine
+
+Die Credits bestehen aus einer verschwommenen Version des Hauptmenü-Hintergunds, auf die der Credit Text gelegt wird.
+
+## Game Over
+
+* **Models:**
+  * 2D-Hintergrund
+* **Effekte:**
+  * keine
+* **Sounds:**
+  * Sad Fanfare
+* **Animationen:**
+  * keine
+
+Der Game Over Screen zeigt die zerstörten Spielercharaktere.
