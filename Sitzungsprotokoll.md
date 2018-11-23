@@ -663,7 +663,7 @@ Eva Goodnight
 * Trello überarbeitet
 * Asset List überarbeitet
 
-## 22.11.2018
+## 23.11.2018
 
 *Anwesend:*
 
