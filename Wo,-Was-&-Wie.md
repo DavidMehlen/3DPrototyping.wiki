@@ -62,3 +62,11 @@ Wir entwickeln allein für den PC.
 * obsolete Funktionen vermeiden, lieber selbst schreiben
 * auf Version 2018.2.15f1 Personal (64bit) verharren, Updates zerstören Projekt
 * keine Inputabfragen in FixedUpdate
+
+## Namenskonventionen
+
+(David)
+
+## Dateiformate
+
+(David)
