@@ -265,6 +265,8 @@ Es gibt 2 Arten von Türen, zerstörbare und jene, die durch einen Auslöser ge�
 
 Ausgelöste Türen werden durch Bücher dargestellt.
 
+![](https://imgur.com/NJDIpaX.png)
+
 ## Auslöser
 
 * **Models:**
