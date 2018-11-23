@@ -3,7 +3,7 @@
   * Funktionsnamen beginnen mit Großbuchstaben
   * Veränderbare Variabeln fürs Testen auf public setzen. Nach dem  Testen werden die Variabeln auf privat gesetzt, die auf privat gesetzt werden können
   * Funktions- und Variabelsähnliche Elemente in unterschiedlichen Skripten mit einzigartigen Name kennzeichnen
-  * Variable in Start() Werte zu teilen
+  * Variable in der Funktion Start() Werte zu teilen
 
 * Layoutkonvention
   * Schreibe pro Zeile nur eine Deklaration oder Anweisung
