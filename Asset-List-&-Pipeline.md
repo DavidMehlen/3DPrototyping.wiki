@@ -181,6 +181,8 @@ Der Heiltrank ist ein Pickup Item, welches den aktiven Spielercharakter heilt. E
 
 Die Plattformen sind farbige (lackierte Holzbauklötze) oder mit einer einfachen Holztextur versehene Quader. Sie dienen als interaktive Objekte und sind Hauptbetandteil der physikbasierten Rätsel.
 
+![](https://imgur.com/3WcrAs7.png)
+
 ## Holzperle an Schnur
 
 * **Models:**
