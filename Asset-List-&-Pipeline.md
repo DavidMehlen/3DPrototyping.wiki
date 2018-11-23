@@ -231,6 +231,8 @@ Es gibt 2 Arten von Gewichten, leicht und schwer. Das leichte Gewicht dient prim
 
 Die schweren Gewichte haben die Zusatzfunktion, dass sie geworfen oder an Pendeln zerstörbare Legowände einreißen können. Sie sehen aus wie schwere, metallene Gewichte aus Cartoons.
 
+![](https://imgur.com/RFCx2QH.png)
+
 ## Türen
 
 * **Models:**
