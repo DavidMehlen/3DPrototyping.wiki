@@ -32,6 +32,8 @@ Maximal 1000 Polygone pro Asset. Charaktermodels bis zu 5000 Polygonen.
 
 Hiermit ist die Grafik, das Aussehen der Buttons in jedem Menü gemeint. Der textuelle Inhalt wird in Unity eingefügt. Sein Aussehen soll sich an Buchstaben-Holzwürfeln orientieren.
 
+![](https://imgur.com/KCySatz.png)
+
 ## Hauptmenü
 
 * **Models:**
