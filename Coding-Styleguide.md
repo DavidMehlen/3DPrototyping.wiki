@@ -5,7 +5,7 @@
   * Funktions- und Variabelsähnliche Elemente in unterschiedlichen Skripten mit einzigartigen Name kennzeichnen
   * Variable in Start() Werte zu teilen
 
-*Layoutkonvention
+* Layoutkonvention
   * Schreibe pro Zeile nur eine Deklaration oder Anweisung
   * Geschweifte Klammern immer untereinander schreiben
   * Zwischen Funktionen immer ein Zeile frei haben
