@@ -27,7 +27,14 @@
      * knightIcon.png
      * wizardIcon.png
      * thiefIcon.png 
-
+* Möbeln
+  * Name des Möbelstück mit der Endung -modell (z.B. fensterModell.fbx)
+* Environment Traps (Lava/Spike/Flamethrower/Flamethrower-Projectile)
+  * Name der Fall mit der Endung -trap (z.B. Spiketrap.fbx)
+* Pendel
+  * Pendel spezifische Teile beginnen mit dem Objektnamen und enden mit -pendel.fbx (Seilpendel.fbx)
+* Destructible Objects
+  * Destructible Objects beginnen mit "Destructible-" und enden mit ihren Objektnamen (DestructibleRope.fbx)
 
 ## Dateiformate
 
