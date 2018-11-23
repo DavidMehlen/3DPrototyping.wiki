@@ -166,6 +166,8 @@ In der Zauberanimation hält der Zauberer seine Hände nach oben.
 
 Der Heiltrank ist ein Pickup Item, welches den aktiven Spielercharakter heilt. Es sieht aus wie ein Heiltrank, angelehnt an RPGs. Bei Aufsammeln gibt ein roter Glitzernebel samt passendem Sound Feedback.
 
+![](https://imgur.com/dbxVb7R.png)
+
 ## Plattformen
 
 * **Models:**
