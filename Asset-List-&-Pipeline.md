@@ -105,7 +105,7 @@ Eine wolkige Explosion verdeckt die Charaktere im Moment des Charakterwechsels. 
 
 Der Körper des Räubers besteht aus der Grundform "Zylinder". Seine Detailfarbe ist ein sattes Grün. Er soll eine stark abstrahierte Form von Robin Hood darstellen. Er besteht, wie alle Charaktere, nur aus Grundformen. Nichtfarbige Elemente zeigen eine einfache, helle Holztextur.
 
-![](https://imgur.com/rXKBewF.png)
+![](https://imgur.com/OuxnOSS.png)
 
 Die Slingshot ist die primäre Waffe des Räubers. Sie verschießt kleine Bauklötze.
 
@@ -131,7 +131,7 @@ In der Schussanimation zieht der Räuber seine Schleuder, zieht und lässt los.
 
 Der Körper des Ritters besteht aus der Grundform "Kugel". Seine Detailfarbe ist ein sattes Rot. Das Cahraktermodel hat nur eine Hand, da die zweite Hand Teil des Schildes ist. Er trägt einen roten Helm.
 
-![](https://imgur.com/OCKat7x.png)
+![](https://imgur.com/AIz2XUX.png)
 
 Mit seinem Schild kann der Ritter Feuerbälle blocken. Es hat dieselben Grundfarben wie der Ritter. Das Schild und die Hand, die es trägt, teilen sich ein Modell.
 
@@ -151,7 +151,7 @@ Mit seinem Schild kann der Ritter Feuerbälle blocken. Es hat dieselben Grundfar
 
 Der Körper des Zauberers besteht aus der Grundform "abgeschnittener Konus". Seine Detailfarbe ist ein sattes Blau. Er trägt einen großen, blauen Zauberhut.
 
-![](https://imgur.com/uDEfXl0.png)
+![](https://imgur.com/p5JPeqz.png)
 
 Der Zauberer kann eine Box beschwören. Diese Box dient als interaktives Objekt und kann bewegt, getragen und levitiert werden.
 
