@@ -120,7 +120,7 @@ Zerstörbare Türen haben keine Trigger die sie öffnen. Sie müssen zerstört w
 
 #### Flamethrower
 
-![](https://imgur.com/hVZGUiR.png)
+![](https://imgur.com/wDopqWt.png)
 
 Der Flamethrower schießt ein Projektil in regelmäßigen Abständen nach vorne. Das Projektil bewegt sich linear in die gefeuerte Richtung, bis es auf ein Hindernis trifft. Trifft es den Spielercharakter, nimmt dieser Schaden.
 
