@@ -4,6 +4,10 @@ Wir entwickeln allein für den PC.
 
 # Entwicklungssoftware
 
+## IDEs
+
+* Microsoft Visual Studio 2017 Community
+
 ## Editoren
 
 * Unity Editor Version 2018.2.15f1 Personal (64bit)
@@ -12,3 +16,20 @@ Wir entwickeln allein für den PC.
 
 * Unity Engine
 * Unity's interne Physikengine
+
+## Versionierung
+
+* Git
+
+## Asset Creation
+
+* Blender
+* Paint Tool SAI 2
+* paint.NET
+* Krita
+* Audacity
+
+## Projektmanagement
+
+* GitHub-Projektwiki
+* Trello
