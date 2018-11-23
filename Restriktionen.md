@@ -32,10 +32,11 @@
 * Environment Traps (Lava/Spike/Flamethrower/Flamethrower-Projectile)
   * Name der Fall mit der Endung -trap (z.B. Spiketrap.fbx)
 * Pendel
-  * Pendel spezifische Teile beginnen mit dem Objektnamen und enden mit -pendel.fbx (Seilpendel.fbx)
+  * Pendel spezifische Teile beginnen mit dem Objektnamen und enden mit -pendel.fbx (z.B. Seilpendel.fbx)
 * Destructible Objects
-  * Destructible Objects beginnen mit "Destructible-" und enden mit ihren Objektnamen (DestructibleRope.fbx)
-
+  * Destructible Objects beginnen mit "Destructible-" und enden mit ihren Objektnamen (z.B. DestructibleRope.fbx)
+* Pickup Item
+  * Beginnen mit den Objektnamen und enden mit -item ()
 ## Dateiformate
 
 * Unity Scenes         - .unity
