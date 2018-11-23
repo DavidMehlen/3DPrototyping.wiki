@@ -126,7 +126,7 @@ Der Flamethrower schießt ein Projektil in regelmäßigen Abständen nach vorne.
 
 #### Spikes
 
-![](https://imgur.com/4n6eqT1.png)
+![](https://imgur.com/FakEaV0.png)
 
 Spikes sind Objekte, die dem aktiven Spielercharakter bei Berührung Schaden zufügen.
 
@@ -134,7 +134,7 @@ Spikes sind Objekte, die dem aktiven Spielercharakter bei Berührung Schaden zuf
 
 #### Lava
 
-![](https://imgur.com/J3DVbFx.png)
+![](https://imgur.com/FakEaV0.png)
 
 Lava ist ein Objekt, welches dem aktiven Spielercharakter bei Berührung erheblichen Schaden zufügt.
 
@@ -142,7 +142,7 @@ Lava ist ein Objekt, welches dem aktiven Spielercharakter bei Berührung erhebli
 
 #### Health
 
-![](https://imgur.com/g0A25d3.png)
+![](https://imgur.com/iHOAiWi.png)
 
 Health Pickups sind verbrauchbare Items, die den aktiven Spielercharakter bei Berührung heilen.
 
