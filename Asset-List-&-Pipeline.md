@@ -227,9 +227,9 @@ Die Schnur ist Teil des Pendelrätsels und verbindet eine Plattform mit einem sc
 
 Es gibt 2 Arten von Gewichten, leicht und schwer. Das leichte Gewicht dient primär als Stufe und als Objekt, welches auf einer Druckplatte platziert wird, um sie auszulösen. Sie richten sich nach Alphabet-Holzwürfeln.
 
-Die schweren Gewichte haben die Zusatzfunktion, dass sie geworfen oder an Pendeln zerstörbare Legowände einreißen können. Sie sehen aus wie schwere, metallene Gewichte aus Cartoons.
+![](https://imgur.com/nhU9xvc.png)
 
-![](https://imgur.com/PSdQ7Sn.png)
+Die schweren Gewichte haben die Zusatzfunktion, dass sie geworfen oder an Pendeln zerstörbare Legowände einreißen können. Sie sehen aus wie schwere, metallene Gewichte aus Cartoons.
 
 ## Türen
 
