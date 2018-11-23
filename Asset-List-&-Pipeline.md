@@ -261,6 +261,8 @@ Die schweren Gewichte haben die Zusatzfunktion, dass sie geworfen oder an Pendel
 
 Es gibt 2 Arten von Türen, zerstörbare und jene, die durch einen Auslöser geöffnet werden. Zerstörbare Wände bestehen aus vielen, einzelnen Legosteinen aus Plastik.
 
+![](https://imgur.com/zHgXg21.png)
+
 Ausgelöste Türen werden durch Bücher dargestellt.
 
 ## Auslöser
