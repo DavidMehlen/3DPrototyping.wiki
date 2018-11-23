@@ -20,7 +20,7 @@ Der Spieler ist der Schwerkraft unterworfen und kann per Tastendruck Springen. S
 
 ![](https://imgur.com/tMAK1b3.png)
 
-Der Spieler kann per Tastendruck jederzeit zwischen den 3 Charakteren wechseln.
+Der Spieler kann per Tastendruck jederzeit zwischen den 3 Charakteren wechseln, solange der Charakter, auf den gewechselt werden soll, lebt.
 
 ### Ritter
 
