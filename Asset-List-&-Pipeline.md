@@ -316,6 +316,8 @@ Der Flammenwerfer spuckt in regelmäßigen Abständen einen Feuerball in eine Ri
 
 Der Feuerball explodiert bei Zerstörung in einer feurigen Explosion.
 
+![](https://imgur.com/dsofGq9.png)
+
 ## Lava
 
 * **Models:**
