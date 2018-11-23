@@ -161,6 +161,8 @@ Der Körper des Zauberers besteht aus der Grundform "abgeschnittener Konus". Sei
 
 Der Zauberer kann eine Box beschwören. Diese Box dient als interaktives Objekt und kann bewegt, getragen und levitiert werden.
 
+![](https://imgur.com/0Pjzqdn.png)
+
 Die Zauber des Zauberers sind in Form von hellblauen, glitzernden Wolken sichtbar. Die Beschwörung der Box verursacht eine kleine Explosion dessen, ein Puffen. Levitation verursacht einen gleichmäßigen Nebel um das Objekt und hinterlässt eine glitzernde Spur.
 
 In der Zauberanimation hält der Zauberer seine Hände nach oben.
