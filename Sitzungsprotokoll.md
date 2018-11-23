@@ -661,3 +661,53 @@ Eva Goodnight
 * Zeitschätzung überarbeitet
 * Priorisierung überarbeitet
 * Trello überarbeitet
+* Asset List überarbeitet
+
+## 22.11.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+*Entschuldigt:*
+
+Eva Goodnight
+
+*Themen:*
+
+![Battleplan](https://user-images.githubusercontent.com/40355411/48894528-41441300-ee43-11e8-87b6-8080de2eb9fe.jpeg)
+
+*Was wurde erledigt:*
+
+* Mechanik-Diagramme (User Stories) überarbeitet und ergänzt
+* Technical Direction vervollständigt
+* Balancing implementiert:
+  * Flamethrower
+    * Decreased firing rate to every 2s (was every 0.5s).
+    * Increased projectile speed to 700 (was 50).
+  * Lava
+    * Increased damage per tick to 2 (was 1).
+    * Decreased periodic damage delay to 1s (was 3s).
+  * Character
+    * Jump
+      * Reduced floatiness.
+    * Knight
+      * Block
+        * Decreased Block range multiplier to 1.5 (was 2).
+      * Throw
+        * Decreased Throw force by 75%.
+    * Thief
+      * Hook
+        * Increased maximum range to 22 (was 20).
+    * Wizard
+      * Box
+        * Decreased mass to 2 (was 20).
+   * Cubes
+      * Cube (light)
+        * Decreased mass to 2 (was 5).
+      * Cube (heavy)
+        * Decreased mass to 5 (was 20).
+  * Camera
+    * Increased camera Z-distance to 15 (was 10).
