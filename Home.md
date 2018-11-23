@@ -55,7 +55,8 @@
 
 #### Technical Direction
 
-* [Wo, Was & Wie](https://github.com/ChibiTaneki/3DPrototyping/wiki/Wo,-Was-&-Wie)
+* [Plattformen & Tools](https://github.com/ChibiTaneki/3DPrototyping/wiki/Plattformen-&-Tools)
+* [Restriktionen](https://github.com/ChibiTaneki/3DPrototyping/wiki/Restriktionen)
 * [Coding Styleguide](https://github.com/ChibiTaneki/3DPrototyping/wiki/Coding-Styleguide)
 
 # Reflexion
