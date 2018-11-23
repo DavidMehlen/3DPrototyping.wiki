@@ -683,6 +683,7 @@ Eva Goodnight
 
 * Mechanik-Diagramme (User Stories) überarbeitet und ergänzt
 * Technical Direction vervollständigt
+* Asset List mit Concept Art ergänzt
 * Balancing implementiert:
   * Flamethrower
     * Decreased firing rate to every 2s (was every 0.5s).
