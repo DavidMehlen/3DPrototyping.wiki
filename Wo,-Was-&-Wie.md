@@ -34,5 +34,9 @@ Wir entwickeln allein für den PC.
 * GitHub-Wiki
 * Trello
 
+## Datentransfer & Kommunikation
+
+* WhatsApp-Gruppe
+
 # Restriktionen
 
