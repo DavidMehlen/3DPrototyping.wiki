@@ -335,6 +335,8 @@ Der Feuerball explodiert bei Zerstörung in einer feurigen Explosion.
 
 Die Lava ist die omnipräsente Gefahr des Spiels. Sie soll extrem auffällig sein und in einem hellen rot-orange aufleuchten.
 
+![](https://media.giphy.com/media/QIPSaFqygVJXa/giphy.gif)
+
 ## User Interface
 
 * **Models:**
