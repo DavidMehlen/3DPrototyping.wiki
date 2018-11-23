@@ -283,7 +283,11 @@ Es gibt 2 Arten von Auslösern: Druckplatten und Buttons. Beide Auslöser dienen
 
 Druckplatten werden dadurch ausgelöst, dass ein Gewicht beliebiger Form auf ihnen platziert wird. Sie liegen auf dem Boden auf.
 
+![](https://imgur.com/fScLrFS.png)
+
 Buttons sind ähnlich wie Druckplatten, jedoch hängen diese vertikal an der Wand. Sie werden durch Beschuss ausgelöst. Ihre Farbe ist Grün, dass sie intuitiv mit dem Räuber in Verbindung gebracht werden.
+
+![](https://imgur.com/5D5zlr1.png)
 
 ## Spikes
 
