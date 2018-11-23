@@ -41,6 +41,10 @@
     * Für Buttons / Music
 * Ingame-Music / Ingame-Soundeffects
   * Name des Objekts/Funktionalität des Sounds/Music + SoundType (music / SFX) (z.B. blockSFX.wav)
+* Unity Scene
+  * Namensgebung spezifische nach ihrer Funktionalität/Darstellung (z.B. MainMenu)
+* Materials
+  * Beginnen
  
 
 ## Dateiformate
