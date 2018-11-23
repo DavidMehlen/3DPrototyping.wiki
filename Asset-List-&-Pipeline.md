@@ -194,9 +194,9 @@ Die Plattformen sind farbige (lackierte Holzbauklötze) oder mit einer einfachen
 * **Animationen:**
   * keine
 
-![](https://imgur.com/vmiY9sV.png)
-
 Die Holzperle an der Schnur dient als realistisches Verbindungsglied zwischen einem Holzbaustein und einer Verbindungsschnur. Es soll der Eindruck erweckt werden, die Schnur ginge durch den Holzbaustein hindurch und würde durch die Perle und einen Knoten an Ort und Stelle gehalten werden.
+
+![](https://imgur.com/vmiY9sV.png)
 
 ## Schnur
 
