@@ -351,6 +351,8 @@ Die Lava ist die omnipräsente Gefahr des Spiels. Sie soll extrem auffällig sei
 
 Das User Interface besteht aus 3 Cahrakterportraits und grünen Gesundheitsbalken. Der aktive Charakter wird gehighlightet, tote Charaktere werden ausgegraut.
 
+![](https://imgur.com/a9QPF9o.png)
+
 ## 3D-Umgebung
 
 Die 3D-Umgebung ist das Kinderzimmer. Objekte der 3D-Umgebung sind nicht rechtwinklig, haben jedoch eine Ebene Oberfläche, um ihren Plattformcharakter nicht zu stören.
