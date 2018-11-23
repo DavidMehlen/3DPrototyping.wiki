@@ -1,1 +1,14 @@
-(David)
+* Syntax
+  * Jede Variabelnname fängt mit einem KleinBuchstaben an. Besteht der Variabelnname aus mehreren Wörtern, so beginnt das 2. Wort mit einem Großbuchstaben und untern den Wörtern gibt es kein Space
+  * Funktionsnamen beginnen mit Großbuchstaben
+  * Veränderbare Variabeln fürs Testen auf public setzen. Nach dem  Testen werden die Variabeln auf privat gesetzt, die auf privat gesetzt werden können
+  * Funktions- und Variabelsähnliche Elemente in unterschiedlichen Skripten mit einzigartigen Name kennzeichnen
+  * Variable in Start() Werte zu teilen
+
+*Layoutkonvention
+  * Schreibe pro Zeile nur eine Deklaration oder Anweisung
+  * Geschweifte Klammern immer untereinander schreiben
+  * Zwischen Funktionen immer ein Zeile frei haben
+  * Jede Variabel und Funktion kommentieren
+  
+ 
