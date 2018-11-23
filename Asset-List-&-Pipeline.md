@@ -139,7 +139,7 @@ Der Körper des Ritters besteht aus der Grundform "Kugel". Seine Detailfarbe ist
 
 Mit seinem Schild kann der Ritter Feuerbälle blocken. Es hat dieselben Grundfarben wie der Ritter. Das Schild und die Hand, die es trägt, teilen sich ein Modell.
 
-![](https://imgur.com/glNyEK4.png)
+![](https://imgur.com/6E9BfiD.png)
 
 ## Zauberer
 
