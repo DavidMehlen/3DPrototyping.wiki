@@ -113,6 +113,8 @@ Die Slingshot ist die primäre Waffe des Räubers. Sie verschießt kleine Baukl�
 
 Der Grappling Hook ermöglicht dem Räuber, für andere unerreichbare Plätze zu erreichen. Er kann sich damit wie Spiderman über Schluchten schwingen oder an Wänden hinaufklettern. Er besteht aus einer Schnur und einem Haken.
 
+![](https://imgur.com/cKeiJhv.png)
+
 Die Lauf- und Sprunganimation soll an Rayman erinnern und bedient sich der Absenz von Gliedmaßen.
 
 In der Schussanimation zieht der Räuber seine Schleuder, zieht und lässt los.
