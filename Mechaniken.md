@@ -136,7 +136,7 @@ Spikes sind Objekte, die dem aktiven Spielercharakter bei Berührung Schaden zuf
 
 ![](https://imgur.com/J3DVbFx.png)
 
-Lava ist ein Objekt, welches den aktiven Spielercharakter bei Berührung tötet.
+Lava ist ein Objekt, welches dem aktiven Spielercharakter bei Berührung erheblichen Schaden zufügt.
 
 ## Items
 
