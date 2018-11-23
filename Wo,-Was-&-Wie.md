@@ -33,3 +33,6 @@ Wir entwickeln allein für den PC.
 
 * GitHub-Wiki
 * Trello
+
+# Restriktionen
+
