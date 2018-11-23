@@ -44,8 +44,9 @@
 * Unity Scene
   * Namensgebung spezifische nach ihrer Funktionalität/Darstellung (z.B. MainMenu)
 * Materials
-  * Beginnen
- 
+  * Name des Objektes/Objektteils für welches das Material benutzt wird + Endung Mat (z.B. wizardCubeMat) 
+*Skripte
+  * Name der Funktionalität im Projekt (z.B. PlayerMovement.cs)
 
 ## Dateiformate
 
