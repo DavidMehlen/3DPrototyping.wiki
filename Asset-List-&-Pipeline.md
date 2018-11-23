@@ -298,6 +298,8 @@ Buttons sind ähnlich wie Druckplatten, jedoch hängen diese vertikal an der Wan
 
 Spikes sind gefährliche Objekte, die der Spieler nicht berühren darf. Fällt er in Spikes, nimmt er Schaden. Spikes können auch an Wänden platziert werden. Sie sehen aus wie Bleistiftspitzen oder andere, scharfe Gegenstände, vor denen sich Kinder fernhalten sollten.
 
+![](https://imgur.com/23abdnO.png)
+
 ## Flammenwerfer
 
 * **Models:**
