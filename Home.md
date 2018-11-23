@@ -56,6 +56,7 @@
 #### Technical Direction
 
 * [Wo, Was & Wie](https://github.com/ChibiTaneki/3DPrototyping/wiki/Wo,-Was-&-Wie)
+* [Coding Styleguide](https://github.com/ChibiTaneki/3DPrototyping/wiki/Coding-Styleguide)
 
 # Reflexion
 
