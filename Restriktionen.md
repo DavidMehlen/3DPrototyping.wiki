@@ -17,7 +17,6 @@
 ## Namenskonventionen
 
 * Characters
-
   * Charakterbezogene Objektmodelle mit dem jeweiligen Charakter-Typen und den Objektm spezifizieren.
      * knightShield.fbx
      * wizardCube.fbx
@@ -36,7 +35,14 @@
 * Destructible Objects
   * Destructible Objects beginnen mit "Destructible-" und enden mit ihren Objektnamen (z.B. DestructibleRope.fbx)
 * Pickup Item
-  * Beginnen mit den Objektnamen und enden mit -item ()
+  * Beginnen mit den Objektnamen und enden mit -item (z.B. HealthItem.fbx)
+* Menu
+  * Name des Menus(GameOver/MainMenu/usw..) + Name der Funktionalität (z.B. mainMenuMusic.mp3)
+    * Für Buttons / Music
+* Ingame-Music / Ingame-Soundeffects
+  * Name des Objekts/Funktionalität des Sounds/Music + SoundType (music / SFX) (z.B. blockSFX.wav)
+ 
+
 ## Dateiformate
 
 * Unity Scenes         - .unity
