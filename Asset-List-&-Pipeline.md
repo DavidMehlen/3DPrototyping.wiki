@@ -109,6 +109,8 @@ Der Körper des Räubers besteht aus der Grundform "Zylinder". Seine Detailfarbe
 
 Die Slingshot ist die primäre Waffe des Räubers. Sie verschießt kleine Bauklötze.
 
+![](https://imgur.com/J6P15R7.png)
+
 Der Grappling Hook ermöglicht dem Räuber, für andere unerreichbare Plätze zu erreichen. Er kann sich damit wie Spiderman über Schluchten schwingen oder an Wänden hinaufklettern. Er besteht aus einer Schnur und einem Haken.
 
 Die Lauf- und Sprunganimation soll an Rayman erinnern und bedient sich der Absenz von Gliedmaßen.
