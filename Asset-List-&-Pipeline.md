@@ -211,6 +211,8 @@ Die Holzperle an der Schnur dient als realistisches Verbindungsglied zwischen ei
 
 Die Schnur ist Teil des Pendelrätsels und verbindet eine Plattform mit einem schweren Gewicht.
 
+![](https://imgur.com/02cHWyq.png)
+
 ## Gewichte
 
 * **Models:**
