@@ -31,5 +31,5 @@ Wir entwickeln allein für den PC.
 
 ## Projektmanagement
 
-* GitHub-Projektwiki
+* GitHub-Wiki
 * Trello
