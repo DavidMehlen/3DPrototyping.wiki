@@ -36,7 +36,10 @@ Wir entwickeln allein für den PC.
 
 ## Datentransfer & Kommunikation
 
-* WhatsApp-Gruppe
+* WhatsApp
+* Discord
+* imgur.com
+* Persönlicher Aufenthalt in der KFA
 
 # Restriktionen
 
