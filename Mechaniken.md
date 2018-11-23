@@ -112,7 +112,15 @@ Zerstörbare Türen haben keine Trigger die sie öffnen. Sie müssen zerstört w
 
 #### Wippe/Waage
 
+![](https://imgur.com/c6wrWDj.png)
+
+Die Wippe ist eine Plattform mittig befestigt an einem Drehgelenk. Je nach Gewichtsverteilung kippt die Plattform nach links oder rechts. Trägheit wird durch Masse der Plattform und Reibung des Drehgelenks simuliert. Ein maximaler Auslenkungswinkel wirkt beschränkend.
+
 #### Pendel
+
+![](https://imgur.com/okDPkTU.png)
+
+Das Pendel besteht aus 2 Seilverbindungen und einem Gewicht. Beide Seile arretieren das Gewicht mittig zwischen ihren Ankerpunkten. Seile sind zerstörbar. Wird ein Seil zerstört, bildet das übrig gebliebene Seil mit dem Gewicht ein physikalisches Pendel - mit entsprechendem Verhalten.
 
 ## Hazards
 
