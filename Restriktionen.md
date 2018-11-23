@@ -20,4 +20,12 @@
 
 ## Dateiformate
 
-(David)
+* Unity Scenes         - .unity
+* Skripte              - .cs
+* 3D Modelle           - .fbx
+* Songmusik            - .ogg / .mp3
+* Soundeffekte         - .wav / .mp3
+* Texture/BilderAssets - .png
+* Shader               - .shader
+* Material             - .mat
+
