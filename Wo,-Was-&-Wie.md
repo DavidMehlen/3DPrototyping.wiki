@@ -36,10 +36,16 @@ Wir entwickeln allein für den PC.
 
 ## Datentransfer & Kommunikation
 
-* WhatsApp
+* WhatsApp (für kleine Dateien)
 * Discord
 * imgur.com
+* Studentische eMail mit .7z-Archiv im Anhang (für qualitätsneutralen Transfer kleiner Dateien)
+* USB-Stick (für große Dateimengen)
 * Persönlicher Aufenthalt in der KFA
+
+## Sicherung
+
+* GitHub
 
 # Restriktionen
 
