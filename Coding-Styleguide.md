@@ -15,4 +15,4 @@
   * Jede Main Funktion/Feature des Spiels in einem neuen Skript programmieren
   * Jedes Skript einzigartig und selbsterklärend mit einem Namen kennzeichnen
   * Nicht für Tests benötigte Variabel sofort auf privat setzen
- 
+  * Vermeide GameObject.Find("Object") zu nutzen
