@@ -288,6 +288,8 @@ Das User Interface besteht aus 3 Cahrakterportraits und grünen Gesundheitsbalke
 
 Die 3D-Umgebung ist das Kinderzimmer. Objekte der 3D-Umgebung sind nicht rechtwinklig, haben jedoch eine Ebene Oberfläche, um ihren Plattformcharakter nicht zu stören.
 
+![](https://imgur.com/jINCPPY.png)
+
 ### Wand
 
 * **Models:**
