@@ -17,6 +17,10 @@ Wir entwickeln allein für den PC.
 * Unity Engine
 * Unity's interne Physikengine
 
+## Plugin 
+
+** Toon Shader
+
 ## Versionierung
 
 * Git
