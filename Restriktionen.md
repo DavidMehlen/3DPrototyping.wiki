@@ -13,7 +13,7 @@
 * obsolete Funktionen vermeiden, lieber selbst schreiben
 * auf Version 2018.2.15f1 Personal (64bit) verharren, Updates zerstören Projekt
 * keine Inputabfragen in FixedUpdate
-* Ineffiziente Pipeline durch Prozesse, die zu lange dauern oder zu viele Daten durch die Pipeline geht
+* Ineffiziente Pipeline durch Prozesse, die zu lange dauern oder zu viele Daten durch die Pipeline geht (Render Problem)
 
 
 ## Namenskonventionen
