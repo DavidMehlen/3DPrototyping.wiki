@@ -15,6 +15,12 @@
 * keine Inputabfragen in FixedUpdate
 * Ineffiziente Pipeline durch Prozesse, die zu lange dauern oder zu viele Daten durch die Pipeline geht (Render Problem)
 * Lighting kostet viel Performance, deswegen so viel Lighting baken wie möglich
+* CPU Performance wegen Draw Calls()
+
+## Git
+
+* Merge Conflicts
+* Jeder muss die gleiche Software in der gleichen Version benutzen
 
 ## Namenskonventionen
 
