@@ -17,8 +17,8 @@
 * Lighting kostet viel Performance, deswegen so viel Lighting baken wie möglich
 * CPU Performance sinkt wegen der Anzahl der Draw Calls()
 * CPU Performance sinkt erheblich wenn die Anzahl der Lichtquellen sich erhöht 
-  ** Anzahl der Lichtquellen minimieren
-  ** Licht mit Texturbaking simulieren
+  * Anzahl der Lichtquellen minimieren
+  * Licht mit Texturbaking simulieren
 
 
 
