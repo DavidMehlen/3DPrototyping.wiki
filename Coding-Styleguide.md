@@ -10,5 +10,9 @@
   * Geschweifte Klammern immer untereinander schreiben
   * Zwischen Funktionen immer ein Zeile frei haben
   * Jede Variabel und Funktion kommentieren
-  
+
+* Skripts
+  * Jede Main Funktion/Feature des Spiels in einem neuen Skript programmieren
+  * Jedes Skript einzigartig und selbsterklärend mit einem Namen kennzeichnen
+  * Nicht für Tests benötigte Variabel sofort auf privat setzen
  
