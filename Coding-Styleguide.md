@@ -16,3 +16,8 @@
   * Jedes Skript einzigartig und selbsterklärend mit einem Namen kennzeichnen
   * Nicht für Tests benötigte Variabel sofort auf privat setzen
   * Vermeide GameObject.Find("Object") zu nutzen
+
+* Workflow
+  * Jede Funktion muss anhand einer User-Stories oder UML dargestellt werden
+  * Die Zugehörigkeit einer Funktion zum Spiel muss klar im UML/User-Stories klar definiert sein
+  * Jede einzigartige Funktion soll so gut wie möglich in einzelne Skripts implementiert werden
