@@ -686,29 +686,39 @@ Eva Goodnight (Entschuldigt)
 * Asset List mit Concept Art ergänzt
 * Balancing implementiert:
   * Flamethrower
-    * Decreased firing rate to every 2s (was every 0.5s).
-    * Increased projectile speed to 700 (was 50).
+    * Decreased firing rate to every 2s (was every 0.5s)
+    * Increased projectile speed to 700 (was 50)
   * Lava
-    * Increased damage per tick to 2 (was 1).
-    * Decreased periodic damage delay to 1s (was 3s).
+    * Increased damage per tick to 2 (was 1)
+    * Decreased periodic damage delay to 1s (was 3s)
   * Character
     * Jump
-      * Reduced floatiness.
+      * Reduced floatiness
     * Knight
       * Block
-        * Decreased Block range multiplier to 1.5 (was 2).
+        * Decreased Block range multiplier to 1.5 (was 2)
       * Throw
-        * Decreased Throw force by 75%.
+        * Decreased Throw force by 75%
     * Thief
       * Hook
-        * Increased maximum range to 22 (was 20).
+        * Increased maximum range to 22 (was 20)
     * Wizard
       * Box
-        * Decreased mass to 2 (was 20).
+        * Decreased mass to 2 (was 20)
    * Cubes
       * Cube (light)
-        * Decreased mass to 2 (was 5).
+        * Decreased mass to 2 (was 5)
       * Cube (heavy)
-        * Decreased mass to 5 (was 20).
+        * Decreased mass to 5 (was 20)
   * Camera
-    * Increased camera Z-distance to 15 (was 10).
+    * Increased camera Z-distance to 15 (was 10)
+
+# Woche 6
+
+## 26.11.2018
+
+*Anwesend:*
+
+Eva Goodnight
+
+*Themen:*
