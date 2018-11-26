@@ -671,9 +671,9 @@ David Mehlen
 
 Marco Stano
 
-*Entschuldigt:*
+*Abwesend:*
 
-Eva Goodnight
+Eva Goodnight (Entschuldigt)
 
 *Themen:*
 
