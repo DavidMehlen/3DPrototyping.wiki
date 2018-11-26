@@ -37,7 +37,7 @@
 
 ## Studienleistung
 
-*
+* [Marco Stano](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Marco-Stano)
 
 *
 
