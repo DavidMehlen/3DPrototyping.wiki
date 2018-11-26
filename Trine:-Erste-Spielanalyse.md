@@ -8,7 +8,7 @@ Diese Analyse ist als erster, grober Überblick gedacht und wurde innerhalb eine
 * **Publisher:** 	Nobilis
 * **Release:** 	2009 (Microsoft Windows), später Ports auf Linux, OS X, PlayStation Network
 
-War zuallererst ein Ein-Mann-Projekt von Jukka Kokkonen, Senior Programmer bei Frozenbyte. Rest des Teams arbeitete an einem AAA-Titel, jedoch wurde dieses aufgrund von Publisher- und finanziellen Problemen eingestellt. Frozenbyte entschied sich stattdessen, Trine zu entwickeln.
+War zuallererst ein Ein-Mann-Projekt von Jukka Kokkonen, Senior Programmer bei Frozenbyte. Der Rest des Teams arbeitete an einem AAA-Titel, jedoch wurde dieses aufgrund von Publisher- und finanziellen Problemen eingestellt. Frozenbyte entschied sich stattdessen, Trine zu entwickeln.
 
 Vor dieser Entscheidung war Trine bereits unter anderem Namen circa 2 Jahre in Entwicklung. Durch die Neuverteilung von Frozenbytes Ressourcen wurde das Originalkonzept ambitionierter neu aufgesetzt – von ein paar Dutzend Mannmonaten und 30.000€ auf mehrere Hunderte Mannmonate. Das Budget wuchs mit der Zeit von 300.000€ auf bis zu 800.000€.
 
