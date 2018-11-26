@@ -729,5 +729,7 @@ David Mehlen (HomeOffice)
 
 *Themen:*
 
+![Battleplan 26.11. - 30.11.2018](https://user-images.githubusercontent.com/40355411/49006191-d0fe0000-f168-11e8-9d1b-29e42f4f0e87.jpeg)
+
 *Was wurde erledigt:*
 
