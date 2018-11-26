@@ -719,7 +719,13 @@ Eva Goodnight (Entschuldigt)
 
 *Anwesend:*
 
+Marco Stano
+
 Eva Goodnight
+
+*Abwesend:*
+
+David Mehlen (HomeOffice)
 
 *Themen:*
 
