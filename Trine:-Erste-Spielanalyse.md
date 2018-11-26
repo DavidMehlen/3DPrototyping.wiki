@@ -27,7 +27,7 @@ Trine ist ein 3D-rendered Singleplayer Game. Die Spielebene ist 2D.
 
 Es erzählt ein Märchen. Von den ersten Worten, die den Spieler begrüßen, über den Erzähler bis hin zur Welt soll das Spielerlebnis einer Märchenerzählung nachempfunden werden, bei der der Spieler selbst der Held der Erzählung ist.
 
-Immersion wird ein hoher Wert zugesprochen. Das Menu und User Interface ist daher minimalistisch, so viel inGame-Information wie möglich diegetisch und die Steuerung intuitiv und simpel. Durch den Erzähler und die Gestaltung der Ladescreens als handgezeichnete Karten wird ein Immersionsbruch durch diese verhindert.
+Immersion wird ein hoher Wert zugesprochen. Das Menü und User Interface sind daher minimalistisch gehalten, so viel inGame-Information wie möglich diegetisch und die Steuerung intuitiv und simpel. Durch den Erzähler und die Gestaltung der Ladescreens als handgezeichnete Karten wird ein Immersionsbruch verhindert.
 
 ## Immersive Welt
 
