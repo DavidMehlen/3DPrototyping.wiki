@@ -35,6 +35,14 @@
 * [Pitches](https://github.com/ChibiTaneki/3DPrototyping/wiki/Pitches)
 * [Pre Prototype: Dokumentation](https://github.com/ChibiTaneki/3DPrototyping/wiki/Pre-Prototype:-Dokumentation)
 
+## Studienleistung
+
+*
+
+*
+
+*
+
 # Designdokument
 
 #### Grundlagen
