@@ -733,3 +733,7 @@ David Mehlen (HomeOffice)
 
 *Was wurde erledigt:*
 
+* Assets
+  * Nachttisch
+
+* DDD Korrekturlesen
