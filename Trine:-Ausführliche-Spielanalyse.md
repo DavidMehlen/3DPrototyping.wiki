@@ -57,7 +57,7 @@ Im Hauptmenü stehen dem Spieler folgende Optionen zur Verfügung:
 
 * **Continue:** Lädt das Level, welches als letztes gespielt wurde.
 * **Neues Spiel:** Startet ein neues Spiel. Hier kann die Schwerigkeitsstufe eingestellt werden (leicht, mittel, schwer). Die Schwierigkeitsstufe steuert, wie viel Leben an Checkpoints wiederhergestellt wird und wie viel Schaden Gegner verursachen. Die Schwierigkeitsstufe "sehr schwer" wird freigeschaltet, wenn das Spiel auf einer beliebigen anderen Schwierigkeitsstufe durchgespielt wurde.
-* **Level auswählen:** Der Spieler kann sich ein Level zum Spielen aussuchen, insofern er es bereits freigeschaltet hat.
+* **Level auswählen:** Der Spieler kann sich ein Level zum Spielen aussuchen, sofern er es bereits freigeschaltet hat.
 * **Optionen:** Hier kann der Spieler einige Gameplayoptionen und Einstellungen ändern, z.B. Lautstärken und Sprache. Die Steuerung kann personalisiert werden.
 * **Credits:** Wechselt in den Credit Screen.
 * **Quit:** Wechselt zurück zum Betriebssystem.
@@ -108,7 +108,7 @@ Das letzte Level wird interessanterweise an dieser Stelle im Manual erwähnt und
 
 * Bogen: Linke Maustaste
 * Enterhaken: Rechte Maustaste
-* Waffe wechseln:	Mausrad
+* Waffe wechseln: Mausrad
 * Seilsprung: SPACE
 * Seilwickeln
   * Hoch: W
@@ -132,7 +132,7 @@ Das letzte Level wird interessanterweise an dieser Stelle im Manual erwähnt und
 
 Die Charaktere werden am rechten oberen Bildschirmrand angezeigt. Stirbt ein Charakter, ist das Bild abgedunkelt. Der momentan ausgewählte Charakter wird größer dargestellt (hier: der Ritter).
 
-Unter den Charakterportraits sind ihre jeweiligen Gesundheits- und Energiebalken. Nimmt ein Charakter Schaden durch Gegner oder Hazards, schrumpft der Gesundheitsbalken. Schrumpft er auf 0, stirbt der Charakter. Tote Charaktere können an Checkpoints wiederbelebt werden. Sterben alle Charaktere, hat der Spieler die Option, das Level vom letzten Checkpoint aus wieder zu starten.
+Unter den Charakterportraits sind ihre jeweiligen Gesundheits- und Energiebalken. Nimmt ein Charakter Schaden durch Gegner oder Hazards, schrumpft der Gesundheitsbalken. Schrumpft er auf 0, stirbt der Charakter. Tote Charaktere werden an Checkpoints wiederbelebt. Sterben alle Charaktere, hat der Spieler die Option, das Level vom letzten Checkpoint aus wieder zu starten.
 
 Der Energiebalken zeigt wie viel Energie dem Charakter zur Verfügung steht. Der Wizard braucht Energie für alle seine Spells und einige Waffen, wie der Feuerbogen der Diebin oder der Sturmhammer des Ritters benötigen ebenfalls Energie. Ist der Balken leer, muss der Spieler Energiephiolen oder einen Checkpoint finden, um seine Energie wieder aufzuladen.
 
@@ -203,12 +203,12 @@ Alle interaktiven Charaktere, die nicht spielbare Charaktere sind, sind Gegner. 
 ### Skelette:
 
 * Archer Skeleton
+* Regular Skeleton
+* Shield Skeleton
 * Armored Archer Skeleton
 * Armored Regular Skeleton
 * Armored Shield Skeleton
 * Firebreather Skeleton
-* Regular Skeleton
-* Shield Skeleton
 
 ### Kreaturen
 
@@ -295,7 +295,7 @@ Der Schnellziehköcher erlaubt der Diebin ihren Bogen schneller aufzuladen.
 
 ### Trivia
 
-Der Writer der Trine-Serie sagte über Zoya, dass sie "eine Diebin, eine Heldin und ein Mysterium" sei. Sie sei eine eigennützige Diebin, aber ihre heroische Natur liesse einen grübeln.
+Der Writer der Trine-Serie sagte über Zoya, dass sie "eine Diebin, eine Heldin und ein Mysterium" sei. Sie sei eine eigennützige Diebin, aber über ihre heroische Natur ließe einen grübeln.
 
 ## Amadeus, der Wizard
 
@@ -354,7 +354,7 @@ Der Wizard kann eine schwebende Plattform in die Welt beschwören.
 
 ### Geschichte
 
-Pontius ist ein Ritter... in seinen Tagträumen. Er will der Armee des Königs beitreten und sieht keinen besseren Weg dafür, als sich im Kampf gegen die Untote Armee zu beweisen. Das Problem ist, dass Pontius nicht wirklich weiß, was "untot" bedeutet und er als einziger im Schloss zurückbleibt, um es zu verteidigen... jedenfalls auf den ersten Blick...
+Pontius ist ein Ritter ... in seinen Tagträumen. Er will der Armee des Königs beitreten und sieht keinen besseren Weg dafür, als sich im Kampf gegen die Untote Armee zu beweisen. Das Problem ist, dass Pontius nicht wirklich weiß, was "untot" bedeutet und er als einziger im Schloss zurückbleibt, um es zu verteidigen ... jedenfalls auf den ersten Blick ...
 
 ### Charakter
 
@@ -368,7 +368,7 @@ Pontius hat ein beeindruckendes Arsenal von Nahkampfwaffen, die sich positiv auf
 
 ![](https://imgur.com/oqAKryy.png) ![](https://imgur.com/J4XxdJz.png) ![](https://imgur.com/mXCriZJ.png)
 
-Der Ritter hat Schwert, Schild und das rote Cape eines Captains! Er ist bereit, die Untote Armee zu bekämpfen.
+Der Ritter hat ein Schwert, ein Schild und das rote Cape eines Captains! Er ist bereit, die Untote Armee zu bekämpfen.
 
 * _Erstes Upgrade:_ Der Ritter hat eine 5%ige Chance auf kritische Treffer, die dreifachen Schaden verursachen.
 * _Zweites Upgrade:_ Flammenschwert! Es verursacht mehr Schaden als das Standardschwert und kann Objekte anzünden, z.B. Torches.
@@ -419,7 +419,7 @@ Diese großen, giftigen Kreaturen schießen Gift aus der Distanz und bewegen sic
 
 ![](https://imgur.com/kzjtUJs.png)![](https://imgur.com/qJ9RYq1.png)![](https://imgur.com/MC5uZF2.png)
 
-Skelette sind die am häufigsten vorkommenden Gegner. Sie sind Teil der Untoten Armee. Skelette haben eine grundlegende KI und sind verwundbar durch Fallen und andere Gefahren der Spielwelt. Sie können dazu gebracht werden, in Fallen zu tappen oder durch die Waffen der Helden getötet werden. Es gibt viele verschiedene Versionen von Skeletten, die in der Schwierigkeit sie zu töten variieren. 
+Skelette sind die am häufigsten vorkommenden Gegner. Sie sind Teil der Untoten Armee. Skelette haben eine grundlegende KI und sind verwundbar durch Fallen und andere Gefahren der Spielwelt. Sie können dazu gebracht werden, in Fallen zu tappen oder sie könne durch die Waffen der Helden getötet werden. Es gibt viele verschiedene Versionen von Skeletten, die in der Schwierigkeit sie zu töten variieren. 
 
 Skelette erscheinen in 3 Haupttypen:
 
@@ -442,9 +442,9 @@ Skelette erscheinen in 3 Haupttypen:
 
 Das "Big Skeleton" ist ein Monster aus Knochen und Staub, welches entstand als die Artefakte von Körper und Geist mit Sarek, dem Skeleton Wizard, gepaart wurden.
 
-Dieses Skelett findet sich in dunklen, gruseligen Gebieten des Königreiches, z.B. Grabmäler oder Dungeons. Es bewegt sich nicht sonderlich schnell, ist jedoch äußerst geradlinig gestrickt und greift an, bis es niedergestreckt wird. Vor ihm kann nicht geflohen und es kann nicht umgangen werden, da es seine Opfer immer in geschlossenen Räumen einsperrt.
+Dieses Skelett befindet sich in dunklen, gruseligen Gebieten des Königreiches, z.B. Grabmäler oder Dungeons. Es bewegt sich nicht sonderlich schnell, ist jedoch äußerst geradlinig gestrickt und greift an, bis es niedergestreckt wird. Vor ihm kann nicht geflohen und es kann nicht umgangen werden, da es seine Opfer immer in geschlossenen Räumen einsperrt.
 
-Es trägt ein massives Schwert, hat enorme Reichweite und ist daher schwer auf kurze und mittlere Distanz zu besiegen. Es ist schwer gepanzert. Nur der Kopf und die Oberschenkel sind ungeschützt und die einzigen Angriffspunkte, die ihm Schaden zufügen.
+Es trägt ein massives Schwert, hat enorme Reichweite und ist daher schwer auf kurze und mittlere Distanz zu besiegen. Es ist gut gepanzert. Nur der Kopf und die Oberschenkel sind ungeschützt und die einzigen Angriffspunkte, die ihm Schaden zufügen.
 
 ![](https://imgur.com/Wzsjwdo.png)
 
@@ -468,7 +468,7 @@ Sarek ist der letzte und schwerste Boss des Spiels. Er ist ein großes, fliegend
 
 Sarek kann die Lava im Turm ansteigen lassen. Er kann Böse Boxen, Böse Planken und Böse Spikeballs heraufbeschwören und sie dem Spieler in den Weg werfen, während er vor der steigenden Lava in Sicherheit klettert. Er fliegt immer außer Reichweite und kann nicht verletzt werden.
 
-Sarek hat keine Schwächen und kann nicht verletzt werden, bis die Artefakte auf der Turmspitze zusammengeführt werden.
+Sarek hat keine Schwächen und stirbt am Ende, wenn die Artefakte auf er Turmspitze zusammengeführt werden.
 
 ![](https://imgur.com/cFbh3ty.png)
 
