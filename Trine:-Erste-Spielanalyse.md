@@ -90,13 +90,13 @@ Die Mood soll nicht „doom and gloom“, sondern eher märchenhaft sein und an 
 
 ## Völlige Freiheit der Artists
 
-Das Art-Team hatte während der Entwicklung nahezu völlige Freiheit, nur einzelne Deadlines hatten eingehalten zu werden. Falls der Zeitplan nicht eingehalten wurde, wurde nicht gesagt, dass Hauptsache etwas da sein sollte, sondern unfertige Level wurden entweder vollständig fallen gelassen oder gekürzt. Dadurch hatten Artists die Möglichkeit, Levels nach ihrem Ermessen zu polishen – ein Gamble, der sich auszahlte.
+Das Art-Team hatte während der Entwicklung nahezu völlige Freiheit, es wurden nur einzelne Deadlines gestellt diese es einzuhalten galt. Falls der Zeitplan nicht eingehalten wurde, wurde nicht gesagt, dass Hauptsache etwas da sein sollte, sondern unfertige Level wurden entweder vollständig fallen gelassen oder gekürzt. Dadurch hatten Artists die Möglichkeit, Levels nach ihrem Ermessen zu polishen – ein Gamble, der sich auszahlte.
 
-Viele Features wurden ebenfalls durch das Art-Team erdacht. Dies wurde dadurch ermöglicht, dass die Entwicklung von Trine sich eher an einer Vision orientierte als an einem strikten Design. Eines der wichtigsten Features des Art-Teams waren die intelligent anmutenden Skelette, die klettern können und dem Spieler folgen. Dieses Verhalten wurde durch den Level-Designer und den Animator mithilfe simpler Trigger implementiert.
+Viele Features wurden ebenfalls durch das Art-Team erdacht. Dies wurde dadurch ermöglicht, dass die Entwicklung von Trine sich eher an einer Vision orientierte als an einem strikten Design. Eines der wichtigsten Features des Art-Teams waren die intelligent anmutenden Skelette, die klettern können und dem Spieler folgen. Dieses Verhalten wurde durch den Level-Designer und den Animatoren mithilfe simpler Trigger implementiert.
 
-Im Spiel bewegt sich der Spieler auf einer 2D-Plane obwohl die Welt um ihn in 3D gerendert ist. Dies erschafft erstmal einen mehr realistische Welt und vereinfacht das Gameplay. Wodurch Gameplay-Elemente im 2-dimensionalen Raum eingeschränkt bleiben. Somit ist code-technisch einfacher die Charakter-Tools zu implementieren, sowie Gameobjekte mit einer „einfacheren“ Physik fungieren. 
+Im Spiel bewegt sich der Spieler auf einer 2D-Plane obwohl die Welt um ihn in 3D gerendert ist. Dies erschafft erstmal eine mehr realistische Welt und vereinfacht das Gameplay. Wodurch Gameplay-Elemente im 2-dimensionalen Raum eingeschränkt bleiben. Somit ist code-technisch es einfacher die Charakter-Tools zu implementieren, sowie Gameobjekte mit einer „einfacheren“ Physik zu fungieren. 
 
-Es gibt eine Landkarte, die immer den Vorschritt des Spielers aufzeichnet. Das Spiel ist linear gestaltet, bedeutet der Spieler kann nur sich von Punkt A nach Punkt B bewegen, zusätzlich durch die nicht-präsente Hub-World, kann der Spieler von außen ein bereits gespieltes Level nicht neu spielen.
+Es gibt eine Landkarte, die immer den Vorschritt des Spielers aufzeichnet. Das Spiel ist linear gestaltet, bedeutet der Spieler kann sich nur von Punkt A nach Punkt B bewegen, zusätzlich durch die nicht-präsente Hub-World, kann der Spieler von außen ein bereits gespieltes Level nicht neu spielen.
 
 # Konkurrenzanalyse
 
@@ -117,7 +117,7 @@ Trine ist als Action-Adventure-Puzzle-Platform-Sidescroller bei weitem nicht all
 * The Cave
 * …
 
-Es finden sich allein bei der Google Suche „Games like Trine“ Listen mit über 100 Einträgen, der Markt ist in diesem Genre definitiv gesättigt. Um also kein Flop zu sein, brauchen Spiele hier also ein definitives Alleinstellungsmerkmal. Trines Marketing bringt dieses hauptsächlich durch die 3 wechselbaren Charaktere auf den Punkt.
+Es finden sich allein bei der Google Suche „Games like Trine“ Listen mit über 100 Einträgen, der Markt ist in diesem Genre definitiv gesättigt. Um also kein Flop zu sein, brauchen Spiele hier also definitive ein Alleinstellungsmerkmal. Trines Marketing bringt dieses hauptsächlich durch die 3 wechselbaren Charaktere auf den Punkt.
 
 # Kritiken
 
@@ -125,7 +125,7 @@ Trines Bewertungen fallen überwiegend positiv auf.
 
 ![](https://imgur.com/BHAUBUU.png)
 
-Besonders hervorgehoben wird üblicherweise Originalität und die Leistung des Art Teams. Gameplay, wenn auch meistens positiv erwähnt, wird vereinzelt als Negativpunkt aufgezählt. Wenn Programmierqualität und Optimierung angesprochen werden, sind sie meist als Negativpunkt vertreten. 
+Besonders hervorgehoben wird üblicherweise Originalität und die Leistung des Art Teams. Gameplay, wenn auch meistens positiv erwähnt, wird vereinzelt als Negativpunkt aufgezählt. Wenn Programmierqualität und Optimierung angesprochen werden, sind sie meist als Negativpunkte vertreten. 
 
 # Testing
 
