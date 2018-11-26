@@ -38,9 +38,7 @@
 ## Studienleistung
 
 * [Marco Stano](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Marco-Stano)
-
 * [David Mehlen](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-David-Mehlen)
-
 * [Eva Goodnight](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight)
 
 # Designdokument
