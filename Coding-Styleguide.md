@@ -18,6 +18,6 @@
   * Vermeide GameObject.Find("Object") zu nutzen
 
 * Workflow
-  * Jede Funktion muss anhand einer User-Stories oder UML dargestellt werden
-  * Die Zugehörigkeit einer Funktion zum Spiel muss klar im UML/User-Stories klar definiert sein
+  * Jede Funktionalität muss anhand einer User-Storie dargestellt werden
+  * Die Zugehörigkeit einer Funktion zum Spiel muss im UML/User-Stories klar definiert sein
   * Jede einzigartige Funktion soll so gut wie möglich in einzelne Skripts implementiert werden
