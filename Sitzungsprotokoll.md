@@ -757,6 +757,8 @@ Eva Goodnight
 
 *Themen:*
 
+![Vorlesung 27.11.2018](https://user-images.githubusercontent.com/40355411/49076418-420ce880-f239-11e8-902a-6daf52662307.jpeg)
+
 Vorlesung // Besprechung:
 
   * Pitchvorbereitung für MS 4
