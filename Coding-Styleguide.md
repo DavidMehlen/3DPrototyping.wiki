@@ -9,7 +9,7 @@
   * Schreibe pro Zeile nur eine Deklaration oder Anweisung
   * Geschweifte Klammern immer untereinander schreiben
   * Zwischen Funktionen immer ein Zeile frei haben
-  * Jede Funktion kommentieren
+  * Jede Funktion muss kommentiert werden
 
 * Skripts
   * Jede Main Funktion/Feature des Spiels in einem neuen Skript programmieren
