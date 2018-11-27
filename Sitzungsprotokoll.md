@@ -758,6 +758,8 @@ Eva Goodnight
 *Themen:*
 
 Vorlesung // Besprechung:
+
+  * Pitchvorbereitung für MS 4
   * DDD
   * Zeitschätzung
   * Prototyp ersten Content enthalten
