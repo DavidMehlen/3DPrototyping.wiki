@@ -735,5 +735,32 @@ David Mehlen (HomeOffice)
 
 * Assets
   * Nachttisch
+  * Schreibtisch
+  * Regal
+  * Wand & Tapete
+  * Wizard Cube
+  * Cube leicht (2x)
+  * Cube schwer
+  * Knight Schild
 
 * DDD Korrekturlesen
+
+## 27.11.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Themen:*
+
+Vorlesung // Besprechung:
+  * DDD
+  * Zeitschätzung
+  * Prototyp ersten Content enthalten
+
+*Was wurde erledigt:*
+
