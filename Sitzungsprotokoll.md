@@ -743,7 +743,7 @@ David Mehlen (HomeOffice)
   * Cube schwer
   * Knight Schild
 
-* DDD Korrekturlesen
+* Wiki Korrekturlesen
 
 ## 27.11.2018
 
