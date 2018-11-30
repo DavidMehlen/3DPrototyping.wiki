@@ -772,3 +772,20 @@ Eva Goodnight
 
 *Was wurde erledigt:*
 
+## 27.11.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+*Entschuldigt:*
+
+Eva Goodnight
+
+*Was wurde erledigt:*
+
+* ContentComplete-Prototyp verfeinert
+  * Lichtkorrektur
+  * Showstopper-Bugs identifiziert
