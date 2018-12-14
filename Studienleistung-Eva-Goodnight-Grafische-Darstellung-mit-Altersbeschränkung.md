@@ -24,7 +24,9 @@
 
 ![FSK 6](https://user-images.githubusercontent.com/40355411/50033087-661d4780-fff7-11e8-849d-1576121192cb.jpg)
 
-## Auch wenn die FSK für die Filmindustrie gedacht ist, folgen hier ein paar Beispielfilme mit FSK-Freigabe "Ab 6-Jahren":
+## Auch wenn die FSK für die Filmindustrie gedacht ist, folgen hier ein paar Beispielfilme:
+
+### FSK-Freigabe "Ab 6-Jahren":
 
 ![Grinch](https://user-images.githubusercontent.com/40355411/50028483-15562080-fff0-11e8-92fa-e41da1c04e18.jpg)
 
@@ -37,3 +39,12 @@
 ![Scooby Doo](https://user-images.githubusercontent.com/40355411/50028473-1424f380-fff0-11e8-93a5-630fafd1b4a9.jpg)
 
 ![Nightmare before Christmas](https://user-images.githubusercontent.com/40355411/50028472-1424f380-fff0-11e8-86af-e379d8af9e3e.jpg)
+
+### FSK-Freigabe "Ab 12-Jahren":
+
+![Meg](https://user-images.githubusercontent.com/40355411/50035120-a8975200-0000-11e9-8c2b-7ec90749bb6d.jpg)
+
+![Das Geisterschloss](https://user-images.githubusercontent.com/40355411/50035117-a8975200-0000-11e9-8483-5a8eadc5a051.jpg)
+
+![The blair witch project](https://user-images.githubusercontent.com/40355411/50035123-a92fe880-0000-11e9-8127-42810b46a21b.jpg)
+
