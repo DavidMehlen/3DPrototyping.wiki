@@ -1,1 +1,3 @@
-.
+# Das verrückte Labyrinth
+
+## Gliederung
