@@ -10,9 +10,7 @@
 
 ![Enigmatis](https://user-images.githubusercontent.com/40355411/50028466-12f3c680-fff0-11e8-96d6-8402733bfa44.jpg)
 
-![Worms](https://user-images.githubusercontent.com/40355411/50029563-61569480-fff3-11e8-965b-07dcbb95d053.jpg)
-
-![Gave Danger](https://user-images.githubusercontent.com/40355411/50028467-138c5d00-fff0-11e8-8a98-95d7204c6561.jpg)
+![Worms](https://user-images.githubusercontent.com/40355411/50029563-61569480-fff3-11e8-965b-07dcbb95d053.jpg) ![Gave Danger](https://user-images.githubusercontent.com/40355411/50028467-138c5d00-fff0-11e8-8a98-95d7204c6561.jpg)
 
 ## Folgende Spielbeispiele sind mit der USK "Ab 12-Jahren" freigegeben:
 
