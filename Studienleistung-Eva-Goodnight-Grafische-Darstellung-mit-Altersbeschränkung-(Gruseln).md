@@ -7,3 +7,27 @@
 ![Luigis Mansion](https://user-images.githubusercontent.com/40355411/50028468-138c5d00-fff0-11e8-84b9-22a9b07916d2.jpg)
 
 ![Wimmelbild - Gruselbox](https://user-images.githubusercontent.com/40355411/50028464-12f3c680-fff0-11e8-8b90-bb2901fef672.png)
+
+![Enigmatis](https://user-images.githubusercontent.com/40355411/50028466-12f3c680-fff0-11e8-96d6-8402733bfa44.jpg)
+
+![Worms](https://user-images.githubusercontent.com/40355411/50029563-61569480-fff3-11e8-965b-07dcbb95d053.jpg)
+
+![Gave Danger](https://user-images.githubusercontent.com/40355411/50028467-138c5d00-fff0-11e8-8a98-95d7204c6561.jpg)
+
+# Freiwillige Selbstkontrolle der Filmwirtschaft (FSK)
+
+![FSK 6](https://user-images.githubusercontent.com/40355411/50033087-661d4780-fff7-11e8-849d-1576121192cb.jpg)
+
+##Auch wenn die FSK für die Filmindustrie gedacht ist, folgen hier ein paar Beispiele für Filme mit FSK-Freigabe "Ab 6-Jahren":
+
+![Grinch](https://user-images.githubusercontent.com/40355411/50028483-15562080-fff0-11e8-92fa-e41da1c04e18.jpg)
+
+![Corpse Bride](https://user-images.githubusercontent.com/40355411/50028480-14bd8a00-fff0-11e8-972a-d98d4ce2da40.jpg)
+
+![Coraline](https://user-images.githubusercontent.com/40355411/50028479-14bd8a00-fff0-11e8-98e8-311b008f36a1.jpg)
+
+![Casper](https://user-images.githubusercontent.com/40355411/50028478-14bd8a00-fff0-11e8-8f67-5be8817c3b16.jpg)
+
+![Scooby Doo](https://user-images.githubusercontent.com/40355411/50028473-1424f380-fff0-11e8-93a5-630fafd1b4a9.jpg)
+
+![Nightmare before Christmas](https://user-images.githubusercontent.com/40355411/50028472-1424f380-fff0-11e8-86af-e379d8af9e3e.jpg)
