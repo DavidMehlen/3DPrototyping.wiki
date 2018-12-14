@@ -1,6 +1,9 @@
 # USK
 
 * [Leitkriterien der USK für die jugendschutzrechtliche Bewertung von Computer- und Videospielen ](http://www.usk.de/fileadmin/documents/2011-06-27_Leitkriterien_USK.pdf)
+* [USK-Kennzeichen auf Datenträgern und deren Verpackungsformen](http://www.usk.de/fileadmin/documents/Publisher_Bereich/Leitfaden-USK-Kennzeichen.pdf)
+
+![USK](https://user-images.githubusercontent.com/40355411/50033651-b5fd0e00-fff9-11e8-9abc-cce8b3aa71c6.png)
 
 # FSK
 
