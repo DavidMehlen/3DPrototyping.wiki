@@ -2,7 +2,7 @@
 
 ![USK 6](https://user-images.githubusercontent.com/40355411/50029740-18eba680-fff4-11e8-9d4d-fea4647c21f7.jpg)
 
-## Folgende Spielbeispiele sind mit der USK "Ab-Jahren" freigegeben:
+## Folgende Spielbeispiele sind mit der USK "Ab 6-Jahren" freigegeben:
 
 ![Luigis Mansion](https://user-images.githubusercontent.com/40355411/50028468-138c5d00-fff0-11e8-84b9-22a9b07916d2.jpg)
 
@@ -13,6 +13,14 @@
 ![Worms](https://user-images.githubusercontent.com/40355411/50029563-61569480-fff3-11e8-965b-07dcbb95d053.jpg)
 
 ![Gave Danger](https://user-images.githubusercontent.com/40355411/50028467-138c5d00-fff0-11e8-8a98-95d7204c6561.jpg)
+
+## Folgende Spielbeispiele sind mit der USK "Ab 12-Jahren" freigegeben:
+
+![Splatter](https://user-images.githubusercontent.com/40355411/50034651-3aea2680-fffe-11e8-9024-2dac6b873dac.jpg) ![Calling](https://user-images.githubusercontent.com/40355411/50034652-3aea2680-fffe-11e8-896a-5086c95b9891.jpg)
+
+![Sherlock Holmes](https://user-images.githubusercontent.com/40355411/50034653-3aea2680-fffe-11e8-8158-ac470b2ed664.jpg)
+
+
 
 # Freiwillige Selbstkontrolle der Filmwirtschaft (FSK)
 
