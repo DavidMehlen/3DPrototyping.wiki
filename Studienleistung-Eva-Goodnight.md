@@ -13,7 +13,9 @@
   * Handlungsdruck
   * Angst und Bedrohung
 * Abwandlung der Zielgruppe für die Adaption 
-* Grafische Darstellung mit Altersbeschränkung (USK/FSK; Gruseln)
+* Grafische Darstellung mit Altersbeschränkung (Gruseln)
+  * USK
+  * FSK
 * Handlungsanweisung
 * Fazit
 * Quellenverzeichnis 
