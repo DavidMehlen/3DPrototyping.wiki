@@ -2,7 +2,7 @@
 
 ## Gliederung:
 
-* Fragestellung
+* [Fragestellung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Fragenstellung)
 * Recherche zur Zielgruppe des Originalspiels
 * Recherche zur Unterhaltungssoftware Selbstkontrolle (USK)
   * "Ab 6-Jahren"
