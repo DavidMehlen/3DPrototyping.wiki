@@ -18,7 +18,7 @@
 
 ![FSK 6](https://user-images.githubusercontent.com/40355411/50033087-661d4780-fff7-11e8-849d-1576121192cb.jpg)
 
-## Auch wenn die FSK für die Filmindustrie gedacht ist, folgen hier ein paar Beispiele für Filme mit FSK-Freigabe "Ab 6-Jahren":
+## Auch wenn die FSK für die Filmindustrie gedacht ist, folgen hier ein paar Beispielfilme mit FSK-Freigabe "Ab 6-Jahren":
 
 ![Grinch](https://user-images.githubusercontent.com/40355411/50028483-15562080-fff0-11e8-92fa-e41da1c04e18.jpg)
 
