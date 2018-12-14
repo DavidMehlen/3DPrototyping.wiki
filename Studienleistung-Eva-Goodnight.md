@@ -4,7 +4,7 @@
 
 * [Fragestellung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Fragenstellung)
 * [Recherche zur Zielgruppe des Originalspiels](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Recherche-zur-Zielgruppe-des-Originalspiels)
-* Recherche zur Unterhaltungssoftware Selbstkontrolle (USK)
+* [Recherche zur Unterhaltungssoftware Selbstkontrolle (USK)](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Recherche-zur-Unterhaltungssoftware-Selbstkontrolle-(USK))
   * "Ab 6-Jahren"
   * "Ab 12-Jahren"
   * Visuelle Darstellung im Allgemeinen
