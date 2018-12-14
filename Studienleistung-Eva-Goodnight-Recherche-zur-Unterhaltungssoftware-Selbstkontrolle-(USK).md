@@ -16,12 +16,15 @@ Bei Fantasie-setting ist eine an die Realität angelehnte Darstellung eher unwah
 ## Gameplay
 
 Auch das Gameplay wird bei der Einteilung beachtet, denn es ist eine Grundvoraussetzung um Zusammenhänge, sowie Wirkungsfaktoren des Spiels erkennen zu können. Hinzukommt, dass weitere Fragen, rund um die Art und Weise des Spiels, bei der Einteilung beachtet werden (Abschnitt 4.2 Gameplay Absatz 1 der Anlage 1). Durch diese Fragen kann der im und während des Spiels entstehende Handlungsdruck abgeleitet werden. 
+
 Ebenfalls beachtet wird die Aufgabenstellung, die der Spieler während des Spiels bekommt. Hierbei wird besonders auf die Lösungsansätze geachtet, d.h. ob etwas z.B. ausschließlich mit Gewalt oder auch ohne gelöst werden kann. Es wird nicht nur die Aufgabenstellung an sich, sondern auch das Spielziel unter Lupe genommen. D.h. es wird geschaut welche Rolle der Spieler mit seiner Spielfigur einnimmt und ob virtuelle Geschehnisse verlangt werden, die im realen Leben als illegal gelten.  Die Bewertung für die Einteilung in die USK-Bereiche beachtet auch die Art der Eingabegeräte (z.B. Controller), denn hierdurch kann sich ein Spieler mehr oder weniger mit seinem virtuellen „ich“ identifizieren.
 
 ## Atmosphäre
 
 Die Atmosphäre beschreibt die Stimmung, die sich im Spiel einstellt. Sie dient dazu das Spielgeschehen bessre zu vermitteln. Für die USK-Prüfung relevant sind die gestalterischen Mittel, mit welchen eine bestimmte Stimmung erzeugt wird. Durch unterschiedliche Darstellungen können unterschiedliche Stimmungen bzw. Atmosphären geschaffen werden. Darunter fallen Dinge wie: das Spielthema, die immer präsente Storyline, die glaubwürdige Darstellung des Settings, der Immersionsgrad, die gesamte Musikkulisse inkl. Soundeffekten, sowie das Angstpotential, dass durch absichtlich eingeführte Schockmomente erschaffen wird, und vieles mehr. 
+
 So kann man ableiten, dass wenn sich ein Spielgeschehen auf Gewalt fokussiert, es vermutlich eine höhere Altersbeschränkung erhält. Denn die Atmosphäre die überwiegend erzeugt wird, ist eine kämpferische und aggressive. Daraus lässt sich erkennen, dass wenn ein Spiel eine aggressive oder/und eine ängstigende Atmosphäre ausstrahlt, diese höher Eingestuft werden. Denn bei manchen Geschehnissen können Kinder und/ oder Jugendliche durch Störungen geschädigt werden. 
+
 Auch wird bei der Einstufung in die USK-Bereiche der Grad der Immersion berücksichtigt. D.h. je glaubwürdiger die Umgebung erscheint, desto mehr taucht der Spieler in die virtuelle Welt ab. Hier gilt es darauf zu achten, dass der Spieler die distanzierte Wahrnehmung bereits erlernt hat. Denn dann kann der Spieler besser differenzieren zwischen der virtuellen und der realen Welt. 
 
 ## Handlungsdruck
