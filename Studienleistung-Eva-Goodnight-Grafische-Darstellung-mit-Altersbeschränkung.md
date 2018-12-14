@@ -14,7 +14,7 @@
 
 ## Folgende Spielbeispiele sind mit der USK "Ab 12-Jahren" freigegeben:
 
-![Splatter](https://user-images.githubusercontent.com/40355411/50034651-3aea2680-fffe-11e8-9024-2dac6b873dac.jpg) ![Calling](https://user-images.githubusercontent.com/40355411/50034652-3aea2680-fffe-11e8-896a-5086c95b9891.jpg)
+![Splatter](https://user-images.githubusercontent.com/40355411/50034651-3aea2680-fffe-11e8-9024-2dac6b873dac.jpg) ![Calling](https://user-images.githubusercontent.com/40355411/50034652-3aea2680-fffe-11e8-896a-5086c95b9891.jpg) ![The Nightfall](https://user-images.githubusercontent.com/40355411/50034813-f6ab5600-fffe-11e8-93a1-23c647c5dd2d.jpg)
 
 ![Sherlock Holmes](https://user-images.githubusercontent.com/40355411/50034653-3aea2680-fffe-11e8-8158-ac470b2ed664.jpg)
 
