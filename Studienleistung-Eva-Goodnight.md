@@ -20,7 +20,7 @@
 * [Grafische Darstellung mit Altersbeschränkung (Gruseln)](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Grafische-Darstellung-mit-Altersbeschr%C3%A4nkung-(Gruseln))
   * USK
   * FSK
-* [Handlungsanweisung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Handlungsanweisung)
+* [Handlungsempfehlung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Handlungsempfehlung)
 * [Fazit](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Fazit)
 * [Quellenverzeichnis](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Quellenverzeichnis)
 * [Bildverzeichnis](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Bildverzeichnis)
