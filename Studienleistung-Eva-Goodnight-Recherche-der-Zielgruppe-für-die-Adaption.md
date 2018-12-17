@@ -4,14 +4,20 @@ Aus meinen Recherchen zum originalen Brettspiel entnehme ich, dass es bestens f�
 
 Somit lässt sich sagen, dass das verrückte Labyrinth ein Kinder- und Familienspiel ist.
 
-Dieses Ergebnis stellt jedoch eine große Herausforderung dar, da wir uns dazu entschieden haben eine PC Adaption zu machen. Das Hauptproblem, dass dadurch nun entsteht ist, dass sich für eine PC Adaption die Zielgruppe verändert. Wenn ich also davon ausgehe, dass wie auf der Verpackung angegeben, das Alter der Zielgruppe beim Brettspiel zwischen 8-99 liegt, stoße ich bereits hier auf das erste Problem. Denn wie ich durch meine Recherchen herausgefunden habe, sind es nur 51 % der 61-jährigen und älter, die einen PC nutzen.(1) Das heißt jedoch nicht das diese Leute auch am PC spielen. Allein durch diesen Fakt, verändert sich das Alter der Zielgruppe. Bei weiteren Recherchen habe ich dazu noch herausgefunden, dass das Durchschnittsalter in Deutschland bei PC-Spielern ca. bei 36,1 Jahren liegt.(2) 
+Dieses Ergebnis stellt jedoch eine große Herausforderung dar, da wir uns dazu entschieden haben eine PC Adaption zu machen. Das Hauptproblem, dass dadurch nun entsteht ist, dass sich für eine PC Adaption die Zielgruppe verändert. Wenn ich also davon ausgehe, dass wie auf der Verpackung angegeben, das Alter der Zielgruppe beim Brettspiel zwischen 8-99 liegt, stoße ich bereits hier auf das erste Problem. Denn wie ich durch meine Recherchen herausgefunden habe, sind es nur 51 % der 61-jährigen und älter, die einen PC nutzen.(1) Das heißt jedoch nicht das diese Leute auch am PC spielen. Allein durch diesen Fakt, verändert sich das Alter der Zielgruppe. Bei weiteren Recherchen habe ich dazu noch herausgefunden, dass das Durchschnittsalter in Deutschland bei PC-Spielern ca. bei 36,1 Jahren liegt.(2) Somit erschließt sich, dass wir nicht das Alter der Originalzielgruppe übernehmen können, sondern das Höchstalter verjüngen müssen.
 
 ![PC-Nutzung](https://user-images.githubusercontent.com/40355411/50121023-c4486580-0257-11e9-9121-2344e980217a.PNG)
 ![PC-Nutzung 2017](https://user-images.githubusercontent.com/40355411/50121024-c4486580-0257-11e9-9145-94fc52edaab8.PNG)
 ![PC-Nutzung 2008](https://user-images.githubusercontent.com/40355411/50121025-c4486580-0257-11e9-8bfd-22817331bfe1.PNG)
 ![PC-Spieler](https://user-images.githubusercontent.com/40355411/50121026-c4486580-0257-11e9-9ad9-c4acc40d1408.PNG)
 
-Dies gab ebenfalls Anlass, unsere Zielgruppe genauer einzugrenzen und entsprechend anzupassen. Um die Bedürfnisse unserer neuen Zielgruppe besser bestimmen zu können, habe ich überlegt, welche Bedürfnisse unsere Spieladaption bei den Spielern stillen könnte. Dazu habe ich versucht, anhand des Bartel Models, eine Spieleranalyse durchzuführen, welche wie folgt aussieht:
+Dies gab ebenfalls Anlass, unsere Zielgruppe noch genauer eingrenzen und entsprechend anzupassen zu wollen. 
+
+Nun ergab sich eine weitere Frage aus obiger Recherche:
+
+** Welche Bedürfnisse muss unsere Spieladaption erfüllen? **
+
+Um diese Frage beantworten zu können, habe ich überlegt, welche Bedürfnisse unsere Spieladaption bei den Spielern stillen müsste. Dazu habe ich versucht, anhand des Bartel Models, eine Spieleranalyse durchzuführen, welche wie folgt aussieht:
 
 ![Bartel Model](https://user-images.githubusercontent.com/40355411/50120992-aa0e8780-0257-11e9-82b2-bcc34f7b6d99.png)
 
@@ -32,7 +38,7 @@ In Bezug auf den Kern unseres Spiels lässt sich die Aufteilung der verschiedene
 
 Was man jedoch zu bedenken geben muss, ist dass das Bartel Model eher für MMORPG geeignet ist, statt für, in diesem Fall, Brettspiele.
 
-Daher lässt sich nur schwer abschätzen in wie weit sich das Modell an den Bedürfnissen des Spielers eines Brettspiels orientiert. Um sicher zu gehen haben ich mir die Rezensionen, Kommentare und Empfehlungen vom Originalspiel nochmal zu Hand genommen, um zu sehen was die Spieler für Bedürfnisse nennen und welche von ihnen gedeckt werden. Daraus ergaben sich dann folgende Bedürfnisse: 
+Daher lässt sich nur schwer abschätzen in wie weit sich das Modell an den Bedürfnissen des Spielers eines Brettspiels orientiert. Um sicher zu gehen haben ich mir die Rezensionen, Kommentare und Empfehlungen vom Originalspiel nochmal zu Hand genommen, um zu sehen was die Spieler für Bedürfnisse nennen und welche von ihnen erfüllt werden. Daraus ergaben sich dann folgende Bedürfnisse: 
 
 * Puzzle verlangen
 * Erfolgserlebnisse
