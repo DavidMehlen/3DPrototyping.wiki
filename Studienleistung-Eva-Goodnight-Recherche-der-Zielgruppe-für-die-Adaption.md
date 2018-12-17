@@ -40,3 +40,5 @@ Daher l채sst sich nur schwer absch채tzen in wie weit sich das Modell an den Bed�
 * Ehrgeiz
 * Interaktion
 * Bei Eltern der Bezug zur eigenen Kindheit
+
+Dies bedeutet nun f체r unsere Adaption, dass wir diese Bed체rfnisse ebenfalls befriedigen m체ssen. Denn diese Bed체rfnisse sind ausschlaggebend f체r "Das verr체ckte Labyrinth".
