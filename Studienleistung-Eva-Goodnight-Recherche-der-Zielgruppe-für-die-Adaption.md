@@ -13,6 +13,8 @@ Dieses Ergebnis stellt jedoch eine große Herausforderung dar, da wir uns dazu e
 
 Dies gab ebenfalls Anlass, unsere Zielgruppe noch genauer eingrenzen und entsprechend anzupassen zu wollen. 
 
+__________________________________________________________________________________________________________________________
+
 Nun ergab sich eine weitere Frage aus obiger Recherche:
 
 #### **Welche Bedürfnisse muss unsere Spieladaption erfüllen?**
