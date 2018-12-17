@@ -23,13 +23,14 @@ Um diese Frage beantworten zu können, habe ich überlegt, welche Bedürfnisse u
 
 ![Bartel Model](https://user-images.githubusercontent.com/40355411/50120992-aa0e8780-0257-11e9-82b2-bcc34f7b6d99.png)
 
-
 Das Bartles Modell unterscheidet Spieler anhand ihrer Spieleigenschaften bzw. Spielvorlieben. Sie werden in 4 Gruppen eingeteilt:
 
 * Die Achiever: Das sind die Spieler, die am liebsten schnell und vollständig mit vielen Achievements ein Spiel beenden möchten.
 * Die Explorer: Das sind die Spieler, die die ganze Spielwelt erkunden wollen um deren Gegebenheiten vollständig zu verstehen.
 * Die Socializer: Das sind die Spieler, die am liebsten mit anderen Spielern interagieren. Ihnen sind enge Beziehungen zu den anderen Spielern wichtiger als das Vorankommen im Spiel.
 * Die Killer: Das sind die Spieler, die im ständigen Wettkampf mit anderen stehen und diese dominieren. Sie wollen immer Gewinnen und weitaus besser sein als alle anderen.
+
+
 
 In Bezug auf den Kern unseres Spiels lässt sich die Aufteilung der verschiedenen Spielertypen wie folgt auflisten:
 
