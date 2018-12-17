@@ -1,4 +1,4 @@
-## Recherche zur Zielgruppe des Originalspiels
+## Recherche zur Zielgruppe des Originalspiels:
 
 (1) https://www.reich-der-spiele.de/Autoren/MaxJKobbert (14.12.2018, 14:07 Uhr)
 
@@ -6,7 +6,7 @@
 
 (3) http://www.usk.de/fileadmin/documents/2011-06-27_Leitkriterien_USK.pdf (14.12.2018; 15:38 Uhr)
 
-## Recherche der Zielgruppe für die Adaption
+## Recherche der Zielgruppe für die Adaption:
 
 (1) https://de.statista.com/statistik/daten/studie/3104/umfrage/quote-der-computernutzung-in-deutschland-nach-altersgruppen-seit-2008/ (17.12.2018, 23:54 Uhr)
 
