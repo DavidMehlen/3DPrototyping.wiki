@@ -7,8 +7,10 @@ Betrachten wir noch einmal die Ausgangsfrage:
 
 **Können wir die Zielgruppe, in Bezug auf das veränderte Setting und der PC Adaption, vom Originalspiel beibehalten?**
 
-Was ich bereits sagen kann ist, dass sich die Zielgruppe verändert und bei der Ausarbeitung der PC-Adaption nachstehende Dinge beachtet werden müssen.
+Was ich bereits sagen kann ist, dass sich die Zielgruppe verändert. Um die Frage aber vollständig beantworten zu können, werde ich sämtliche Ergebnisse hier zusammentragen.
 
-## Grafische Variantenbildung:
+Bei Ausarbeitung der PC-Adaption müssen nachstehende Dinge beachtet werden:
+
+## Grafische Variantenbildung (Ableitung aus der USK:
 
 ## Veränderung des Zielgruppenalters:
