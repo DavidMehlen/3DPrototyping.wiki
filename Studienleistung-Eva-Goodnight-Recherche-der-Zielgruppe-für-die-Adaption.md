@@ -7,9 +7,13 @@ Somit lässt sich sagen, dass das verrückte Labyrinth ein Kinder- und Familiens
 Dieses Ergebnis stellt jedoch eine große Herausforderung dar, da wir uns dazu entschieden haben eine PC Adaption zu machen. Das Hauptproblem, dass dadurch nun entsteht ist, dass sich für eine PC Adaption die Zielgruppe verändert. Wenn ich also davon ausgehe, dass wie auf der Verpackung angegeben, das Alter der Zielgruppe beim Brettspiel zwischen 8-99 liegt, stoße ich bereits hier auf das erste Problem. Denn wie ich durch meine Recherchen herausgefunden habe, sind es nur 51 % der 61-jährigen und älter, die einen PC nutzen.(1) Das heißt jedoch nicht das diese Leute auch am PC spielen. Allein durch diesen Fakt, verändert sich das Alter der Zielgruppe. Bei weiteren Recherchen habe ich dazu noch herausgefunden, dass das Durchschnittsalter in Deutschland bei PC-Spielern ca. bei 36,1 Jahren liegt.(2) Somit erschließt sich, dass wir nicht das Alter der Originalzielgruppe übernehmen können, sondern das Höchstalter verjüngen müssen.
 
 ![PC-Nutzung](https://user-images.githubusercontent.com/40355411/50121023-c4486580-0257-11e9-9121-2344e980217a.PNG)
+(1)
 ![PC-Nutzung 2017](https://user-images.githubusercontent.com/40355411/50121024-c4486580-0257-11e9-9145-94fc52edaab8.PNG)
+(1)
 ![PC-Nutzung 2008](https://user-images.githubusercontent.com/40355411/50121025-c4486580-0257-11e9-8bfd-22817331bfe1.PNG)
+(1)
 ![PC-Spieler](https://user-images.githubusercontent.com/40355411/50121026-c4486580-0257-11e9-9ad9-c4acc40d1408.PNG)
+(2)
 
 Dies gab ebenfalls Anlass, unsere Zielgruppe noch genauer eingrenzen und entsprechend anzupassen zu wollen. 
 
