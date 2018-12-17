@@ -40,8 +40,3 @@ Daher lässt sich nur schwer abschätzen in wie weit sich das Modell an den Bed�
 * Ehrgeiz
 * Interaktion
 * Bei Eltern der Bezug zur eigenen Kindheit
-
-Diese 
-
-
-
