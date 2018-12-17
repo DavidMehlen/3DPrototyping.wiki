@@ -39,7 +39,7 @@ Daher lässt sich nur schwer abschätzen in wie weit sich das Modell an den Bed�
 * Lerneffekt
 * Ehrgeiz
 * Interaktion
-(* Bei Eltern der Bezug zur eigenen Kindheit)
+* Bei Eltern der Bezug zur eigenen Kindheit
 
 Diese 
 
