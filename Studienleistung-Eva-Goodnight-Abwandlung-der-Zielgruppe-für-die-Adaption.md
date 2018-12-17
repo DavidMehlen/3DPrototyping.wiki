@@ -1,6 +1,6 @@
 Bei der Besprechung zur Zielgruppenanalyse ist uns aufgefallen, dass wir bei unserer Adaption des Spiels die Zielgruppe verändern müssten.
 
-Aus unseren Recherchen entnehmen wir zum originalen Brettspiel, dass es bestens für Kinder geeignet ist. Es wird gerne mit der ganzen Familie gespielt und es wird als zeitloser Klassiker beschrieben. Darüber hinaus ist die Anpassbarkeit des Spiels perfekt für den gewollten Lerneffekt.
+Aus unseren Recherchen entnehmen wir zum originalen Brettspiel, dass es bestens für Kinder und Familien geeignet ist. Es wird gerne mit der ganzen Familie gespielt und es wird als zeitloser Klassiker beschrieben. Darüber hinaus ist die Anpassbarkeit des Spiels perfekt für den gewollten Lerneffekt.
 
 Somit lässt sich sagen, dass das verrückte Labyrinth ein Familienspiel ist.
 
