@@ -15,7 +15,7 @@ Dies gab ebenfalls Anlass, unsere Zielgruppe noch genauer eingrenzen und entspre
 
 Nun ergab sich eine weitere Frage aus obiger Recherche:
 
-**Welche Bedürfnisse muss unsere Spieladaption erfüllen?**
+#### **Welche Bedürfnisse muss unsere Spieladaption erfüllen?**
 
 Um diese Frage beantworten zu können, habe ich überlegt, welche Bedürfnisse unsere Spieladaption bei den Spielern stillen müsste. Dazu habe ich versucht, anhand des Bartel Models, eine Spieleranalyse durchzuführen, welche wie folgt aussieht:
 
