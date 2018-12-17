@@ -17,9 +17,13 @@ Dies gab ebenfalls Anlass, unsere Zielgruppe genauer einzugrenzen und entspreche
 
 
 Das Bartles Modell unterscheidet Spieler anhand ihrer Spieleigenschaften bzw. Spielvorlieben. Sie werden in 4 Gruppen eingeteilt:
+
 • Die Achiever: Das sind die Spieler, die am liebsten schnell und vollständig mit vielen Achievements ein Spiel beenden möchten.
+
 • Die Explorer: Das sind die Spieler, die die ganze Spielwelt erkunden wollen um deren Gegebenheiten vollständig zu verstehen.
+
 • Die Socializer: Das sind die Spieler, die am liebsten mit anderen Spielern interagieren. Ihnen sind enge Beziehungen zu den anderen Spielern wichtiger als das Vorankommen im Spiel.
+
 • Die Killer: Das sind die Spieler, die im ständigen Wettkampf mit anderen stehen und diese dominieren. Sie wollen immer Gewinnen und weitaus besser sein als alle anderen.
 
 Was man jedoch zu bedenken geben muss, ist dass das Bartel Model eher für MMORPG geeignet ist, statt für, in diesem Fall, Brettspiele.
