@@ -18,15 +18,19 @@ Dies gab ebenfalls Anlass, unsere Zielgruppe genauer einzugrenzen und entspreche
 
 Das Bartles Modell unterscheidet Spieler anhand ihrer Spieleigenschaften bzw. Spielvorlieben. Sie werden in 4 Gruppen eingeteilt:
 
-• Die Achiever: Das sind die Spieler, die am liebsten schnell und vollständig mit vielen Achievements ein Spiel beenden möchten.
-
-• Die Explorer: Das sind die Spieler, die die ganze Spielwelt erkunden wollen um deren Gegebenheiten vollständig zu verstehen.
-
-• Die Socializer: Das sind die Spieler, die am liebsten mit anderen Spielern interagieren. Ihnen sind enge Beziehungen zu den anderen Spielern wichtiger als das Vorankommen im Spiel.
-
-• Die Killer: Das sind die Spieler, die im ständigen Wettkampf mit anderen stehen und diese dominieren. Sie wollen immer Gewinnen und weitaus besser sein als alle anderen.
+* Die Achiever: Das sind die Spieler, die am liebsten schnell und vollständig mit vielen Achievements ein Spiel beenden möchten.
+* Die Explorer: Das sind die Spieler, die die ganze Spielwelt erkunden wollen um deren Gegebenheiten vollständig zu verstehen.
+* Die Socializer: Das sind die Spieler, die am liebsten mit anderen Spielern interagieren. Ihnen sind enge Beziehungen zu den anderen Spielern wichtiger als das Vorankommen im Spiel.
+* Die Killer: Das sind die Spieler, die im ständigen Wettkampf mit anderen stehen und diese dominieren. Sie wollen immer Gewinnen und weitaus besser sein als alle anderen.
 
 Was man jedoch zu bedenken geben muss, ist dass das Bartel Model eher für MMORPG geeignet ist, statt für, in diesem Fall, Brettspiele.
+
+In Bezug auf den Kern unseres Spiels lässt sich die Aufteilung der verschiedenen Spielertypen wie folgt auflisten:
+
+* Der Achiever will schnellstmöglich seine Schatzkarten abarbeiten.
+* Der Explorer würde am liebsten sich einen langen Weg bauen, der über das ganze Spielfeld geht.
+* Dem Socializer ist die Freude am Spiel bzw. der harmonische Umgang der Mitspieler wichtiger als zu gewinnen.
+* Der Killer will ähnlich wie der Achiever, schnellstmöglich das Spiel beenden, jedoch steht für ihn noch das Wege verbauen im Vordergrund.
 
 Daher lässt sich nur schwer abschätzen in wie weit sich das Modell an den Bedürfnissen des Spielers eines Brettspiels orientiert. Um sicher zu gehen haben ich mir die Rezensionen, Kommentare und Empfehlungen vom Originalspiel nochmal zu Hand genommen, um zu sehen was die Spieler für Bedürfnisse nennen und welche von ihnen gedeckt werden. Daraus ergaben sich dann folgende Bedürfnisse: 
 
