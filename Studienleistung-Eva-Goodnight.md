@@ -16,7 +16,7 @@
   * Atmosphäre
   * Handlungsdruck
   * Angst und Bedrohung
-* [Abwandlung der Zielgruppe für die Adaption](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Abwandlung-der-Zielgruppe-f%C3%BCr-die-Adaption) 
+* [Recherche der Zielgruppe für die Adaption](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Recherche-der-Zielgruppe-f%C3%BCr-die-Adaption) 
 * [Grafische Darstellung mit Altersbeschränkung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Grafische-Darstellung-mit-Altersbeschr%C3%A4nkung)
   * USK
   * FSK
