@@ -1,7 +1,6 @@
 ## Recherche zur Zielgruppe des Originalspiels:
 
 (1) 
-
 * http://www.superfred.de/dasverruecktelabyrinth.html
 * http://www.brettspiele-report.de/das-verrueckte-labyrinth/ 
 * https://www.spiele-offensive.de/Spiel/Das-Labyrinth-der-Meister-1000123.html
