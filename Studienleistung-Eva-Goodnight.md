@@ -21,6 +21,7 @@
   * USK
   * FSK
 * [Handlungsempfehlung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Handlungsempfehlung)
+  * Variantenbildung anhand der Recherche
 * [Fazit](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Fazit)
 * [Quellenverzeichnis](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Quellenverzeichnis)
 * [Bildverzeichnis](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Bildverzeichnis)
