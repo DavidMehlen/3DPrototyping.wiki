@@ -30,7 +30,7 @@ Aus den USK Leitkriterien und der Recherche zur Zielgruppe für die Adaption, ka
 
 Um die grafischen Richtlinien der USK einzuhalten, müssen wir bei unserer Adaption die Leitkriterien für die USK einbeziehen. Denn wenn wir sagen das Spiel ist ab 8 Jahren spielbar, so fällt es in den Bereich "ab 6-Jahren", dieser bezieht sich auf Kinder zwischen 6 und 11 Jahren. Somit können wir den "Gruselfaktor" nicht zu gruselig halten. Deshaln folgen nun ein paar Bildbeispiele in wie weit der "Gruselfaktor" grafisch ausgearbeitet werden darf und wie etwas auf keinen Fall dargestellt werden darf.
 
-**Erlaubt:**
+### Erlaubt:
 
 ![Geister](https://user-images.githubusercontent.com/40355411/50158677-0d8aca80-02d5-11e9-91f5-b428010aef2e.jpg)
 [1] Luigi's Mansion; Geister 
@@ -57,8 +57,8 @@ Spinnen können mit oder ohne Gesicht dargestellt werden, wenn ihnen ein Gesicht
 ![Kürbis freundlich](https://user-images.githubusercontent.com/40355411/50164857-07e8b100-02e4-11e9-80cf-79323385be1f.jpg)
 [6]
 
-
-**Nicht erlaubt:**
+__________________________________________________________________________________________________________________________
+### Nicht erlaubt:
 
 ![Menschlichergeist](https://user-images.githubusercontent.com/40355411/50161496-411d2300-02dc-11e9-833c-7299b8f5f9e1.jpg)
 [7] Geist in Menschengestalt
