@@ -19,8 +19,7 @@ Aus den USK Leitkriterien und der Recherche zur Zielgruppe für die Adaption, ka
 
 **Alter:** 8-60 Jahren
 
-**Bedürfnisse:**  Puzzle verlangen, Erfolgserlebnisse, Lerneffekt, Ehrgeiz, Interaktion und bei Eltern der Bezug zur 
-                  
+**Bedürfnisse:**  Puzzle verlangen, Erfolgserlebnisse, Lerneffekt, Ehrgeiz, Interaktion und bei Eltern der Bezug zur
                   eigenen Kindheit
 
 ## Grafische Variantenbildung (Ableitung aus der USK:
