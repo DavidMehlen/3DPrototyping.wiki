@@ -89,11 +89,9 @@ _"Wie weit können wir uns nach rechts bewegen, bevor die gestalterische Essenz 
 
 Um diese Frage zu beantworten, bewerten wir jede Idee nach Einhaltung der Essenz (Märchannarrative & USP), ihren Aesthetics und ihrer Ökonomie. Mit Aesthetics ist gemeint, dass Setting, Story und Artstyle ganz natürlich ein schlüssiges Ganzes geben. Mit Ökonomie ist in diesem Fall schlicht der minimal aufzubringende Arbeitsaufwand gemeint, um eine nicht-visionsgefährdende Qualität zu gewährleisten.
 
-Konkret bedeutet dies, dass wir einen Zusammenschluss aus Setting, Story und Artstyle suchen, welcher alle der folgenden Kriterien erfüllt:
+![](https://imgur.com/VLllOIP.png)
 
-* Er soll eine Märchennarrative ganz natürlich unterstützen.
-* Er soll eine Story, in der 3 Helden die Hauptrolle spielen, schlüssig beherbergen können.
-* Sein Artstyle muss "passen" und gleichzeitig minimalen Aufwand verlangen.
+Konkret bedeutet dies, dass wir einen Zusammenschluss aus Setting, Story und Artstyle suchen, welcher diese Kriterien erfüllt.
 
-## Erste Ideen
+# Varianten
 
