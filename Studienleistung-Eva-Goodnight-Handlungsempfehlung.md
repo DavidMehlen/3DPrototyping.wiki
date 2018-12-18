@@ -38,7 +38,6 @@ Was wäre ein Halloweensetting ohne Geister?
 [1]
 
 ![Geisterhund](https://user-images.githubusercontent.com/40355411/50158675-0cf23400-02d5-11e9-8ef7-0eaffb2510b0.jpg)
-
 [2]
 
 **Nicht erlaubt:**
