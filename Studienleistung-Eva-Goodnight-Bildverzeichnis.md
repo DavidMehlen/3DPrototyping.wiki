@@ -9,6 +9,12 @@
 
 ## Handlungsempfehlung
 
-[1] https://www.google.com/search?biw=1920&bih=920&tbm=isch&sa=1&ei=2QAZXJP8HsybsAf-1pPQBw&q=Luigi%C2%B4s+masion+geistre&oq=Luigi%C2%B4s+masion+geistre&gs_l=img.3...2470.5226..5267...2.0..1.293.743.7j0j1......1....1..gws-wiz-img.jMFhX89ucNA#imgrc=wXNVqzVqkkEy8M:
+[1] https://www.google.com/search?biw=1920&bih=920&tbm=isch&sa=1&ei=2QAZXJP8HsybsAf-1pPQBw&q=Luigi%C2%B4s+masion+geistre&oq=Luigi%C2%B4s+masion+geistre&gs_l=img.3...2470.5226..5267...2.0..1.293.743.7j0j1......1....1..gws-wiz-img.jMFhX89ucNA#imgrc=wXNVqzVqkkEy8M: (18.12.2018, 15:30 Uhr)
 
-[2] https://www.google.com/search?biw=1920&bih=920&tbm=isch&sa=1&ei=2QAZXJP8HsybsAf-1pPQBw&q=Luigi%C2%B4s+masion+geistre&oq=Luigi%C2%B4s+masion+geistre&gs_l=img.3...2470.5226..5267...2.0..1.293.743.7j0j1......1....1..gws-wiz-img.jMFhX89ucNA#imgrc=7a4yNfcBxp3vBM:
+[2] https://www.google.com/search?biw=1920&bih=920&tbm=isch&sa=1&ei=2QAZXJP8HsybsAf-1pPQBw&q=Luigi%C2%B4s+masion+geistre&oq=Luigi%C2%B4s+masion+geistre&gs_l=img.3...2470.5226..5267...2.0..1.293.743.7j0j1......1....1..gws-wiz-img.jMFhX89ucNA#imgrc=7a4yNfcBxp3vBM: (18.12.2018, 15:30 Uhr)
+
+[3] https://www.google.com/search?biw=1920&bih=920&tbm=isch&sa=1&ei=TQgZXInZGMPjsAeukp3oDw&q=geister&oq=geister&gs_l=img.3..35i39l2j0i67l3j0l5.46942.47651..49819...0.0..0.58.112.2......1....1..gws-wiz-img.b9sfXEE9Whs#imgrc=yOgE0OONvH-SyM:
+
+[4] https://www.google.com/search?q=hunde+geister&tbm=isch&tbs=rimg:CXCkeu_1YA5LkIjgUY3FLTcFeTtOKKUPf9KLgD7zRX77zGUlOhcipB4UaaaImEX_13MZa5t55lUaXfs7qRRGJPuDbRzSoSCRRjcUtNwV5OEWXzkT7LxZYBKhIJ04opQ9_10ouARRj0x-jTBzQwqEgkPvNFfvvMZSRH1YMPRPsdzsCoSCU6FyKkHhRppEdKSUyGaU1dOKhIJoiYRf_1cxlrkRcHVLsErm_1hQqEgm3nmVRpd-zuhGVyL63oqALhioSCZFEYk-4NtHNEY14PwMkIrrI&tbo=u&sa=X&ved=2ahUKEwi05cfoz6nfAhXSyqQKHQGRAgsQ9C96BAgBEBs&biw=1920&bih=920&dpr=1#imgrc=qHqzwWLBY-UbnM:
+
+[5]
