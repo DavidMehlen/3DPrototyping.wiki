@@ -121,10 +121,27 @@ Wir prüfen gemäß unserer Kriterien:
 * **Ist mit dem Artstyle akzeptable Qualität in kurzer Zeit erreichbar?**
   * Nein. Pixel-Art ist überraschend aufwendig und die Übersetzung von 2D-Pixel-Art in 3D-Modell gestaltet sich schwierig.
 
-Damit hat diese Idee die Prüfung nicht bestanden und wird verworfen.
+Damit hat diese Idee die Prüfung nicht bestanden und wird verworfen. Wir haben gelernt, dass wir nicht weit genug abstrahiert haben.
 
 ## "Shapes & Colors" wörtlich genommen?
 
 ![](https://imgur.com/fIF5xru.png)
 
 ![](https://imgur.com/q1uSWKB.png)
+
+Eine weitere Idee war, es auf die Spitze zu treiben und Trine bis zur Unkenntlichkeit zu abstrahieren. Nach dem Vorbild von Tetris und Co. würde das gesamte Spiel nur auf Formen und Farben basieren. Der Spieler wäre dann in der Lage, seine Form und Farbe an den Charakteren von Trine angelehnt zu ändern. Jede Form hätte andere Eigenschaften und Fähigkeiten, wodurch wir versuchen würden, die USP aufzugreifen.
+
+Wir prüfen:
+
+* **Unterstützt das Setting intuitiv eine Märchennarrative?**
+  * Nein. Dies zeigte internes und externes Feedback.
+* **Bleibt der Wiedererkennungswert erhalten?**
+  * Nein. Dies zeigte insbesondere externes Feedback.
+* **Passt der Artstyle in das große Ganze?**
+  * Ja.
+* **Ist der Artstyle in der Lage, die Vision unmissverständlich darzustellen?**
+  * Nein. Zu viel Interpretationsspielraum.
+* **Ist mit dem Artstyle akzeptable Qualität in kurzer Zeit erreichbar?**
+  * Ja, Formen und Farben sind aufwandsarm realisierbar.
+
+Damit hat diese Idee die Prüfung nicht bestanden und wird verworfen. Wir haben gelernt, dass wir zu weit abstrahiert haben.
