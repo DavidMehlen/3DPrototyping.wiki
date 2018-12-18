@@ -106,7 +106,7 @@ Da Trine nur an der letzten Frage scheitert, war unsere erste Idee, das Mittelal
 
 ![](https://imgur.com/gpI3r1Z.png)
 
-**Prüfung:**
+Wir prüfen gemäß unserer Kriterien:
 
 * **Unterstützt das Setting intuitiv eine Märchennarrative?**
   * Ja, das romantisierte Mittelalter ist klassischer Schauplatz von Märchenerzählungen.
@@ -118,3 +118,8 @@ Da Trine nur an der letzten Frage scheitert, war unsere erste Idee, das Mittelal
   * Nein. Pixel-Art ist überraschend aufwendig und die Übersetzung von 2D-Pixel-Art in 3D-Modell gestaltet sich schwierig.
 
 Damit hat diese Idee die Prüfung nicht bestanden und wird verworfen.
+
+## "Shapes & Colors" wörtlich genommen?
+
+![](https://imgur.com/eHJekY0.png)
+
