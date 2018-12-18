@@ -17,9 +17,9 @@ Bei Ausarbeitung der PC-Adaption müssen nachstehende Dinge beachtet werden:
 
 Um die grafischen Richtlinien der USK einzuhalten, müssen wir bei unserer Adaption die Leitkriterien für die USK einbeziehen. Denn wenn wir sagen das Spiel ist ab 8 Jahren spielbar, so fällt es in den Bereich "ab 6-Jahren", dieser bezieht sich auf Kinder zwischen 6 und 11 Jahren. Somit können wir den "Gruselfaktor" nicht zu gruselig halten. Deshaln folgen nun ein paar Bildbeispiele in wie weit der "Gruselfaktor" grafisch ausgearbeitet werden darf und wie etwas auf keinen Fall dargestellt werden darf.
 
-**Richtig:**
+**Erlaubt:**
 
 
 
-**Falsch:**
+**Nicht erlaubt:**
 
