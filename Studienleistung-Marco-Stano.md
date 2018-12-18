@@ -44,3 +44,7 @@ Eine eigene, wissenschaftliche Bestimmung der Zielgruppe ist ebenfalls nicht mö
 
 ## Das Gamer Motivation Model
 
+Unsere Recherche hat gezeigt, dass der Versuch, Menschen und ihre ungefähren und Wechseln unterworfenen Vorlieben der Unterhaltung zu klassifizieren, für uns hinfällig ist. Stattdessen richten wir unseren Blick direkt auf das Spiel und stellen folgende Frage:
+
+_"Welche Bedürfnisse erfüllt dieses Spiel?"_
+
