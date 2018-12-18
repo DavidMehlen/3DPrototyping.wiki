@@ -19,10 +19,9 @@ Aus den USK Leitkriterien und der Recherche zur Zielgruppe für die Adaption, ka
 
 **Alter:** 8-60 Jahren
 
-**Bedürfnisse:**  Puzzle verlangen, Erfolgserlebnisse, Lerneffekt, Ehrgeiz, Interaktion und bei Eltern der Bezug zur
-                  eigenen Kindheit
+**Bedürfnisse:**  Puzzle verlangen, Erfolgserlebnisse, Lerneffekt, Ehrgeiz, Interaktion und bei Eltern der Bezug zur eigenen Kindheit
 
-## Grafische Variantenbildung (Ableitung aus der USK:
+## Grafische Variantenbildung (Ableitung aus der USK):
 
 Um die grafischen Richtlinien der USK einzuhalten, müssen wir bei unserer Adaption die Leitkriterien für die USK einbeziehen. Denn wenn wir sagen das Spiel ist ab 8 Jahren spielbar, so fällt es in den Bereich "ab 6-Jahren", dieser bezieht sich auf Kinder zwischen 6 und 11 Jahren. Somit können wir den "Gruselfaktor" nicht zu gruselig halten. Deshaln folgen nun ein paar Bildbeispiele in wie weit der "Gruselfaktor" grafisch ausgearbeitet werden darf und wie etwas auf keinen Fall dargestellt werden darf.
 
