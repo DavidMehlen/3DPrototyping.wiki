@@ -53,3 +53,21 @@ Anstatt direkt für eine anvisierte Zielgruppe zu designen, die wir mit den aktu
 Hierbei hilft uns das Gamer Motivation Model nach Yee:
 
 ![](https://imgur.com/O8qpypc.png)
+
+Dieses Modell wurde 2006 basierend auf Daten von über 220.000 Gamern empirisch entwickelt. Jeder Spieler kann anhand dessen  innerhalb dieser Motivationsdimensionen profiliert werden:
+
+* **Action:** der Spieler findet bspw. Gefallen an Zerstörung und Spannung.
+* **Social:** der Spieler findet bspw. Gefallen an Wettbewerb und Gemeinschaft.
+* **Mastery:** der Spieler findet bspw. Gefallen an Herausforderungen und strategischem Denken.
+* **Achievement:** der Spieler findet bspw. Gefallen an Vollendung und Macht.
+* **Immersion:** der Spieler findet bspw. Gefallen an Phantasie und Erzählung.
+* **Creativity:** der Spieler findet bspw. Gefallen an Gestaltung und Entdeckung.
+
+Diese Kriterien erlauben es uns die durch jedes einzelne Feature erfüllten Bedürfnisse zu bestimmen und daraus ein Gesamtbild für die von Trine erfüllten Bedürfnisse abzuleiten:
+
+![](https://imgur.com/gIX73bR.png)
+
+Rot bedeutet hier, dass das Bedürfnis stark erfüllt wird, also den Kern des Spiels mitbestimmt. Eine detailliertere Version samt Herleitung dieses Ergebnisses findet sich [hier](https://github.com/ChibiTaneki/3DPrototyping/wiki/Zielgruppe-&-Persona). Für uns ist in diesem Moment nur relevant, dass wir „Completion“, „Fantasy“ und „Discovery“ als die von Trine am stärksten erfüllten Bedürfnisse herausgestellt haben.
+Anhand dieser Erkenntnis können wir Trine nun durch Streichen von mehr und mehr Features, deren Wegfall die Kernbedürfnisse nicht beeinflusst, auf seine Essenz reduzieren.
+
+Für unser Setting bedeutet dies: Solang das Bedürfnis „Fantasy“ auf die gleiche Art und Weise wie in Trine erfüllt bleibt, steht uns das Setting weitestgehend frei. 
