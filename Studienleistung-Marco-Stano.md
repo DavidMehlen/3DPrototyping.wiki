@@ -108,10 +108,13 @@ Da Trine nur an der letzten Frage scheitert, war unsere erste Idee, das Mittelal
 
 **Prüfung:**
 
-* Unterstützt das Setting intuitiv eine Märchennarrative?
+* **Unterstützt das Setting intuitiv eine Märchennarrative?**
   * Ja, das romantisierte Mittelalter ist klassischer Schauplatz von Märchenerzählungen.
-* Bleibt der Wiedererkennungswert erhalten?
+* **Bleibt der Wiedererkennungswert erhalten?**
   * Ja, drei Charaktere sind vorhanden und sie sind stark angelehnt am Original.
-* Passt der Artstyle in das große Ganze und ist er in der Lage, die Vision darzustellen?
+* **Passt der Artstyle in das große Ganze und ist er in der Lage, die Vision darzustellen?**
   * Ja, es gibt viele Spiele die ein Mittelaltersetting in Pixel-Art umgesetzt haben.
-* Benötigt der Artstyle für akzeptable Qualität nicht zu großen Aufwand?
+* **Benötigt der Artstyle für akzeptable Qualität nicht zu großen Aufwand?**
+  * Nein. Pixel-Art ist überraschend aufwendig und die Übersetzung von 2D-Pixel-Art in 3D-Modell gestaltet sich schwierig.
+
+Damit hat diese Idee die Prüfung nicht bestanden und wird verworfen.
