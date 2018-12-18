@@ -37,7 +37,7 @@
 
 ![FSK 6](https://user-images.githubusercontent.com/40355411/50033087-661d4780-fff7-11e8-849d-1576121192cb.jpg)
 
-## Auch wenn die FSK für die Filmindustrie gedacht ist, folgen hier ein paar Beispielfilme:
+## Auch wenn die FSK* für die Filmindustrie gedacht ist, folgen hier ein paar Beispielfilme:
 
 ### FSK-Freigabe "Ab 6-Jahren":
 
@@ -69,3 +69,5 @@
 ![Van Helsing](https://user-images.githubusercontent.com/40355411/50035121-a8975200-0000-11e9-8130-51dfafedebb7.jpg)
 
 [19]
+
+_*Weitere Erklärungen zur FSK sind im Anhang zu finden_
