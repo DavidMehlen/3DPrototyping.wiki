@@ -1,6 +1,6 @@
 # Inhaltsverzeichnis
 
-* Die Ausgangslage
+* [Die Ausgangslage](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Marco-Stano#die-ausgangslage)
 
 # Abstract
 
