@@ -19,7 +19,11 @@
 * [Recherche des Zielgruppen Alters und der Zielgruppenbedürfnisse](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Recherche-des-Zielgruppen-Alters-und-der-Zielgruppenbed%C3%BCrfnisse) 
 * [Grafische Darstellung mit Altersbeschränkung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Grafische-Darstellung-mit-Altersbeschr%C3%A4nkung)
   * USK
+   * Ab 6-Jahren
+   * Ab 12-Jahren
   * FSK
+   * Ab 6-Jahren
+   * Ab 12-Jahren
 * [Handlungsempfehlung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Handlungsempfehlung)
   * Veränderung des Zielgruppenalters
   * Grafische Variantenbildung (Ableitung aus der USK)
