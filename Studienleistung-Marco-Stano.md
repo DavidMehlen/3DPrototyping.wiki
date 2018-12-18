@@ -15,11 +15,11 @@ Um den Wechsel von mittelalterlichem Märchensetting zu Kinderzimmer der 90er-Ja
 
 Dadurch, dass die Gruppeneinteilung eher „sozialpolitisch“ motiviert war, wurden die Potenziale des Kurses nicht gleichmäßig auf die einzelnen Gruppen verteilt. So kam es, dass unsere Gruppe G aus zwei programmierstarken Personen bestand und sich unser gestalterisches Potenzial eher in Grenzen hielt.
 
-Nun stand uns die Wahl des Spiels bevor, an welches wir uns wagen wollten. Eingeteilt waren die Spiele in drei Schwierigkeitsgrade (Tier 1, Tier 2 & Tier 3), wobei 1 den niedrigsten und 3 den höchsten Schwierigkeitsgrad darstellte. Aufgrund der Aussage, artistische Güte würde nicht bewertet und mit unserer Programmierstärke im Rücken fiel uns diese Entscheidung nicht schwer.
+Nun stand uns die Wahl des Spiels bevor, welches wir klonen sollten. Eingeteilt waren die Spiele in drei Schwierigkeitsgrade (Tier 1, Tier 2 & Tier 3), wobei 1 den niedrigsten und 3 den höchsten Schwierigkeitsgrad darstellte. Aufgrund der Aussage, artistische Güte würde nicht bewertet und mit unserer Programmierstärke im Rücken fiel uns diese Entscheidung nicht schwer.
 
 ![](https://imgur.com/OLgry7U.png)
 
-Genauer fiel unsere Wahl aus den [hier](https://github.com/ChibiTaneki/3DPrototyping/wiki/Entscheidungskriterien-f%C3%BCr-die-Spielwahl) beschriebenen Gründen auf das Spiel Trine und die Aufgabe, dieses Spiel zu klonen. 
+Genauer fiel unsere Wahl aus den [hier](https://github.com/ChibiTaneki/3DPrototyping/wiki/Entscheidungskriterien-f%C3%BCr-die-Spielwahl) beschriebenen Gründen auf das Spiel Trine, ein physikbasierter 2,5D-Sidescroller mit Mittelaltersetting, der eine Märchengeschichte von 3 Helden auf ihrer Quest, ihr Königreich vor dem Bösen zu befreien, erzählt. Die USP des Spiels ist die, dass der Spieler spontan zwischen den 3 Helden wechseln kann um sich ihre unterschiedlichen Fähigkeiten zu nutze zu machen.
 
 ![](https://imgur.com/Pi5hbKP.png)
 
