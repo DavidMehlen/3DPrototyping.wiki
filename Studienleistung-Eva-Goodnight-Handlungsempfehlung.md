@@ -35,11 +35,20 @@ Um die grafischen Richtlinien der USK einzuhalten, müssen wir bei unserer Adapt
 Was wäre ein Halloweensetting ohne Geister? 
 
 ![Geister](https://user-images.githubusercontent.com/40355411/50158677-0d8aca80-02d5-11e9-91f5-b428010aef2e.jpg)
-[1] Luigi's Mansion; Geister werden oft bunt und verniedlicht dargestellt
+[1] Luigi's Mansion; Geister 
 
 ![Geisterhund](https://user-images.githubusercontent.com/40355411/50158675-0cf23400-02d5-11e9-8ef7-0eaffb2510b0.jpg)
 
 [2] Luigi's Mansion; Geisterhund
 
+Geister werden meist verniedlicht dargestellt und haben keine menschlichen Konturen. Dies bedeutet, dass sie ohne Realitätsbezug dargestellt werden. Dadurch können Kinder besser differenzieren, was Realität und was fiktive Welt ist. 
+
+
+
 **Nicht erlaubt:**
 
+![Menschlichergeist](https://user-images.githubusercontent.com/40355411/50161496-411d2300-02dc-11e9-833c-7299b8f5f9e1.jpg)
+[3] Geist in Menschengestalt
+
+![Hundegeist](https://user-images.githubusercontent.com/40355411/50161586-7cb7ed00-02dc-11e9-939c-a029dc47d305.jpg)
+[4] Geisterhund
