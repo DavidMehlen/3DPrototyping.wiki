@@ -48,3 +48,8 @@ Unsere Recherche hat gezeigt, dass der Versuch, Menschen und ihre ungefähren un
 
 _"Welche Bedürfnisse erfüllt dieses Spiel?"_
 
+Anstatt direkt für eine anvisierte Zielgruppe zu designen, die wir mit den aktuellen Modellen nicht objektiv genug bestimmen können, werden wir schlicht die wichtigsten durch Trine gestillten Bedürfnisse und somit automatisch die Zielgruppe spiegeln - und das, ohne sie kennen zu müssen.
+
+Hierbei hilft uns das Gamer Motivation Model nach Yee:
+
+![](https://imgur.com/O8qpypc.png)
