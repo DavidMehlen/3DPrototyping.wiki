@@ -24,7 +24,7 @@ Um dieses Problem zu lösen stützten wir uns auf die Aussage _„Wenn ihr es be
 
 Folglich ist unser Ziel nun konkret, Trine auf seine Essenz zu reduzieren und in einem Setting und Grafikdesign zu verpacken, welches von uns in begrenzter Zeit in ausreichender Qualität umgesetzt werden kann.
 
-# Die Zielgruppe als Destillierapparat
+# Die Zielgruppe als Destillierapparat?
 
 Um dies zu schaffen müssen wir jedoch erst herausfinden, was die Essenz eigentlich ist. Unser Gedankengang ist folgender:
 
