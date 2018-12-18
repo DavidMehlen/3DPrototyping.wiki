@@ -1,3 +1,9 @@
+# Inhaltsverzeichnis
+
+# Abstract
+
+Zusammenfassung hier.
+
 # Die Ausgangslage
 
 Um den Wechsel von mittelalterlichem Märchensetting zu Kinderzimmer der 90er-Jahre verstehen und begründen zu können müssen wir ganz an den Anfang des Moduls zurück - zum ersten Tag, als die Aufgabe gestellt und die Gruppen eingeteilt wurden.
