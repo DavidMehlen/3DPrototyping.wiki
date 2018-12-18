@@ -32,8 +32,6 @@ Um die grafischen Richtlinien der USK einzuhalten, müssen wir bei unserer Adapt
 
 **Erlaubt:**
 
-Was wäre ein Halloweensetting ohne Geister? 
-
 ![Geister](https://user-images.githubusercontent.com/40355411/50158677-0d8aca80-02d5-11e9-91f5-b428010aef2e.jpg)
 [1] Luigi's Mansion; Geister 
 
@@ -43,12 +41,30 @@ Was wäre ein Halloweensetting ohne Geister?
 
 Geister werden meist verniedlicht dargestellt und haben keine menschlichen Konturen. Dies bedeutet, dass sie ohne Realitätsbezug dargestellt werden. Dadurch können Kinder besser differenzieren, was Realität und was fiktive Welt ist. 
 
+![Spinne](https://user-images.githubusercontent.com/40355411/50163105-074e1b80-02e0-11e9-953c-d695b576e639.jpg)
+[3] Spinnendarstellung mit Hexenhut
+
+![Weberknecht](https://user-images.githubusercontent.com/40355411/50163104-074e1b80-02e0-11e9-85c2-6617e59fdd31.jpg)
+[4] Weberknecht
+
+Spinnen können mit oder ohne Gesicht dargestellt werden, wenn ihnen ein Gesicht gegeben wird, sollte dies steht freundlich und nett wirken. Meist wird dieser Ausdruck mit übergroßen Augen erzeugt. Beachtet werden muss auch, dass sie ohne haarigen Körper dargestellt werden. 
+[]
 
 
 **Nicht erlaubt:**
 
 ![Menschlichergeist](https://user-images.githubusercontent.com/40355411/50161496-411d2300-02dc-11e9-833c-7299b8f5f9e1.jpg)
-[3] Geist in Menschengestalt
+[5] Geist in Menschengestalt
 
 ![Hundegeist](https://user-images.githubusercontent.com/40355411/50161586-7cb7ed00-02dc-11e9-939c-a029dc47d305.jpg)
-[4] Geisterhund
+[6] Geisterhund
+
+Diese Bilder stellen eine zu große Ähnlichkeit mit der Realität dar.
+
+![Spinne mit Fangzähnen](https://user-images.githubusercontent.com/40355411/50163091-02896780-02e0-11e9-955f-a31b4643a938.jpg)
+[7]
+
+![Vogelspinne](https://user-images.githubusercontent.com/40355411/50163092-0321fe00-02e0-11e9-9a16-4414f552613e.jpg)
+[8]
+
+Durch ihren haarigen 
