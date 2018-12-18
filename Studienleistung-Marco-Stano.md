@@ -87,4 +87,4 @@ Spätestens bei "Shapes & Colors" wird jedoch das Bedürfnis "Fantasy" nicht meh
 
 _"Wie weit können wir uns nach rechts bewegen, bevor die gestalterische Essenz verloren geht?"_
 
-Um diese Frage zu beantworten, bewerten wir jede Idee nach Einhaltung der Essenz (Märchannarrative & USP), ihren Aesthetics und ihrer Ökonomie. Mit Aesthetics ist gemeint, dass Setting, Story und Artstyle/Qualität ein schlüssiges Ganzes geben. Mit Ökonomie ist in diesem Fall schlicht der minimal aufzubringende Arbeitsaufwand gemeint, um eine nicht-visionsgefährdende Qualität zu gewährleisten.
+Um diese Frage zu beantworten, bewerten wir jede Idee nach Einhaltung der Essenz (Märchannarrative & USP), ihren Aesthetics und ihrer Ökonomie. Mit Aesthetics ist gemeint, dass Setting, Story und Artstyle ein schlüssiges Ganzes geben. Mit Ökonomie ist in diesem Fall schlicht der minimal aufzubringende Arbeitsaufwand gemeint, um eine nicht-visionsgefährdende Qualität zu gewährleisten.
