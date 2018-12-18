@@ -8,6 +8,13 @@ Was ich bereits jetzt sagen kann ist, dass sich die Zielgruppe verändert. Um di
 
 ### Originalspiel:
 
+Die Hauptzielgruppe des Originalspiel sieht wie folgt aus:
+
+**Wer:** Kinder und Familien
+
+**Alter:** 8-99 Jahren
+
+**Bedürfnisse:**  Puzzle verlangen, Erfolgserlebnisse, Lerneffekt, Ehrgeiz, Interaktion und bei Eltern der Bezug zur eigenen Kindheit
 
 ### Das Labyrinth des Gruselns:
 
@@ -25,7 +32,11 @@ Um die grafischen Richtlinien der USK einzuhalten, müssen wir bei unserer Adapt
 
 **Erlaubt:**
 
+Was wäre ein Halloweensetting ohne Geister? 
 
+![](https://user-images.githubusercontent.com/40355411/50158677-0d8aca80-02d5-11e9-91f5-b428010aef2e.jpg)
+
+![](https://user-images.githubusercontent.com/40355411/50158675-0cf23400-02d5-11e9-8ef7-0eaffb2510b0.jpg)
 
 **Nicht erlaubt:**
 
