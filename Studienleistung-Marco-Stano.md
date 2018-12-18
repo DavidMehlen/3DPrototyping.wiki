@@ -77,5 +77,6 @@ Anhand dieser Erkenntnis können wir Trine nun durch Streichen von mehr und mehr
 
 # Abstrahierung und Dekonstruktion
 
-![](https://imgur.com/lhdvyRp.png)
+![](https://imgur.com/tOOtA0O.png)
 
+Wir können nun mit der Entwicklung unseres Grafikdesigns beginnen. Im oberen Schaubild habe ich meinen Grundgedanken vereinfacht visualisiert: Je stärker wir den Artstyle abstrahieren, desto geringer der Mindestaufwand für eine nicht-visionsgefährdende Qualität.
