@@ -88,8 +88,6 @@ Durch ihren haarigen Köper den "Fangzähnen" und ihrer Erscheinung, verschrecke
 
 [13]
 
-## Handlungsanweisungen:
-
 
 
 
