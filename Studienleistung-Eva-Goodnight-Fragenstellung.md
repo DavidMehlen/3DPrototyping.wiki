@@ -1,6 +1,6 @@
 Ich habe mir nachstehende Frage gestellt:
 
-**Können wir die Zielgruppe, in Bezug auf das veränderte Setting (Halloween) und der PC Adaption*, vom Originalspiel beibehalten?**
+####Können wir die Zielgruppe, in Bezug auf das veränderte Setting (Halloween) und der PC Adaption*, vom Originalspiel beibehalten?
  
 
 
