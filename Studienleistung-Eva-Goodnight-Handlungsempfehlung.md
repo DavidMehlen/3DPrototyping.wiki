@@ -47,7 +47,7 @@ Geister werden meist verniedlicht dargestellt und haben keine menschlichen Kontu
 ![Weberknecht](https://user-images.githubusercontent.com/40355411/50163104-074e1b80-02e0-11e9-85c2-6617e59fdd31.jpg)
 [4] Weberknecht
 
-Spinnen können mit oder ohne Gesicht dargestellt werden, wenn ihnen ein Gesicht gegeben wird, sollte dies steht freundlich und nett wirken. Meist wird dieser Ausdruck mit übergroßen Augen erzeugt. Beachtet werden muss auch, dass sie ohne haarigen Körper dargestellt werden. 
+Spinnen können mit oder ohne Gesicht dargestellt werden, wenn ihnen ein Gesicht gegeben wird, sollte dies steht freundlich und nett wirken. Meist wird dieser Ausdruck mit übergroßen Augen erzeugt. Beachtet werden muss auch, dass sie ohne haarigen Körper dargestellt werden (siehe nicht erlaubt). Andeutungen von Haaren ist machbar.
 []
 
 
@@ -67,4 +67,8 @@ Diese Bilder stellen eine zu große Ähnlichkeit mit der Realität dar.
 ![Vogelspinne](https://user-images.githubusercontent.com/40355411/50163092-0321fe00-02e0-11e9-9a16-4414f552613e.jpg)
 [8]
 
-Durch ihren haarigen 
+![Darstellung von Spinnen in Games](https://user-images.githubusercontent.com/40355411/50164258-74fb4700-02e2-11e9-89ea-38fe03e51902.jpg)
+[9] Darstellung von Spinnen in Games
+
+Durch ihren haarigen Köper den "Fangzähnen" und ihrer Erscheinung, verschrecken diese Darstellungen von Spinnen Kinder und schüren ihre Angst.
+
