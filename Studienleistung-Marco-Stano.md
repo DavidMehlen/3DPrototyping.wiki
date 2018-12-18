@@ -24,7 +24,9 @@ Um dieses Problem zu lösen stützten wir uns auf die Aussage _„Wenn ihr es be
 
 Folglich ist unser Ziel nun konkret, Trine auf seine Essenz zu reduzieren und in einem Setting und Grafikdesign zu verpacken, welches von uns in begrenzter Zeit in ausreichender Qualität umgesetzt werden kann.
 
-# Die Zielgruppe als Destillierapparat?
+# Bestimmen der Essenz
+
+## Zielgruppen als Destillierapparat?
 
 Um dies zu schaffen müssen wir jedoch erst herausfinden, was die Essenz eigentlich ist. Unser Gedankengang ist folgender:
 
@@ -37,3 +39,6 @@ Bei Trine stoßen wir jedoch auf ein Problem: Die Zielgruppe kann nicht bestimmt
 Die Entwicklung des Spiels basierte weniger auf einem detaillierten Game Design, sondern mehr auf einer groben Vision. Die Entwickler genossen eine enorme kreative Freiheit, das Projektmanagement wurde bestimmt durch Chaos und das Spiel wurde vor seinem Release nie extern getestet. Folglich entwickelte das Studio das Spiel in einer Bubble; Die Entwickler entwickelten Trine für sich selbst und haben die Zielgruppe nie korrekt definiert. Eine detaillierte Erläuterung dieses Sachverhalts findet sich [hier](https://github.com/ChibiTaneki/3DPrototyping/wiki/Trine:-Ausf%C3%BChrliche-Spielanalyse#historischer-kontext).
 
 Eine eigene, wissenschaftliche Bestimmung der Zielgruppe ist ebenfalls nicht möglich, da es in den Game Studies aktuell kein Zielgruppenmodell gibt, welches wissenschaftliche Kriterien erfüllt. Vorhandene Modelle sind "auf das Genre angepasste" subjektive Interpretationen der Spielertypentaxonomie nach Bartle, welche bei genauerer Betrachtung nicht auf Einzelspielerspiele angewendet werden kann. Mehr dazu [hier](https://github.com/ChibiTaneki/3DPrototyping/wiki/Zielgruppe-&-Persona).
+
+Wir brauchen trotzdem irgendein Modell, welches uns hilft, das Spiel zu designen.
+
