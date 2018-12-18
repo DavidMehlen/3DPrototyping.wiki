@@ -12,9 +12,7 @@ Genauer fiel unsere Wahl aus den [hier](https://github.com/ChibiTaneki/3DPrototy
 
 Während der Recherchephase fiel uns jedoch auf, dass das Setting und der Artstyle von Trine stark mit der Vision des Spiels als interaktive Märchenerzählung zusammenhängen – und das Klonen der Vision durchaus bewertet wird. Uns war klar, dass unsere Gruppe es in Anbetracht der stark begrenzten Zeit nicht schaffen wird, diesen Artstyle zu kopieren oder überhaupt ein Mittelaltersetting in einer nicht-visionsgefährdenden Qualität umzusetzen.
 
-Wir dachten jedoch keineswegs daran, die Flinte ins Korn zu werfen und taten, was jeder gute Student in dieser Situation tut: Nach Schlupflöchern in der Aufgabenstellung suchen.
-
-Wir stützten uns auf die Aussage „Wenn ihr es begründen könnt, ist es in Ordnung“ und definierten einen Klon nicht als möglichst detailgetreue Kopie, sondern als separate Entität mit derselben DNA, derselben Essenz und USP, wie das Original. Würde es uns also gelingen, Trine auf das absolut Notwendige, auf die Essenz zu reduzieren und sicherzustellen, dass in dieser Essenz dieselbe Vision und dieselbe USP enthalten ist, hätten wir die Aufgabenstellung erfüllt und gleichzeitig das Arbeitspensum auf ein stemmbares Maß reduziert.
+Um dieses Problem zu lösen stützten wir uns auf die Aussage _„Wenn ihr es begründen könnt, ist es in Ordnung“_ und definierten einen Klon nicht als möglichst detailgetreue Kopie, sondern als separate Entität mit derselben DNA, derselben Essenz und USP, wie das Original. Würde es uns also gelingen, Trine auf das absolut Notwendige, auf die Essenz zu reduzieren und sicherzustellen, dass in dieser Essenz dieselbe Vision und dieselbe USP enthalten ist, hätten wir die Aufgabenstellung erfüllt und gleichzeitig das Arbeitspensum auf ein stemmbares Maß reduziert.
 
 Folglich ist unser Ziel nun konkret, Trine auf seine Essenz zu reduzieren und diese dann in einem neuen, von uns in ausreichender Qualität umsetzbaren Setting zu verpacken.
 
