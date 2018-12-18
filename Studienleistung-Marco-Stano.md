@@ -22,5 +22,16 @@ Während der Recherchephase fiel uns jedoch auf, dass das Setting und der Artsty
 
 Um dieses Problem zu lösen stützten wir uns auf die Aussage _„Wenn ihr es begründen könnt, ist es in Ordnung“_ und definierten einen Klon nicht als möglichst detailgetreue Kopie, sondern als separate Entität mit derselben DNA, derselben Essenz und USP, wie das Original. Würde es uns also gelingen, Trine auf das absolut Notwendige, auf die Essenz zu reduzieren und sicherzustellen, dass in dieser Essenz dieselbe Vision und dieselbe USP enthalten ist, hätten wir die Aufgabenstellung erfüllt und gleichzeitig das Arbeitspensum auf ein stemmbares Maß reduziert.
 
-Folglich ist unser Ziel nun konkret, Trine auf seine Essenz zu reduzieren und diese dann in einem neuen, von uns in ausreichender Qualität umsetzbaren Setting zu verpacken.
+Folglich ist unser Ziel nun konkret, Trine auf seine Essenz zu reduzieren und in einem Setting und Grafikdesign zu verpacken, welches von uns in begrenzter Zeit in ausreichender Qualität umgesetzt werden kann.
 
+# Die Zielgruppe als Destillierapparat
+
+Um dies zu schaffen müssen wir jedoch erst herausfinden, was die Essenz eigentlich ist. Unser Gedankengang ist folgender:
+
+Klont man ein Spiel auf korrekte Art und Weise, bewahrt also das, was das Spiel ausmacht, dann sind die Zielgruppen von Original und Klon deckungsgleich - jemandem, dem Trine gefällt, sollte unser Spiel aus denselben Gründen ebenfalls gefallen. Unser Plan ist nun, die Zielgruppe von Trine zu bestimmen und daraus Personas abzuleiten, die uns dabei Helfen, die Essenz zu identifizieren.
+
+![](https://imgur.com/2rPZoo8.png)
+
+Bei Trine stoßen wir jedoch auf ein Problem: Die Zielgruppe kann nicht bestimmt werden.
+
+Die Entwicklung des Spiels basierte weniger auf einem detaillierten Game Design, sondern mehr auf einer groben Vision. Die Entwickler genossen eine enorme kreative Freiheit, das Projektmanagement wurde bestimmt durch Chaos und das Spiel wurde vor seinem Release nie extern getestet. Folglich entwickelte das Studio das Spiel in einer Bubble; Die Entwickler entwickelten Trine für sich selbst und haben die Zielgruppe nie korrekt definiert. Eine detaillierte Erläuterung dieses Sachverhalts findet sich [hier](https://github.com/ChibiTaneki/3DPrototyping/wiki/Trine:-Ausf%C3%BChrliche-Spielanalyse#historischer-kontext).
