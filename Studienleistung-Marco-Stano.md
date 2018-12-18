@@ -85,11 +85,11 @@ Wir können nun mit der Entwicklung unseres Grafikdesigns beginnen. Im oberen Sc
 
 Unser Startpunkt ist bei Trine. Wir wissen, dass es für unsere Gruppe an dieser Stelle nicht möglich ist, mit den uns zur Verfügung stehenden Ressourcen die Aufgabe zu erfüllen; uns fehlt schlicht die Zeit. Bewegen wir uns nach rechts, verringert sich dieser Arbeitsaufwand mehr und mehr, bis er irgendwann stemmbaren Umfang erreicht.
 
-Spätestens bei "Shapes & Colors" wird jedoch das Bedürfnis "Fantasy" nicht mehr erfüllt. Unser Ziel liegt also irgendwo dazwischen und wir stellen uns folgende Frage:
+Spätestens bei "Shapes & Colors" wird jedoch das Bedürfnis "Fantasy" nicht mehr erfüllt. Unser Ziel liegt also irgendwo dazwischen und wir stellen uns diese zwei Fragen:
 
 _"Wie weit können wir uns nach rechts bewegen, bevor die gestalterische Essenz verloren geht?"_
 
-Um diese Frage zu beantworten, bewerten wir jede Idee nach Einhaltung der Essenz (Märchannarrative & USP), ihren Aesthetics und ihrer Ökonomie. Mit Aesthetics ist gemeint, dass Setting, Story und Artstyle ganz natürlich ein schlüssiges Ganzes geben. Mit Ökonomie ist in diesem Fall schlicht der minimal aufzubringende Arbeitsaufwand gemeint, um eine nicht-visionsgefährdende Qualität zu gewährleisten.
+_"Wie weit müssen wir uns nach rechts bewegen, sodass das Aufwand eine bewältigbare Größe erreicht?"_
 
 Konkret bedeutet dies, dass wir einen Zusammenschluss aus Setting, Story und Artstyle suchen, welcher alle der folgenden Fragen mit "Ja" beantworten kann:
 
