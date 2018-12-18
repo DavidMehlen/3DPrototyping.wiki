@@ -80,3 +80,11 @@ Anhand dieser Erkenntnis können wir Trine nun durch Streichen von mehr und mehr
 ![](https://imgur.com/tOOtA0O.png)
 
 Wir können nun mit der Entwicklung unseres Grafikdesigns beginnen. Im oberen Schaubild habe ich meinen Grundgedanken vereinfacht visualisiert: Je stärker wir den Artstyle abstrahieren, desto geringer der Mindestaufwand für eine nicht-visionsgefährdende Qualität.
+
+Unser Startpunkt ist bei Trine. Wir wissen, dass es für unsere Gruppe an dieser Stelle nicht möglich ist, mit den uns zur Verfügung stehenden Ressourcen die Aufgabe zu erfüllen; uns fehlt schlicht die Zeit. Bewegen wir uns nach rechts, verringert sich dieser Arbeitsaufwand mehr und mehr, bis er irgendwann stemmbaren Umfang erreicht.
+
+Spätestens bei "Shapes & Colors" wird jedoch das Bedürfnis "Fantasy" nicht mehr erfüllt. Unser Ziel liegt also irgendwo dazwischen und wir stellen uns folgende Frage:
+
+_"Wie weit können wir uns nach rechts bewegen, bevor die gestalterische Essenz verloren geht?"_
+
+Um diese Frage zu beantworten, bewerten wir jede Idee nach Einhaltung der Essenz (Märchannarrative & USP), ihren Aesthetics und ihrer Ökonomie. Mit Aesthetics ist gemeint, dass Setting, Story und Artstyle/Qualität ein schlüssiges Ganzes geben. Mit Ökonomie ist in diesem Fall schlicht der minimal aufzubringende Arbeitsaufwand gemeint, um eine nicht-visionsgefährdende Qualität zu gewährleisten.
