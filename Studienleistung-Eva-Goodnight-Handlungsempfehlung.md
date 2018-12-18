@@ -1,9 +1,3 @@
-Bevor ich jetzt auf Handlungsanweisungen und Varianten eingehe, betrachten wir noch einmal die Ausgangsfrage:
-
-**Können wir die Zielgruppe, in Bezug auf das veränderte Setting und der PC Adaption, vom Originalspiel beibehalten?**
-
-Was ich bereits jetzt sagen kann ist, dass sich die Zielgruppe verändert. Um die Frage aber vollständig beantworten zu können, werde ich sämtliche Rechercheergebnisse erstmal zusammentragen.
-
 ## Veränderung des Zielgruppenalters:
 
 ### Originalspiel:
