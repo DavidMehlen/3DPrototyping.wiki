@@ -1,17 +1,15 @@
-Aus vorangegangenen Recherchen ergibt sich folgend Bild:
-
-* Die Adaption muss in grafischer Hinsicht bezüglich der USK aufpassen (Gruseln)
-* Das Zielgruppenalter verändert sich
-
-Betrachten wir noch einmal die Ausgangsfrage:
+Bevor ich jetzt auf Handlungsanweisungen und Varianten eingehe, betrachten wir noch einmal die Ausgangsfrage:
 
 **Können wir die Zielgruppe, in Bezug auf das veränderte Setting und der PC Adaption, vom Originalspiel beibehalten?**
 
-Was ich bereits sagen kann ist, dass sich die Zielgruppe verändert. Um die Frage aber vollständig beantworten zu können, werde ich sämtliche Ergebnisse hier zusammentragen.
-
-Bei Ausarbeitung der PC-Adaption müssen nachstehende Dinge beachtet werden:
+Was ich bereits jetzt sagen kann ist, dass sich die Zielgruppe verändert. Um die Frage aber vollständig beantworten zu können, werde ich sämtliche Ergebnisse hier zusammentragen.
 
 ## Veränderung des Zielgruppenalters:
+
+### Originalspiel:
+
+
+### Das Labyrinth des Gruseln:
 
 Aus den USK Leitkriterien und der Recherche zur Zielgruppe für die Adaption, kann ich nun sagen, dass sich unser Alter der Zielgruppe auf 8-60 Jahren eingrenzt und sich die Hauptzielgruppe von Kindern und Familien auf Kinder und Jugendliche verändert. Die Bedürfnisse Puzzle verlangen, Erfolgserlebnisse, Lerneffekt, Ehrgeiz, Interaktion und bei Eltern der Bezug zur eigenen Kindheit, bleiben gleich. Daraus ergibt sich folgende Hauptzielgruppe:
 
