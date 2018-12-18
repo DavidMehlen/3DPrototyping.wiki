@@ -34,9 +34,11 @@ Um die grafischen Richtlinien der USK einzuhalten, müssen wir bei unserer Adapt
 
 Was wäre ein Halloweensetting ohne Geister? 
 
-![](https://user-images.githubusercontent.com/40355411/50158677-0d8aca80-02d5-11e9-91f5-b428010aef2e.jpg)
+![Geister](https://user-images.githubusercontent.com/40355411/50158677-0d8aca80-02d5-11e9-91f5-b428010aef2e.jpg)
+[1]
 
-![](https://user-images.githubusercontent.com/40355411/50158675-0cf23400-02d5-11e9-8ef7-0eaffb2510b0.jpg)
+![Geisterhund](https://user-images.githubusercontent.com/40355411/50158675-0cf23400-02d5-11e9-8ef7-0eaffb2510b0.jpg)
+[2]
 
 **Nicht erlaubt:**
 
