@@ -89,9 +89,27 @@ _"Wie weit können wir uns nach rechts bewegen, bevor die gestalterische Essenz 
 
 Um diese Frage zu beantworten, bewerten wir jede Idee nach Einhaltung der Essenz (Märchannarrative & USP), ihren Aesthetics und ihrer Ökonomie. Mit Aesthetics ist gemeint, dass Setting, Story und Artstyle ganz natürlich ein schlüssiges Ganzes geben. Mit Ökonomie ist in diesem Fall schlicht der minimal aufzubringende Arbeitsaufwand gemeint, um eine nicht-visionsgefährdende Qualität zu gewährleisten.
 
-![](https://imgur.com/VLllOIP.png)
+Konkret bedeutet dies, dass wir einen Zusammenschluss aus Setting, Story und Artstyle suchen, welcher alle der folgenden Fragen mit "Ja" beantworten kann:
 
-Konkret bedeutet dies, dass wir einen Zusammenschluss aus Setting, Story und Artstyle suchen, welcher diese Kriterien erfüllt.
+* Unterstützt das Setting intuitiv eine Märchennarrative?
+* Bleibt der Wiedererkennungswert erhalten?
+* Passt der Artstyle in das große Ganze und ist er in der Lage, die Vision darzustellen?
+* Benötigt der Artstyle für akzeptable Qualität nicht zu großen Aufwand?
 
 # Varianten
 
+## Trine als Pixel-Art?
+
+![](https://imgur.com/YgJvigP.png)
+
+Da Trine nur an der letzten Frage scheitert, war unsere erste Idee, das Mittelaltersetting und die USP direkt zu übernehmen und nur den Artstyle zu abstrahieren - in Richtung Pixel-Art.
+
+**Prüfung:**
+
+* Unterstützt das Setting intuitiv eine Märchennarrative?
+  * Ja, das romantisierte Mittelalter ist klassischer Schauplatz von Märchenerzählungen.
+* Bleibt der Wiedererkennungswert erhalten?
+  * Ja, drei Charaktere sind vorhanden und sie sind stark angelehnt am Original.
+* Passt der Artstyle in das große Ganze und ist er in der Lage, die Vision darzustellen?
+  * Ja, es gibt viele Spiele die ein Mittelaltersetting in Pixel-Art umgesetzt haben.
+* Benötigt der Artstyle für akzeptable Qualität nicht zu großen Aufwand?
