@@ -91,10 +91,10 @@ Um diese Frage zu beantworten, bewerten wir jede Idee nach Einhaltung der Essenz
 
 Konkret bedeutet dies, dass wir einen Zusammenschluss aus Setting, Story und Artstyle suchen, welcher alle der folgenden Fragen mit "Ja" beantworten kann:
 
-* Unterstützt das Setting intuitiv eine Märchennarrative?
-* Bleibt der Wiedererkennungswert erhalten?
-* Passt der Artstyle in das große Ganze und ist er in der Lage, die Vision darzustellen?
-* Benötigt der Artstyle für akzeptable Qualität nicht zu großen Aufwand?
+* **Unterstützt das Setting intuitiv eine Märchennarrative?**
+* **Bleibt der Wiedererkennungswert erhalten?**
+* **Passt der Artstyle in das große Ganze und ist er in der Lage, die Vision darzustellen?**
+* **Benötigt der Artstyle für akzeptable Qualität nicht zu großen Aufwand?**
 
 # Varianten
 
@@ -103,6 +103,8 @@ Konkret bedeutet dies, dass wir einen Zusammenschluss aus Setting, Story und Art
 ![](https://imgur.com/YgJvigP.png)
 
 Da Trine nur an der letzten Frage scheitert, war unsere erste Idee, das Mittelaltersetting und die USP direkt zu übernehmen und nur den Artstyle zu abstrahieren - in Richtung Pixel-Art.
+
+![](https://imgur.com/M5oIqiB.png)
 
 **Prüfung:**
 
