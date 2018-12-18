@@ -18,7 +18,7 @@ Die Hauptzielgruppe des Originalspiel sieht wie folgt aus:
 
 ### Das Labyrinth des Gruselns:
 
-Aus den USK Leitkriterien und der Recherche zur Zielgruppe für die Adaption, kann ich nun sagen, dass sich unser Alter der Zielgruppe auf 8-60 Jahren eingrenzt und sich die Hauptzielgruppe von Kindern und Familien auf Kinder und Jugendliche verändert. Die Bedürfnisse Puzzle verlangen, Erfolgserlebnisse, Lerneffekt, Ehrgeiz, Interaktion und bei Eltern der Bezug zur eigenen Kindheit, bleiben gleich. Daraus ergibt sich folgende Hauptzielgruppe:
+Aus der Recherche zur Zielgruppe für die Adaption, kann ich nun sagen, dass sich unser Alter der Zielgruppe auf 8-60 Jahren eingrenzt und sich die Hauptzielgruppe von Kindern und Familien auf Kinder und Jugendliche verändert. Die Bedürfnisse Puzzle verlangen, Erfolgserlebnisse, Lerneffekt, Ehrgeiz, Interaktion und bei Eltern der Bezug zur eigenen Kindheit, bleiben gleich. Daraus ergibt sich folgende Hauptzielgruppe:
 
 **Wer:** Kinder und Jugendliche 
 
@@ -28,7 +28,7 @@ Aus den USK Leitkriterien und der Recherche zur Zielgruppe für die Adaption, ka
 
 ## Grafische Variantenbildung (Ableitung aus der USK):
 
-Um die grafischen Richtlinien der USK einzuhalten, müssen wir bei unserer Adaption die Leitkriterien für die USK einbeziehen. Denn wenn wir sagen das Spiel ist ab 8 Jahren spielbar, so fällt es in den Bereich "ab 6-Jahren", dieser bezieht sich auf Kinder zwischen 6 und 11 Jahren. Somit können wir den "Gruselfaktor" nicht zu gruselig halten. Deshalb folgen nun ein paar Bildbeispiele in wie weit der "Gruselfaktor" grafisch ausgearbeitet werden darf und wie etwas auf keinen Fall dargestellt werden darf.
+Wir müssen bei unserer Adaption des Spiel, das verrückte Labyrinth, die Leitkriterien der USK "ab 6-Jahren" einbeziehen. Denn wenn wir sagen das Spiel ist ab 8 Jahren spielbar, so fällt es in den Bereich "ab 6-Jahren", dieser bezieht sich auf Kinder zwischen 6 und 11 Jahren. Somit können wir den "Gruselfaktor" nicht zu gruselig halten. Deshalb folgen nun ein paar Bildbeispiele in wie weit der "Gruselfaktor" grafisch ausgearbeitet werden darf und wie etwas auf keinen Fall dargestellt werden darf.
 
 ### Erlaubt:
 
