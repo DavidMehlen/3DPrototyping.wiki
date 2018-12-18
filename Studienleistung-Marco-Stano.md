@@ -6,6 +6,8 @@ Zusammenfassung hier.
 
 * [Die Ausgangslage](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Marco-Stano#die-ausgangslage)
 * [Bestimmen der Essenz](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Marco-Stano#bestimmen-der-essenz)
+  * Zielgruppen als Destillierapparat?
+  * Das Gamer Motivation Model
 
 # Die Ausgangslage
 
