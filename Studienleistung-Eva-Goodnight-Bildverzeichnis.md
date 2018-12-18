@@ -13,8 +13,14 @@
 
 [2] https://www.google.com/search?biw=1920&bih=920&tbm=isch&sa=1&ei=2QAZXJP8HsybsAf-1pPQBw&q=Luigi%C2%B4s+masion+geistre&oq=Luigi%C2%B4s+masion+geistre&gs_l=img.3...2470.5226..5267...2.0..1.293.743.7j0j1......1....1..gws-wiz-img.jMFhX89ucNA#imgrc=7a4yNfcBxp3vBM: (18.12.2018, 15:30 Uhr)
 
-[3] https://www.google.com/search?biw=1920&bih=920&tbm=isch&sa=1&ei=TQgZXInZGMPjsAeukp3oDw&q=geister&oq=geister&gs_l=img.3..35i39l2j0i67l3j0l5.46942.47651..49819...0.0..0.58.112.2......1....1..gws-wiz-img.b9sfXEE9Whs#imgrc=yOgE0OONvH-SyM:
+[3] https://www.google.com/search?q=spinnen&tbm=isch&tbs=rimg:CSWGHpIVsbGMIji1UB-v1iQMxXK5iTZqC2I0ZeyON7kjDZCpZ4KOVax_1w2bo-otrTHX12srtbp0okprAfvFuUSDsLCoSCbVQH6_1WJAzFEei6fs6XRHL7KhIJcrmJNmoLYjQR6Lp-zpdEcvsqEgll7I43uSMNkBGAmMMsl2PexyoSCalngo5VrH_1DEfexaiVeX7GGKhIJZuj6i2tMdfURrQ6csnU2OC4qEgnayu1unSiSmhElbgYjOaVLlCoSCcB-8W5RIOwsEUKG5PKpsV6b&tbo=u&sa=X&ved=2ahUKEwi64c-c1anfAhXH26QKHZfdDBIQ9C96BAgBEBs&biw=1920&bih=920&dpr=1#imgdii=iibDAW_dpO2DFM:&imgrc=ULpUAe374xMLUM:
 
-[4] https://www.google.com/search?q=hunde+geister&tbm=isch&tbs=rimg:CXCkeu_1YA5LkIjgUY3FLTcFeTtOKKUPf9KLgD7zRX77zGUlOhcipB4UaaaImEX_13MZa5t55lUaXfs7qRRGJPuDbRzSoSCRRjcUtNwV5OEWXzkT7LxZYBKhIJ04opQ9_10ouARRj0x-jTBzQwqEgkPvNFfvvMZSRH1YMPRPsdzsCoSCU6FyKkHhRppEdKSUyGaU1dOKhIJoiYRf_1cxlrkRcHVLsErm_1hQqEgm3nmVRpd-zuhGVyL63oqALhioSCZFEYk-4NtHNEY14PwMkIrrI&tbo=u&sa=X&ved=2ahUKEwi05cfoz6nfAhXSyqQKHQGRAgsQ9C96BAgBEBs&biw=1920&bih=920&dpr=1#imgrc=qHqzwWLBY-UbnM:
+[4] https://www.google.com/search?biw=1920&bih=920&tbm=isch&sa=1&ei=OwwZXPm8HJKbkwXYh6zQCA&q=spinnen+weberknecht&oq=spinnen+weberknecht&gs_l=img.3.0.0j0i24.25960.27519..28178...0.0..0.70.655.11......1....1..gws-wiz-img.......0i10j0i8i30j0i10i24.tvg-mDYtfzg#imgrc=27WjlcS7saoMMM:
 
-[5]
+[5] https://www.google.com/search?biw=1920&bih=920&tbm=isch&sa=1&ei=TQgZXInZGMPjsAeukp3oDw&q=geister&oq=geister&gs_l=img.3..35i39l2j0i67l3j0l5.46942.47651..49819...0.0..0.58.112.2......1....1..gws-wiz-img.b9sfXEE9Whs#imgrc=yOgE0OONvH-SyM:
+
+[6] https://www.google.com/search?q=hunde+geister&tbm=isch&tbs=rimg:CXCkeu_1YA5LkIjgUY3FLTcFeTtOKKUPf9KLgD7zRX77zGUlOhcipB4UaaaImEX_13MZa5t55lUaXfs7qRRGJPuDbRzSoSCRRjcUtNwV5OEWXzkT7LxZYBKhIJ04opQ9_10ouARRj0x-jTBzQwqEgkPvNFfvvMZSRH1YMPRPsdzsCoSCU6FyKkHhRppEdKSUyGaU1dOKhIJoiYRf_1cxlrkRcHVLsErm_1hQqEgm3nmVRpd-zuhGVyL63oqALhioSCZFEYk-4NtHNEY14PwMkIrrI&tbo=u&sa=X&ved=2ahUKEwi05cfoz6nfAhXSyqQKHQGRAgsQ9C96BAgBEBs&biw=1920&bih=920&dpr=1#imgrc=qHqzwWLBY-UbnM:
+
+[7] https://www.google.com/search?biw=1920&bih=920&tbm=isch&sa=1&ei=PgsZXIeSGJKUkwXtmZ3wBA&q=spinnen&oq=spinnen&gs_l=img.3..0l10.2906.2906..3766...0.0..0.53.53.1......1....1..gws-wiz-img.0JjioPr_GRc#imgrc=m7-3XEAYllD7qM:
+
+[8] https://www.google.com/search?biw=1920&bih=920&tbm=isch&sa=1&ei=fwgZXPW-LIzosAfVjpOIAg&q=gruselige+Spinnen&oq=gruselige+Spinnen&gs_l=img.3..0l2j0i24l3.175873.181373..181624...2.0..1.75.1154.19......1....1..gws-wiz-img.......35i39j0i67.WJGGbMJs_XI#imgrc=7aZQxzILpUwrJM:
