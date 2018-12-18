@@ -73,4 +73,9 @@ Diese Kriterien erlauben es uns die durch jedes einzelne Feature erfüllten Bed�
 Rot bedeutet hier, dass das Bedürfnis stark erfüllt wird, also den Kern des Spiels mitbestimmt. Eine detailliertere Version samt Herleitung dieses Ergebnisses findet sich [hier](https://github.com/ChibiTaneki/3DPrototyping/wiki/Zielgruppe-&-Persona). Für uns ist in diesem Moment nur relevant, dass wir "Completion", "Fantasy" und "Discovery" als die von Trine am stärksten erfüllten Bedürfnisse herausgestellt haben.
 Anhand dieser Erkenntnis können wir Trine nun durch Streichen von mehr und mehr Features, deren Wegfall die Kernbedürfnisse nicht beeinflusst, auf seine Essenz reduzieren.
 
-"Completion" und "Discovery" werden durch das Game Design abgedeckt. Für uns bedeutet dies im Rückschluss, dass solange das Bedürfnis „Fantasy“ auf die gleiche Art und Weise wie in Trine erfüllt bleibt, das Setting und der Artstyle von uns weitestgehend frei bestimmt werden können. Trine erfüllt dieses Bedürfnis durch seine Märchennarrative und seine USP der drei Helden.
+"Completion" und "Discovery" werden durch das Game Design abgedeckt. Für uns bedeutet dies im Rückschluss, dass solange das Bedürfnis „Fantasy“ auf die gleiche Art und Weise wie in Trine erfüllt bleibt, das Setting, die Story und der Artstyle von uns weitestgehend frei bestimmt werden können. Trine erfüllt dieses Bedürfnis durch seine Märchennarrative und seine USP der drei Helden.
+
+# Abstrahierung und Dekonstruktion
+
+![](https://imgur.com/lhdvyRp.png)
+
