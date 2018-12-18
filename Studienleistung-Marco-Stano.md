@@ -32,6 +32,8 @@ Klont man ein Spiel auf korrekte Art und Weise, bewahrt also das, was das Spiel 
 
 ![](https://imgur.com/2rPZoo8.png)
 
-Bei Trine stoßen wir jedoch auf ein Problem: Die Zielgruppe kann nicht bestimmt werden.
+Bei Trine stoßen wir jedoch auf ein Problem: Die Zielgruppe kann nicht bestimmt werden, weder aus Quellen der Entwickler, noch von uns selbst.
 
 Die Entwicklung des Spiels basierte weniger auf einem detaillierten Game Design, sondern mehr auf einer groben Vision. Die Entwickler genossen eine enorme kreative Freiheit, das Projektmanagement wurde bestimmt durch Chaos und das Spiel wurde vor seinem Release nie extern getestet. Folglich entwickelte das Studio das Spiel in einer Bubble; Die Entwickler entwickelten Trine für sich selbst und haben die Zielgruppe nie korrekt definiert. Eine detaillierte Erläuterung dieses Sachverhalts findet sich [hier](https://github.com/ChibiTaneki/3DPrototyping/wiki/Trine:-Ausf%C3%BChrliche-Spielanalyse#historischer-kontext).
+
+Eine eigene, wissenschaftliche Bestimmung der Zielgruppe ist ebenfalls nicht möglich, da es in den Game Studies aktuell kein Zielgruppenmodell gibt, welches die Notwendigen Kriterien erfüllt. Vorhandene Modelle sind "auf das Genre angepasste" subjektive Interpretationen der Spielertypentaxonomie nach Bartle, welche bei genauerer Betrachtung nicht auf Einzelspielerspiele angewendet werden kann. Mehr dazu [hier](https://github.com/ChibiTaneki/3DPrototyping/wiki/Zielgruppe-&-Persona).
