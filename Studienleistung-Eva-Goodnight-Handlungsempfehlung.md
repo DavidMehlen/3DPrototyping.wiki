@@ -51,6 +51,7 @@ Geister werden meist verniedlicht dargestellt und haben keine menschlichen Kontu
 Spinnen können mit oder ohne Gesicht dargestellt werden, wenn ihnen ein Gesicht gegeben wird, sollte dies steht freundlich und nett wirken. Meist wird dieser Ausdruck mit übergroßen Augen erzeugt. Beachtet werden muss auch, dass sie ohne haarigen Körper dargestellt werden (siehe nicht erlaubt). Andeutungen von Haaren ist machbar.
 
 ![Kürbis freundlich mit Licht](https://user-images.githubusercontent.com/40355411/50164855-07e8b100-02e4-11e9-8614-56a44ed7839f.jpg)
+
 [5]
 
 ![Kürbis freundlich](https://user-images.githubusercontent.com/40355411/50164857-07e8b100-02e4-11e9-80cf-79323385be1f.jpg)
@@ -63,6 +64,7 @@ Spinnen können mit oder ohne Gesicht dargestellt werden, wenn ihnen ein Gesicht
 [7] Geist in Menschengestalt
 
 ![Hundegeist](https://user-images.githubusercontent.com/40355411/50161586-7cb7ed00-02dc-11e9-939c-a029dc47d305.jpg)
+
 [8] Geisterhund
 
 Diese Bilder stellen eine zu große Ähnlichkeit mit der Realität dar.
@@ -79,9 +81,11 @@ Diese Bilder stellen eine zu große Ähnlichkeit mit der Realität dar.
 Durch ihren haarigen Köper den "Fangzähnen" und ihrer Erscheinung, verschrecken diese Darstellungen von Spinnen Kinder und schüren ihre Angst.
 
 ![Kürbis mit Fledermaus](https://user-images.githubusercontent.com/40355411/50164865-0b7c3800-02e4-11e9-96f6-ae26817bfdd9.jpg)
+
 [12] 
 
 ![Kürbis mit Skelettkopf](https://user-images.githubusercontent.com/40355411/50164867-0c14ce80-02e4-11e9-93d4-128b7c21c111.jpg)
+
 [13]
 
 
