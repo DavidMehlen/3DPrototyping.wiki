@@ -94,7 +94,7 @@ Konkret bedeutet dies, dass wir einen Zusammenschluss aus Setting, Story und Art
 * **Unterstützt das Setting intuitiv eine Märchennarrative?**
 * **Bleibt der Wiedererkennungswert erhalten?**
 * **Passt der Artstyle in das große Ganze und ist er in der Lage, die Vision darzustellen?**
-* **Benötigt der Artstyle für akzeptable Qualität nicht zu großen Aufwand?**
+* **Benötigt der Artstyle für akzeptable Qualität geringen Aufwand?**
 
 # Varianten
 
@@ -114,7 +114,7 @@ Wir prüfen gemäß unserer Kriterien:
   * Ja, drei Charaktere sind vorhanden und sie sind stark angelehnt am Original.
 * **Passt der Artstyle in das große Ganze und ist er in der Lage, die Vision darzustellen?**
   * Ja, es gibt viele Spiele die ein Mittelaltersetting in Pixel-Art umgesetzt haben.
-* **Benötigt der Artstyle für akzeptable Qualität nicht zu großen Aufwand?**
+* **Benötigt der Artstyle für akzeptable Qualität geringen Aufwand?**
   * Nein. Pixel-Art ist überraschend aufwendig und die Übersetzung von 2D-Pixel-Art in 3D-Modell gestaltet sich schwierig.
 
 Damit hat diese Idee die Prüfung nicht bestanden und wird verworfen.
