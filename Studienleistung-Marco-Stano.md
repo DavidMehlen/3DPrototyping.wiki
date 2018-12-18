@@ -75,7 +75,7 @@ Anhand dieser Erkenntnis können wir Trine nun durch Streichen von mehr und mehr
 
 "Completion" und "Discovery" werden durch das Game Design abgedeckt. Für uns bedeutet dies im Rückschluss, dass solange das Bedürfnis „Fantasy“ auf die gleiche Art und Weise wie in Trine erfüllt bleibt, das Setting, die Story und der Artstyle von uns weitestgehend frei bestimmt werden können. Trine erfüllt dieses Bedürfnis durch seine Märchennarrative und seine USP der drei Helden.
 
-# Abstrahierung und Dekonstruktion
+# Abstrahierung & Dekonstruktion
 
 ![](https://imgur.com/tOOtA0O.png)
 
@@ -96,7 +96,7 @@ Konkret bedeutet dies, dass wir einen Zusammenschluss aus Setting, Story und Art
 * **Passt der Artstyle in das große Ganze und ist er in der Lage, die Vision darzustellen?**
 * **Benötigt der Artstyle für akzeptable Qualität geringen Aufwand?**
 
-# Varianten
+# Ideensammlung & Evaluation
 
 ## Trine als Pixel-Art?
 
