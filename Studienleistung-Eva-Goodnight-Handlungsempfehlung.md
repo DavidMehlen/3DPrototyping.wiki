@@ -45,6 +45,7 @@ Geister werden meist verniedlicht dargestellt und haben keine menschlichen Kontu
 [3] Spinnendarstellung mit Hexenhut
 
 ![Weberknecht](https://user-images.githubusercontent.com/40355411/50163104-074e1b80-02e0-11e9-85c2-6617e59fdd31.jpg)
+
 [4] Weberknecht
 
 Spinnen können mit oder ohne Gesicht dargestellt werden, wenn ihnen ein Gesicht gegeben wird, sollte dies steht freundlich und nett wirken. Meist wird dieser Ausdruck mit übergroßen Augen erzeugt. Beachtet werden muss auch, dass sie ohne haarigen Körper dargestellt werden (siehe nicht erlaubt). Andeutungen von Haaren ist machbar.
