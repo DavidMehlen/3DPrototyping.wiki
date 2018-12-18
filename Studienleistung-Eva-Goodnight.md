@@ -16,7 +16,7 @@
   * Atmosphäre
   * Handlungsdruck
   * Angst und Bedrohung
-* [Recherche der Zielgruppen Alter und Zielgruppenbedürfnisse](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Recherche-der-Zielgruppen-Alter-und-Zielgruppenbed%C3%BCrfnisse) 
+* [Recherche des Zielgruppen Alters und der Zielgruppenbedürfnisse](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Recherche-des-Zielgruppen-Alters-und-der-Zielgruppenbed%C3%BCrfnisse) 
 * [Grafische Darstellung mit Altersbeschränkung](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight-Grafische-Darstellung-mit-Altersbeschr%C3%A4nkung)
   * USK
   * FSK
