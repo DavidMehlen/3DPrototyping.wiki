@@ -15,18 +15,23 @@
 ![Enigmatis](https://user-images.githubusercontent.com/40355411/50028466-12f3c680-fff0-11e8-96d6-8402733bfa44.jpg)
 [3]
 
-![Worms](https://user-images.githubusercontent.com/40355411/50029563-61569480-fff3-11e8-965b-07dcbb95d053.jpg) ![Gave Danger](https://user-images.githubusercontent.com/40355411/50028467-138c5d00-fff0-11e8-8a98-95d7204c6561.jpg)
+![Worms](https://user-images.githubusercontent.com/40355411/50029563-61569480-fff3-11e8-965b-07dcbb95d053.jpg)
 
-[3,4]
+[4]
+
+![Gave Danger](https://user-images.githubusercontent.com/40355411/50028467-138c5d00-fff0-11e8-8a98-95d7204c6561.jpg)
+
+[5]
+
 ## Folgende Spielbeispiele sind mit der USK "Ab 12-Jahren" freigegeben:
 
 ![Splatter](https://user-images.githubusercontent.com/40355411/50034651-3aea2680-fffe-11e8-9024-2dac6b873dac.jpg) ![Calling](https://user-images.githubusercontent.com/40355411/50034652-3aea2680-fffe-11e8-896a-5086c95b9891.jpg) ![The Nightfall](https://user-images.githubusercontent.com/40355411/50034813-f6ab5600-fffe-11e8-93a1-23c647c5dd2d.jpg)
 
-[5,6,7]
+[6,7,8]
 
 ![Sherlock Holmes](https://user-images.githubusercontent.com/40355411/50034653-3aea2680-fffe-11e8-8158-ac470b2ed664.jpg)
 
-[8]
+[9]
 
 # Freiwillige Selbstkontrolle der Filmwirtschaft (FSK)
 
@@ -38,11 +43,11 @@
 
 ![Grinch](https://user-images.githubusercontent.com/40355411/50028483-15562080-fff0-11e8-92fa-e41da1c04e18.jpg)
 
-[9]
+[10]
 
 ![Corpse Bride](https://user-images.githubusercontent.com/40355411/50028480-14bd8a00-fff0-11e8-972a-d98d4ce2da40.jpg) ![Coraline](https://user-images.githubusercontent.com/40355411/50028479-14bd8a00-fff0-11e8-98e8-311b008f36a1.jpg) ![Casper](https://user-images.githubusercontent.com/40355411/50028478-14bd8a00-fff0-11e8-8f67-5be8817c3b16.jpg) ![Scooby Doo](https://user-images.githubusercontent.com/40355411/50028473-1424f380-fff0-11e8-93a5-630fafd1b4a9.jpg)
 
-[10,11,12,13]
+[11,12,13,14]
 
 ![Nightmare before Christmas](https://user-images.githubusercontent.com/40355411/50028472-1424f380-fff0-11e8-86af-e379d8af9e3e.jpg)
 
