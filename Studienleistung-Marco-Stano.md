@@ -26,9 +26,11 @@ Folglich ist unser Ziel nun konkret, Trine auf seine Essenz zu reduzieren und in
 
 # Bestimmen der Essenz
 
+Wir müssen jedoch erst herausfinden, was die Essenz eigentlich ist - und dafür benötigen wir ein wissenschaftliches Modell, welches dazu in der Lage ist.
+
 ## Zielgruppen als Destillierapparat?
 
-Um dies zu schaffen müssen wir jedoch erst herausfinden, was die Essenz eigentlich ist. Unser Gedankengang ist folgender:
+Unser Gedankengang ist zuerst folgender:
 
 Klont man ein Spiel auf korrekte Art und Weise, bewahrt also das, was das Spiel ausmacht, dann sind die Zielgruppen von Original und Klon deckungsgleich - jemandem, dem Trine gefällt, sollte unser Spiel aus denselben Gründen ebenfalls gefallen. Unser Plan ist nun, die Zielgruppe von Trine zu bestimmen und daraus Personas abzuleiten, die uns dabei Helfen, die Essenz zu identifizieren.
 
@@ -40,5 +42,5 @@ Die Entwicklung des Spiels basierte weniger auf einem detaillierten Game Design,
 
 Eine eigene, wissenschaftliche Bestimmung der Zielgruppe ist ebenfalls nicht möglich, da es in den Game Studies aktuell kein Zielgruppenmodell gibt, welches wissenschaftliche Kriterien erfüllt. Vorhandene Modelle sind "auf das Genre angepasste" subjektive Interpretationen der Spielertypentaxonomie nach Bartle, welche bei genauerer Betrachtung nicht auf Einzelspielerspiele angewendet werden kann. Mehr dazu [hier](https://github.com/ChibiTaneki/3DPrototyping/wiki/Zielgruppe-&-Persona).
 
-Wir brauchen trotzdem irgendein Modell, welches uns hilft, das Spiel zu designen.
+## Das Gamer Motivation Model
 
