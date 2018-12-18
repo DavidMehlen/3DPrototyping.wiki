@@ -9,7 +9,9 @@ Zusammenfassung hier.
   * Zielgruppen als Destillierapparat?
   * Das Gamer Motivation Model
 * [Abstrahierung & Dekonstruktion](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Marco-Stano#abstrahierung--dekonstruktion)
-* 
+* [Ideensammlung & Evaluation](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Marco-Stano#ideensammlung--evaluation)
+  * Trine als Pixel-Art?
+  * "Shapes and Colors" wörtlich genommen?
 
 # Die Ausgangslage
 
