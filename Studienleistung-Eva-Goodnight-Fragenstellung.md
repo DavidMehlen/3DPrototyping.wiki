@@ -1,4 +1,4 @@
-**Achtung diese Studienleistung bezieht sich auf meine vorherige Gruppe (MazeHopper; Das Labyrinth des Gruselns)!!!**
+**Achtung diese Studienleistung bezieht sich nicht auf Technomancers mit "Manikins", sondern auf meine vorherige Gruppe MazeHopper mit "Das Labyrinth des Gruselns"!!!**
 
 
 
