@@ -125,7 +125,7 @@ Damit hat diese Idee die Prüfung nicht bestanden und wird verworfen. Wir haben 
 
 ## "Shapes & Colors" wörtlich genommen?
 
-![](https://imgur.com/fIF5xru.png)
+![](https://imgur.com/840HPis.png)
 
 ![](https://imgur.com/q1uSWKB.png)
 
