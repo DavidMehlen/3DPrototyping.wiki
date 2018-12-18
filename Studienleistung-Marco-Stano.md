@@ -95,7 +95,7 @@ Konkret bedeutet dies, dass wir einen Zusammenschluss aus Setting, Story und Art
 
 * **Unterstützt das Setting intuitiv eine Märchennarrative?**
 * **Bleibt der Wiedererkennungswert erhalten?**
-* **Passt der Artstyle in das große Ganze und ist er in der Lage, die Vision darzustellen?**
+* **Ist der Artstyle in der Lage, die Vision unmissverständlich darzustellen?**
 * **Ist mit dem Artstyle akzeptable Qualität in kurzer Zeit erreichbar?**
 
 # Ideensammlung & Evaluation
@@ -116,7 +116,7 @@ Wir prüfen gemäß unserer Kriterien:
   * Ja, das romantisierte Mittelalter ist klassischer Schauplatz von Märchenerzählungen.
 * **Bleibt der Wiedererkennungswert erhalten?**
   * Ja, drei Charaktere sind vorhanden und sie sind stark angelehnt am Original.
-* **Passt der Artstyle in das große Ganze und ist er in der Lage, die Vision darzustellen?**
+* **Ist der Artstyle in der Lage, die Vision unmissverständlich darzustellen?**
   * Ja, es gibt viele Spiele die ein Mittelaltersetting in Pixel-Art umgesetzt haben.
 * **Ist mit dem Artstyle akzeptable Qualität in kurzer Zeit erreichbar?**
   * Nein. Pixel-Art ist überraschend aufwendig und die Übersetzung von 2D-Pixel-Art in 3D-Modell gestaltet sich schwierig.
@@ -137,8 +137,6 @@ Wir prüfen:
   * Nein. Dies zeigte internes und externes Feedback.
 * **Bleibt der Wiedererkennungswert erhalten?**
   * Nein. Dies zeigte insbesondere externes Feedback.
-* **Passt der Artstyle in das große Ganze?**
-  * Ja.
 * **Ist der Artstyle in der Lage, die Vision unmissverständlich darzustellen?**
   * Nein. Zu viel Interpretationsspielraum.
 * **Ist mit dem Artstyle akzeptable Qualität in kurzer Zeit erreichbar?**
