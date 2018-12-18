@@ -16,7 +16,9 @@ Bei Ausarbeitung der PC-Adaption müssen nachstehende Dinge beachtet werden:
 Aus den USK Leitkriterien und der Recherche zur Zielgruppe für die Adaption, kann ich nun sagen, dass sich unser Alter der Zielgruppe auf 8-60 Jahren eingrenzt und sich die Hauptzielgruppe von Kindern und Familien auf Kinder und Jugendliche verändert. Die Bedürfnisse Puzzle verlangen, Erfolgserlebnisse, Lerneffekt, Ehrgeiz, Interaktion und bei Eltern der Bezug zur eigenen Kindheit, bleiben gleich. Daraus ergibt sich folgende Hauptzielgruppe:
 
 **Wer:** Kinder und Jugendliche 
+
 **Alter:** 8-60 Jahren
+
 **Bedürfnisse:**  Puzzle verlangen, Erfolgserlebnisse, Lerneffekt, Ehrgeiz, Interaktion und bei Eltern der Bezug zur eigenen Kindheit
 
 ## Grafische Variantenbildung (Ableitung aus der USK:
