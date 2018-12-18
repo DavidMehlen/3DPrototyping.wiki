@@ -104,7 +104,7 @@ Konkret bedeutet dies, dass wir einen Zusammenschluss aus Setting, Story und Art
 
 Da Trine nur an der letzten Frage scheitert, war unsere erste Idee, das Mittelaltersetting und die USP direkt zu übernehmen und nur den Artstyle zu abstrahieren - in Richtung Pixel-Art.
 
-![](https://imgur.com/M5oIqiB.png)
+![](https://imgur.com/gpI3r1Z.png)
 
 **Prüfung:**
 
