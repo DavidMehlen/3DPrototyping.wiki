@@ -9,7 +9,7 @@ Was ich bereits jetzt sagen kann ist, dass sich die Zielgruppe verändert. Um di
 ### Originalspiel:
 
 
-### Das Labyrinth des Gruseln:
+### Das Labyrinth des Gruselns:
 
 Aus den USK Leitkriterien und der Recherche zur Zielgruppe für die Adaption, kann ich nun sagen, dass sich unser Alter der Zielgruppe auf 8-60 Jahren eingrenzt und sich die Hauptzielgruppe von Kindern und Familien auf Kinder und Jugendliche verändert. Die Bedürfnisse Puzzle verlangen, Erfolgserlebnisse, Lerneffekt, Ehrgeiz, Interaktion und bei Eltern der Bezug zur eigenen Kindheit, bleiben gleich. Daraus ergibt sich folgende Hauptzielgruppe:
 
