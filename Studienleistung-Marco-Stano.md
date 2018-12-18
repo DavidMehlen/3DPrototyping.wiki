@@ -127,3 +127,4 @@ Damit hat diese Idee die Prüfung nicht bestanden und wird verworfen.
 
 ![](https://imgur.com/fIF5xru.png)
 
+![](https://imgur.com/q1uSWKB.png)
