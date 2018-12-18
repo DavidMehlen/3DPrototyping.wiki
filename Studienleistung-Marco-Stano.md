@@ -94,9 +94,11 @@ Konkret bedeutet dies, dass wir einen Zusammenschluss aus Setting, Story und Art
 * **Unterstützt das Setting intuitiv eine Märchennarrative?**
 * **Bleibt der Wiedererkennungswert erhalten?**
 * **Passt der Artstyle in das große Ganze und ist er in der Lage, die Vision darzustellen?**
-* **Benötigt der Artstyle für akzeptable Qualität geringen Aufwand?**
+* **Ist mit dem Artstyle akzeptable Qualität in kurzer Zeit erreichbar?**
 
 # Ideensammlung & Evaluation
+
+Jetzt, wo wir ein fundiertes Modell erstellt haben, mit dessen Hilfe wir in der Lage sind Konzepte zu evaluieren, können wir das Brainstorming beginnen und mit Ideen um uns schmeißen.
 
 ## Trine als Pixel-Art?
 
@@ -114,7 +116,7 @@ Wir prüfen gemäß unserer Kriterien:
   * Ja, drei Charaktere sind vorhanden und sie sind stark angelehnt am Original.
 * **Passt der Artstyle in das große Ganze und ist er in der Lage, die Vision darzustellen?**
   * Ja, es gibt viele Spiele die ein Mittelaltersetting in Pixel-Art umgesetzt haben.
-* **Benötigt der Artstyle für akzeptable Qualität geringen Aufwand?**
+* **Ist mit dem Artstyle akzeptable Qualität in kurzer Zeit erreichbar?**
   * Nein. Pixel-Art ist überraschend aufwendig und die Übersetzung von 2D-Pixel-Art in 3D-Modell gestaltet sich schwierig.
 
 Damit hat diese Idee die Prüfung nicht bestanden und wird verworfen.
