@@ -72,7 +72,7 @@ Diese Bilder stellen eine zu große Ähnlichkeit mit der Realität dar.
 ![Darstellung von Spinnen in Games](https://user-images.githubusercontent.com/40355411/50164258-74fb4700-02e2-11e9-89ea-38fe03e51902.jpg)
 [11] Darstellung von Spinnen in Games
 
-Durch ihren haarigen Köper den "Fangzähnen" und ihrer Erscheinung, verschrecken diese Darstellungen von Spinnen Kinder und schüren ihre Angst.
+Durch ihren haarigen Köper, den "Fangzähnen" und ihrer Erscheinung, verschrecken diese Darstellungen von Spinnen Kinder und schüren ihre Angst.
 
 ![Kürbis mit Fledermaus](https://user-images.githubusercontent.com/40355411/50164865-0b7c3800-02e4-11e9-96f6-ae26817bfdd9.jpg)
 
