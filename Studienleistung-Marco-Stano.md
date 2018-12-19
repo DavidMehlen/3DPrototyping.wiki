@@ -187,4 +187,7 @@ Ja. Cartoons sind in der Lage alles von quietschbunter Fantasy bis Karikaturen d
 ![](https://imgur.com/yBIHeEw.png)
 
 **Ist mit dem Artstyle akzeptable Qualität in kurzer Zeit erreichbar?**
-Ja, Formen und Farben sind aufwandsarm realisierbar.
+
+Ja, der Artstyle basiert auf Farben und Grundformen, welche schnell und aufwandsarm realisiert werden können. Die Mood der Level Trines basiert ohnehin hauptsächlich auf Licht, welches wir in Unity direkt einfügen und anpassen können.
+
+Damit hat diese Idee die Prüfung bestanden. Wir sind selbstbewusst in der Annahme, dass wir dieses Konzept auch unter starkem Gegenwind verteidigen können.
