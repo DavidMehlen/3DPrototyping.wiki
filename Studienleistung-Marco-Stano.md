@@ -147,3 +147,13 @@ Wir prüfen:
   * Ja, Formen und Farben sind aufwandsarm realisierbar.
 
 Damit hat diese Idee die Prüfung nicht bestanden und wird verworfen. Wir haben gelernt, dass wir zu weit abstrahiert haben.
+
+Versuche, den Abstraktionsgrad etwas zu senken, indem die freie Form des Spielercharakters als "Slime" personifiziert oder die Welt als subatomaren Bereich identifizert werden helfen nicht und sind von uns nicht gut begründbar. Spätestens bei dem Versuch, eine Märchennarrative einzubauen wird klar, dass der Spieler zu viel Exposition ausgesetzt werden müsste, um das Setting zu verstehen.
+
+## "Ist das ein Nussknacker?"
+
+Wir wissen nun ungefähr, in welchem Bereich wir suchen müssen, doch jede konkrete Idee scheiterte bisher an mindestens einer der Fragen.
+
+![](https://imgur.com/tOOtA0O.png)
+
+Die zündende Idee kam erst, als ein Mitglied einer anderen Gruppe einen Blick auf dieses Schaubild warf, nicht verstand was es darstellen sollte und fragte, ob die zweite Figur von links ein Nussknacker sein sollte.
