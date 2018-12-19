@@ -12,6 +12,7 @@ Zusammenfassung hier.
 * [Ideensammlung & Evaluation](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Marco-Stano#ideensammlung--evaluation)
   * Trine als Pixel-Art?
   * "Shapes and Colors" wörtlich genommen?
+  * "Ist das ein Nussknacker?"
 
 # Die Ausgangslage
 
@@ -191,3 +192,13 @@ Ja. Cartoons sind in der Lage alles von quietschbunter Fantasy bis Karikaturen d
 Ja, der Artstyle basiert auf Farben und Grundformen, welche schnell und aufwandsarm realisiert werden können. Die Mood der Level Trines basiert ohnehin hauptsächlich auf Licht, welches wir in Unity direkt einfügen und anpassen können.
 
 Damit hat diese Idee die Prüfung bestanden. Wir sind selbstbewusst in der Annahme, dass wir dieses Konzept auch unter starkem Gegenwind verteidigen können.
+
+# Handlungsempfehlung und Fazit
+
+Meine Handlungsempfehlung für dieses Projekt ist, das Kinderzimmersetting zu wählen und das Projekt daran auszurichten.
+
+Die Aufgabenstellung verlangt von uns einen Klon Trines. Wir haben den Begriff Klon und die Essenz Trines definiert, und davon ausgehend unsere Entscheidungsfreiheiten direkt abgeleitet. Diese Änderung des Settings ist riskant, gemäß unserer Interpretation der Aufgabenstellung jedoch legitim.
+
+Jede wörtlichere Interpretation der Aufgabenstellung hätte zur Folge, dass wir die Aufgabe gem. dem Potenzial unserer Gruppe nicht in der uns zur Verfügung stehenden Zeit erfüllen können - zumindest nicht auf einem Qualitätsstandard, mit dem wir in Verbindung gebracht werden wollen.
+
+Im Ideenpitch wird sich folglich entscheiden, ob das Projekt steht oder fällt. Konkret für den Pitch empfehle ich, alles auf diese Karte zu setzen und den Settingwechsel als Kern unserer Vision und feste Absicht herauszustellen. Der Settingwechsel darf nicht zur Diskussion einladen, sondern muss direkt überzeugen. Als Absicherung empfehle ich jedoch trotzdem eine intensive Debattiervorbereitung um im Notfall selbstbewusst verteidigen zu können.
