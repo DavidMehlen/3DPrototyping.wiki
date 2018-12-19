@@ -154,6 +154,6 @@ Versuche, den Abstraktionsgrad etwas zu senken, indem die freie Form des Spieler
 
 Wir wissen nun ungefähr, in welchem Bereich wir suchen müssen, doch jede konkrete Idee scheiterte bisher an mindestens einer der Fragen.
 
-![](https://imgur.com/eZ4tYif.png)
+![](https://imgur.com/ghwuBTm.png)
 
 Die zündende Idee kam erst, als ein Mitglied einer anderen Gruppe einen Blick auf erste Scribbles dieses Schaubildes warf, nicht verstand was es darstellen sollte und fragte, ob die zweite Figur von links ein Nussknacker wäre.
