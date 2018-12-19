@@ -224,3 +224,4 @@ Im Ideenpitch wird sich folglich entscheiden, ob das Projekt steht oder fällt. 
 * [https://untiedgames.itch.io/valiant-knight](https://untiedgames.itch.io/valiant-knight)
 * [https://dribbble.com/shots/3940399-Blue-Castle-Knight](https://dribbble.com/shots/3940399-Blue-Castle-Knight)
 * [http://stevenmansour.com/files/audiosurf1.png](http://stevenmansour.com/files/audiosurf1.png)
+* [https://www.youtube.com/watch?v=ok6J031RrVA](https://www.youtube.com/watch?v=ok6J031RrVA)
