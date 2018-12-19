@@ -225,3 +225,4 @@ Im Ideenpitch wird sich folglich entscheiden, ob das Projekt steht oder fällt. 
 * [https://dribbble.com/shots/3940399-Blue-Castle-Knight](https://dribbble.com/shots/3940399-Blue-Castle-Knight)
 * [http://stevenmansour.com/files/audiosurf1.png](http://stevenmansour.com/files/audiosurf1.png)
 * [https://www.youtube.com/watch?v=ok6J031RrVA](https://www.youtube.com/watch?v=ok6J031RrVA)
+* [https://picclick.com/Vintage-clown-Pull-String-Puppet-PINOCCHIO-Wood-wooden-362160843218.html](https://picclick.com/Vintage-clown-Pull-String-Puppet-PINOCCHIO-Wood-wooden-362160843218.html)
