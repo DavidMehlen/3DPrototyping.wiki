@@ -13,6 +13,7 @@ Zusammenfassung hier.
   * Trine als Pixel-Art?
   * "Shapes and Colors" wörtlich genommen?
   * "Ist das ein Nussknacker?"
+* [Handlungsempfehlung & Fazit](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Marco-Stano#handlungsempfehlung-&-fazit)
 
 # Die Ausgangslage
 
@@ -193,7 +194,7 @@ Ja, der Artstyle basiert auf Farben und Grundformen, welche schnell und aufwands
 
 Damit hat diese Idee die Prüfung bestanden. Wir sind selbstbewusst in der Annahme, dass wir dieses Konzept auch unter starkem Gegenwind verteidigen können.
 
-# Handlungsempfehlung und Fazit
+# Handlungsempfehlung & Fazit
 
 Meine Handlungsempfehlung für dieses Projekt ist, das Kinderzimmersetting festzusetzen und das Projekt daran auszurichten. Ich bezweifle, dass wir innerhalb der nächsten Tage ein Setting finden, das alle Kriterien auf noch natürlichere Weise erfüllt, wie dieses. Ich empfehle, die Zeit bis zum Ideenpitch dafür zu nutzen, das Konzept zu verfeinern.
 
