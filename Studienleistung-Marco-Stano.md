@@ -98,7 +98,7 @@ Spätestens bei "Shapes & Colors" wird jedoch das Bedürfnis "Fantasy" nicht meh
 
 * _"Wie weit können wir uns nach rechts bewegen, bevor die gestalterische Essenz verloren geht?"_
 
-* _"Wie weit müssen wir uns nach rechts bewegen, sodass das Aufwand eine bewältigbare Größe erreicht?"_
+* _"Wie weit müssen wir uns nach rechts bewegen, sodass der Aufwand eine bewältigbare Größe erreicht?"_
 
 Konkret bedeutet dies, dass wir einen Zusammenschluss aus Setting, Story und Artstyle suchen, welcher alle der folgenden Fragen mit "Ja" beantworten kann:
 
