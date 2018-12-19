@@ -221,3 +221,5 @@ Im Ideenpitch wird sich folglich entscheiden, ob das Projekt steht oder fällt. 
 * [https://www.youtube.com/watch?v=TBLy3SVPNJI](https://www.youtube.com/watch?v=TBLy3SVPNJI)
 * [https://www.ludologie.de/spielforschung/spielertypen/](https://www.ludologie.de/spielforschung/spielertypen/)
 * [https://stickeroid.com/?q=Gandalf+PNG+Image&thisPage=16](https://stickeroid.com/?q=Gandalf+PNG+Image&thisPage=16)
+* [https://untiedgames.itch.io/valiant-knight](https://untiedgames.itch.io/valiant-knight)
+* [https://dribbble.com/shots/3940399-Blue-Castle-Knight](https://dribbble.com/shots/3940399-Blue-Castle-Knight)
