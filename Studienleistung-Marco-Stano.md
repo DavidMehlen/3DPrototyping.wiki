@@ -173,7 +173,7 @@ Ein auf Nostalgie fußendes Kinderzimmersetting könnte endlich die Idee sein, d
 
 Durch Fantasie werden Holzfiguren zum Leben erweckt, ähnlich Toy Story, die sich durch ein Kinderzimmer nach dem Vorbild "Der Boden ist Lava" bewegen müssen. 
 
-Hier abstrahieren wir nicht nur den Artstyle durch erhebliche Cartoonisierung, sondern auch das Setting. Wir sagen, dass ein Märchen mit Spielfiguren und viel Fantasie erzählt wird und visualisieren genau das. Wir zeigen die Spielfiguren im Kinderzimmer, welches an einigen Stellen durch Fantasie verändert wird - beispielsweise durch echte Lava auf dem Boden. Hiermit würde dieses Setting eine Zwischenstufe zwischen Realität und vollständig realisiertem Fantasy-Setting darstellen. Das selbe Geschieht auch auf Seiten des Game Designs, wo wir behaupten, dass das Jump'n'Run-Genre auf "Der Boden ist Lava" zurückgeführt werden kann und bilden hier ebenfalls eine Visualisierung der Stufe zwischen Spiel und Realität.
+Hier abstrahieren wir nicht nur den Artstyle durch erhebliche Cartoonisierung, sondern auch das Setting. Wir sagen, dass ein Märchen mit Spielfiguren und viel Fantasie erzählt wird und visualisieren genau das. Wir zeigen die Spielfiguren im Kinderzimmer, welches an einigen Stellen durch Fantasie verändert wird - beispielsweise durch echte Lava auf dem Boden, wodurch dieses Setting eine Zwischenstufe zwischen Realität und vollständig realisiertem Fantasy-Setting darstellen würde. Das selbe Geschieht auch auf Seiten des Game Designs, wo wir behaupten, dass das Jump'n'Run-Genre auf "Der Boden ist Lava" zurückgeführt werden kann und bilden hier ebenfalls eine Visualisierung der Stufe zwischen Spiel und Realität.
 
 Wir prüfen:
 
