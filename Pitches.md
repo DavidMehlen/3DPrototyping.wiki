@@ -130,4 +130,8 @@ Wir hoffen, wir konnten ihnen hiermit einen unterhaltenden und informativen Einb
 
 # Pitch: Milestone 4 (Content Complete)
 
+Keine Planung notwendig, das Spiel spricht für sich selbst. Herr Mehlen wird das Spiel vorspielen, ich werde kommentieren.
+
 # Pitch: FPP-Präsentation
+
+tbd
