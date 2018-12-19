@@ -4,7 +4,11 @@
 
 # Abstract
 
-Wir haben die Aufgabe, _Trine_, einen 2,5D-Sidescroller, zu klonen, jedoch ist Trine's Setting für unsere Gruppe mit den uns zur Verfügung stehenden Ressourcen (Zeit) und niedrigem gestalterischen Potenzial nicht umsetzbar. **In dieser Studienleistung beantworte ich die Frage, wie unsere Gruppe durch eine Settingsänderung den Arbeitsaufwand so verringern kann, dass er erfüllbaren Umfang erreicht und wie wir sicherstellen können, dass die Aufgabenstellung trotzdem erfüllt bleibt.** Hierzu durchdringen wir zuerst die Aufgabenstellung durch die Definition des Begriffes "Klon", bestimmen daraufhin die Essenz von Trine mithilfe von ludologischen Modellen und leiten daraus Kriterien ab, die das Setting unserer Wahl erfüllen muss. Danach werden Ideen gesammelt und anhand dieser Kriterien bewertet. Abschließend entscheide ich mich für ein Setting und formuliere eine Handlungsempfehlung für die nahe Zukunft.
+Wir haben die Aufgabe, _Trine_, einen 2,5D-Sidescroller, zu klonen, jedoch ist Trine's Setting für unsere Gruppe mit den uns zur Verfügung stehenden Ressourcen (Zeit) und niedrigem gestalterischen Potenzial nicht umsetzbar. 
+
+**In dieser Studienleistung beantworte ich die Frage, wie unsere Gruppe durch eine Settingsänderung den Arbeitsaufwand so verringern kann, dass er erfüllbaren Umfang erreicht und wie wir sicherstellen können, dass die Aufgabenstellung trotzdem erfüllt bleibt.** 
+
+Hierzu durchdringen wir zuerst die Aufgabenstellung durch die Definition des Begriffes "Klon", bestimmen daraufhin die Essenz von Trine mithilfe von ludologischen Modellen und leiten daraus Kriterien ab, die das Setting unserer Wahl erfüllen muss. Danach werden Ideen gesammelt und anhand dieser Kriterien bewertet. Abschließend entscheide ich mich für ein Setting und formuliere eine Handlungsempfehlung für die nahe Zukunft.
 
 # Inhaltsverzeichnis
 
