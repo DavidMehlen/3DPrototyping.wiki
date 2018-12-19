@@ -159,3 +159,32 @@ Wir wissen nun ungefähr, in welchem Bereich wir suchen müssen, doch jede konkr
 Die zündende Idee kam erst, als ein Mitglied einer anderen Gruppe einen Blick auf erste Scribbles dieses Schaubildes warf, nicht verstand was es darstellen sollte und fragte, ob die zweite Figur von links ein Nussknacker wäre. Es würde ihn an diese Holzspielzeuge mit Zugschnur erinnern, die er aus seiner Kindheit kannte.
 
 ![](https://imgur.com/P5LkXvC.png)
+
+Ein auf Nostalgie fußendes Kinderzimmersetting könnte endlich die Idee sein, die perfekt auf die Passform zugeschnitten ist, die wir durch unsere Recherche und Vorarbeit ausgehoben haben. Auf dieser Basis entwickelten wir folgendes Konzept:
+
+![](https://imgur.com/FW8Utmz.png)
+
+![](https://imgur.com/55jFrBA.png)
+
+Durch Fantasie werden Holzfiguren zum Leben erweckt, ähnlich Toy Story, die sich durch ein Kinderzimmer nach dem Vorbild "Der Boden ist Lava" bewegen müssen. 
+
+Hier abstrahieren wir nicht nur den Artstyle durch erhebliche Cartoonisierung, sondern auch das Setting. Wir sagen, dass ein Märchen mit Spielfiguren und viel Fantasie erzählt wird und visualisieren genau das. Wir zeigen die Spielfiguren im Kinderzimmer, welches an einigen Stellen durch Fantasie verändert wird - beispielsweise durch echte Lava auf dem Boden. Hiermit würde dieses Setting eine Zwischenstufe zwischen Realität und vollständig realisiertem Fantasy-Setting darstellen. Das selbe Geschieht auch auf Seiten des Game Designs, wo wir behaupten, dass das Jump'n'Run-Genre auf "Der Boden ist Lava" zurückgeführt werden kann und bilden hier ebenfalls eine Visualisierung der Stufe zwischen Spiel und Realität.
+
+Wir prüfen:
+
+**Unterstützt das Setting intuitiv eine Märchennarrative?**
+
+Ja. Märchengeschichten kennt man im Schwerpunkt aus seiner Kindheit und dem Kinderzimmer, in dem man solche Geschichten erzählt bekommen oder selbst erfunden hat.
+
+**Bleibt der Wiedererkennungswert erhalten?**
+
+Ja, das Spiel featured drei spontan wechselbare Charaktere, die zwar zu Spielzeugen abstrahiert wurden, jedoch stark an den Archetypen der Helden Trines angelehnt sind. Selbst ihre Fähigkeiten sind weitestgehend deckungsgleich und passen trotzdem natürlich in das neue Setting.
+
+**Ist der Artstyle in der Lage, die Vision unmissverständlich darzustellen?**
+
+Ja. Cartoons sind in der Lage alles von quietschbunter Fantasy bis Karikaturen der Realität darzustellen. Paradebeispiel hier ist Nintendo, insbesondere Super Mario Odyssey. In diesem Spiel wurde der Spagat geschafft, daher sind wir uns sicher, dass uns die Wahl des Artstyles nicht daran hindern wird, die Vision zu visualisieren.
+
+![](https://imgur.com/yBIHeEw.png)
+
+**Ist mit dem Artstyle akzeptable Qualität in kurzer Zeit erreichbar?**
+Ja, Formen und Farben sind aufwandsarm realisierbar.
