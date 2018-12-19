@@ -187,7 +187,7 @@ Ja, das Spiel featured drei spontan wechselbare Charaktere, die zwar zu Spielzeu
 
 **Ist der Artstyle in der Lage, die Vision unmissverständlich darzustellen?**
 
-Ja. Cartoons sind in der Lage alles von quietschbunter Fantasy bis Karikaturen der Realität darzustellen. Paradebeispiel hier ist Nintendo, insbesondere Super Mario Odyssey. In diesem Spiel wurde der Spagat geschafft, daher sind wir uns sicher, dass uns die Wahl des Artstyles nicht daran hindern wird, die Vision zu visualisieren.
+Ja. Cartoons sind in der Lage alles von quietschbunter Fantasy bis Karikaturen der Realität darzustellen. Paradebeispiel hier ist Nintendo, insbesondere Super Mario Odyssey. In diesem Spiel wurde der Spagat geschafft, daher sind wir uns sicher, dass uns die Wahl des Artstyles nicht daran hindern wird, unsere Vision auf den Bildschirm zu bringen.
 
 ![](https://imgur.com/yBIHeEw.png)
 
