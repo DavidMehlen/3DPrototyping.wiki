@@ -150,7 +150,7 @@ Wir prüfen:
 
 Damit hat diese Idee die Prüfung nicht bestanden und wird verworfen. Wir haben gelernt, dass wir zu weit abstrahiert haben.
 
-Versuche, den Abstraktionsgrad etwas zu senken, indem die freie Form des Spielercharakters als "Slime" personifiziert oder die Welt als subatomaren Bereich identifizert werden helfen nicht und sind von uns nicht gut begründbar. Spätestens bei dem Versuch, eine Märchennarrative einzubauen wird klar, dass der Spieler zu viel Exposition ausgesetzt werden müsste, um das Setting zu verstehen.
+Versuche, den Abstraktionsgrad etwas zu senken, indem die freie Form des Spielercharakters als "Slime" personifiziert oder die Welt als subatomaren Bereich identifizert werden halfen nicht und waren von uns nicht gut begründbar. Spätestens bei dem Versuch, eine Märchennarrative einzubauen wurde klar, dass der Spieler zu viel Exposition ausgesetzt werden müsste, um das Setting zu verstehen.
 
 ## "Ist das ein Nussknacker?"
 
