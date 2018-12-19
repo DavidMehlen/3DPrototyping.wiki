@@ -35,7 +35,7 @@
 * [Pitches](https://github.com/ChibiTaneki/3DPrototyping/wiki/Pitches)
 * [Pre Prototype: Dokumentation](https://github.com/ChibiTaneki/3DPrototyping/wiki/Pre-Prototype:-Dokumentation)
 
-## Studienleistung
+## Studienleistungen
 
 * [**David Mehlen**](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-David-Mehlen)
 * [**Eva Goodnight**](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Eva-Goodnight)
