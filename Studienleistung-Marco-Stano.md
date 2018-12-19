@@ -219,3 +219,4 @@ Im Ideenpitch wird sich folglich entscheiden, ob das Projekt steht oder fällt. 
 
 * [https://wall.alphacoders.com/big.php?i=270048&lang=German](https://wall.alphacoders.com/big.php?i=270048&lang=German)
 * [https://www.youtube.com/watch?v=TBLy3SVPNJI](https://www.youtube.com/watch?v=TBLy3SVPNJI)
+* [https://www.ludologie.de/spielforschung/spielertypen/](https://www.ludologie.de/spielforschung/spielertypen/)
