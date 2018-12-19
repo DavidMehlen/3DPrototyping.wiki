@@ -195,7 +195,7 @@ Damit hat diese Idee die Prüfung bestanden. Wir sind selbstbewusst in der Annah
 
 # Handlungsempfehlung und Fazit
 
-Meine Handlungsempfehlung für dieses Projekt ist, das Kinderzimmersetting zu wählen und das Projekt daran auszurichten.
+Meine Handlungsempfehlung für dieses Projekt ist, das Kinderzimmersetting festzusetzen und das Projekt daran auszurichten. Ich bezweifle, dass wir innerhalb der nächsten Tage ein Setting finden, das alle Kriterien auf noch natürlichere Weise erfüllt, wie dieses. Ich empfehle, die Zeit bis zum Ideenpitch dafür zu nutzen, das Konzept zu verfeinern.
 
 Die Aufgabenstellung verlangt von uns einen Klon Trines. Wir haben den Begriff Klon und die Essenz Trines definiert, und davon ausgehend unsere Entscheidungsfreiheiten direkt abgeleitet. Diese Änderung des Settings ist riskant, gemäß unserer Interpretation der Aufgabenstellung jedoch legitim.
 
