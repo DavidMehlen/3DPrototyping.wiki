@@ -14,6 +14,7 @@ Zusammenfassung hier.
   * "Shapes and Colors" wörtlich genommen?
   * "Ist das ein Nussknacker?"
 * [Handlungsempfehlung & Fazit](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Marco-Stano#handlungsempfehlung--fazit)
+* [Quellen](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Marco-Stano#quellen)
 
 # Die Ausgangslage
 
@@ -203,3 +204,5 @@ Die Aufgabenstellung verlangt von uns einen Klon Trines. Wir haben den Begriff K
 Jede wörtlichere Interpretation der Aufgabenstellung hätte zur Folge, dass wir die Aufgabe gem. dem Potenzial unserer Gruppe nicht in der uns zur Verfügung stehenden Zeit erfüllen können - zumindest nicht auf einem Qualitätsstandard, mit dem wir in Verbindung gebracht werden wollen.
 
 Im Ideenpitch wird sich folglich entscheiden, ob das Projekt steht oder fällt. Konkret für den Pitch empfehle ich, alles auf diese Karte zu setzen und den Settingwechsel als Kern unserer Vision und feste Absicht herauszustellen. Der Settingwechsel darf nicht zur Diskussion einladen, sondern muss direkt überzeugen. Als Absicherung empfehle ich jedoch trotzdem eine intensive Debattiervorbereitung um im Notfall selbstbewusst verteidigen zu können.
+
+# Quellen
