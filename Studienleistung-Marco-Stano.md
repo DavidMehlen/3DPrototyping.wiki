@@ -26,7 +26,7 @@ Hierzu durchdringen wir zuerst die Aufgabenstellung durch die Definition des Beg
 
 # Die Ausgangslage
 
-Um den Wechsel von mittelalterlichem Märchensetting zu Kinderzimmer der 90er-Jahre verstehen und begründen zu können müssen wir ganz an den Anfang des Moduls zurück - zum ersten Tag, als die Aufgabe gestellt und die Gruppen eingeteilt wurden.
+Um zu verstehen, weshalb wir uns diese Frage überhaupt stellen mussten, müssen wir ganz an den Anfang des Moduls zurück - zum ersten Tag, als die Aufgabe gestellt und die Gruppen eingeteilt wurden.
 
 Dadurch, dass die Gruppeneinteilung eher „sozialpolitisch“ motiviert war, wurden die Potenziale des Kurses nicht gleichmäßig auf die einzelnen Gruppen verteilt. So kam es, dass unsere Gruppe G aus zwei programmierstarken Personen bestand und sich unser gestalterisches Potenzial eher in Grenzen hielt.
 
