@@ -54,7 +54,7 @@ Unser Gedankengang ist zuerst folgender:
 
 Klont man ein Spiel auf korrekte Art und Weise, bewahrt also das, was das Spiel ausmacht, dann sind die Zielgruppen von Original und Klon deckungsgleich - jemandem, dem Trine gefällt, sollte unser Spiel aus denselben Gründen ebenfalls gefallen. Unser Plan ist nun, die Zielgruppe von Trine zu bestimmen und daraus Personas abzuleiten, die uns dabei Helfen, die Essenz zu identifizieren.
 
-![](https://imgur.com/Hwc4prK.png)
+![](https://imgur.com/otycB6n.png)
 
 Bei Trine stoßen wir jedoch auf ein Problem: Die Zielgruppe kann nicht bestimmt werden, weder durch Quellen seitens der Entwickler, noch von uns selbst.
 
