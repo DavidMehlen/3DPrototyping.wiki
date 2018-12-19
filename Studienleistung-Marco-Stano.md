@@ -1,4 +1,4 @@
-Schickes Titelbild hier.
+![](https://imgur.com/Ty47ZAB.png)
 
 # Abstract
 
