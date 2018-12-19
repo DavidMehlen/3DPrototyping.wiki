@@ -227,6 +227,5 @@ Im Ideenpitch wird sich folglich entscheiden, ob das Projekt steht oder fällt. 
 * [https://www.youtube.com/watch?v=ok6J031RrVA](https://www.youtube.com/watch?v=ok6J031RrVA)
 * [https://picclick.com/Vintage-clown-Pull-String-Puppet-PINOCCHIO-Wood-wooden-362160843218.html](https://picclick.com/Vintage-clown-Pull-String-Puppet-PINOCCHIO-Wood-wooden-362160843218.html)
 * [https://img.game.co.uk/ml2/6/5/5/8/655889_scr3_a.png](https://img.game.co.uk/ml2/6/5/5/8/655889_scr3_a.png)
-* [https://www.dlcompare.de/upload/cache/slider/upload/gameimage/file/27857.jpeg]
-(https://www.dlcompare.de/upload/cache/slider/upload/gameimage/file/27857.jpeg)
+* [https://www.dlcompare.de/upload/cache/slider/upload/gameimage/file/27857.jpeg](https://www.dlcompare.de/upload/cache/slider/upload/gameimage/file/27857.jpeg)
 * [https://www.gamasutra.com/view/feature/134842/personality_and_play_styles_a_.php](https://www.gamasutra.com/view/feature/134842/personality_and_play_styles_a_.php)
