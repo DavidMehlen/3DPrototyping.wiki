@@ -1,3 +1,5 @@
+Schickes Titelbild hier.
+
 # Abstract
 
 Zusammenfassung hier.
@@ -206,3 +208,5 @@ Jede wörtlichere Interpretation der Aufgabenstellung hätte zur Folge, dass wir
 Im Ideenpitch wird sich folglich entscheiden, ob das Projekt steht oder fällt. Konkret für den Pitch empfehle ich, alles auf diese Karte zu setzen und den Settingwechsel als Kern unserer Vision und feste Absicht herauszustellen. Der Settingwechsel darf nicht zur Diskussion einladen, sondern muss direkt überzeugen. Als Absicherung empfehle ich jedoch trotzdem eine intensive Debattiervorbereitung um im Notfall selbstbewusst verteidigen zu können.
 
 # Quellen
+
+Quellen hier.
