@@ -13,7 +13,7 @@ Zusammenfassung hier.
   * Trine als Pixel-Art?
   * "Shapes and Colors" wörtlich genommen?
   * "Ist das ein Nussknacker?"
-* [Handlungsempfehlung & Fazit](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Marco-Stano#handlungsempfehlung-&-fazit)
+* [Handlungsempfehlung & Fazit](https://github.com/ChibiTaneki/3DPrototyping/wiki/Studienleistung-Marco-Stano#handlungsempfehlung--fazit)
 
 # Die Ausgangslage
 
