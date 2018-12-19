@@ -156,6 +156,6 @@ Wir wissen nun ungefähr, in welchem Bereich wir suchen müssen, doch jede konkr
 
 ![](https://imgur.com/ghwuBTm.png)
 
-Die zündende Idee kam erst, als ein Mitglied einer anderen Gruppe einen Blick auf erste Scribbles dieses Schaubildes warf, nicht verstand was es darstellen sollte und fragte, ob die zweite Figur von links ein Nussknacker wäre. Es würde ihn an diese Holzspielzeuge mit Zugschnur erinnern.
+Die zündende Idee kam erst, als ein Mitglied einer anderen Gruppe einen Blick auf erste Scribbles dieses Schaubildes warf, nicht verstand was es darstellen sollte und fragte, ob die zweite Figur von links ein Nussknacker wäre. Es würde ihn an diese Holzspielzeuge mit Zugschnur erinnern, die er aus seiner Kindheit kannte.
 
 ![](https://imgur.com/P5LkXvC.png)
