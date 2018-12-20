@@ -44,3 +44,20 @@ Betrachtet wird erst der normale Jump aus dem Stand wie in der Abb.(1). Der Spie
          Abb.(2) Reale Physik auf Spielerfigur
 
 In Abb.(2) wird eine Situation dargestellt, die man in physikbasierten Spielen betrachten muss. Einen Großteil der roten Kontaktfläche der Spielfigur berührt keine Oberfläche. In der realen Physik würde auf der Spielfigur die Gravitationskraft wirken und ein Drehmoment würde dazu verleiten, dass die Spielfigur von der Plattform fehlt. In Trine wird auf die Spielfigur nur die Gravitationskraft angewendet, wenn die gesamte rote Kontaktfläche der Figur mit keiner Plattform kollidiert.
+
+
+## Mögliche Begrenzung des Jumps
+
+![Sprung auf schräger Oberfläche](https://user-images.githubusercontent.com/40355365/50267359-49ce4000-0427-11e9-8a4d-b18ef16d9357.png)
+
+	 Abb.(3) Sprung auf schräger Oberfläche
+
+In Trine gibt es zu stationären Plattformen noch schräge und bewegliche Plattformen, die Physik auf die Spielfigur wirken. Bei der schrägen Plattform (Bespiel der Wippe: Abb.(3)) ist der Spieler noch in der Lage bei einem sehr steilen Anhang von der Oberfläche abzuspringen. Ab ungefähr bei einer Drehung von 80° ist ein Jump von der Plattform nicht mehr möglich und die Spielfigur gleitet an der Seite der Plattform entlang. Desweitern ist ein Jump von jeder Seite einer Plattform möglich ist. Dies kann anhand der Wippe schnell reproduziert werden.
+
+Mit dem vorherigen Punkt ist ein Jump durch eine Plattform, wie sie in der folgenden Abb.(4) nicht möglich. Eine Translation durch eine Plattform wird dadurch verhindert, dass die Spielfigur kontrolliert ob es mit einem Objekt kollidiert und dementsprechend wird die Bewegung in die gewollte Richtung verhindert.
+
+![Kollision mit Plattform](https://user-images.githubusercontent.com/40355365/50267351-48047c80-0427-11e9-8726-e79e3a232883.PNG)
+
+	 Abb.(4) Kollision mit Plattform
+
+Mithilfe von der Abb.(2) können wir schlussfolgern, dass der Spieler die Fähigkeit wiederbekommt einen neuen Jump auszuführen wenn er mit einer Plattform oder Objekt kollidiert. Aber diese Kollision muss zwischen den Füßen der Spielfigur und der Plattform stattfinden, sonst wird der Jump einem Spieler verwehrt.          
