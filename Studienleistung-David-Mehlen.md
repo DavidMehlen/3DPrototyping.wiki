@@ -32,3 +32,11 @@ Ist die Implementierung eines Jumps in einem Jump and Run so simpel wie man es s
 In Trine gibt es unterschiedlichen Arten von Plattform mit denen der Spieler interagieren kann und dementsprechend auch abspringen kann.
 
 ![Kräfte die beim Jump wirken](https://user-images.githubusercontent.com/40355365/50267350-48047c80-0427-11e9-9f80-81aba2da0de9.PNG)
+
+	 Abb.(1)  Kräfte die beim Jump wirken 
+
+Durch die unterschiedlichen interaktiven und Funktionalitäten der Plattformen in Welt, müssen diese kristallisiert werden. Um später jeden Fall zu betrachten in welchen Fällen ein Single Jump noch möglich wäre. In Trine gibt es etliche viele Plattformen wie bewegliche, schräge oder stationäre Plattformen, die Welt aufbauen. Bei stationären Plattformen kann der Player auf der geraden sowie geformten laufen und springen. An der simpelsten Ableitung einer Plattform, eine waagerechte Oberfläche kann der Jump stark runtergebrochen, die dieser funktioniert. 
+
+Betrachtet wird erst der normale Jump aus dem Stand wie in der Abb.(1). Der Spieler bewirkt mit dem Jump einen Impuls in die vertikale positive Richtung. Dabei wirkt die Gravitation auf den Spielerfigur erst, wenn diese den Kontakt mit dem Boden verliert. Wäre dies nicht der Fall, so hätte die Spielerfigur eine permanente Beschleunigung, die auf ihn wirkt. Mit der Konsequenz, dass ein Jump nicht mehr ausführbar ist, weil der Impuls in Jump-Richtung zu gering ist im Vergleich zur Kraft, die die Figur nach unten zieht. 
+
+![Reale Physik auf Spielfigur](https://user-images.githubusercontent.com/40355365/50267352-489d1300-0427-11e9-8e00-4a7e59178f50.PNG)
