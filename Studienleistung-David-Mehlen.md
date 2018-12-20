@@ -86,7 +86,7 @@ In Trine gibt es insgesamt 2 Situation wo ein Jump in der Luft ermöglicht wird.
 
 	 Abb.(7) Zusätzlicher Boxtrigger für Kollisioncheck
 
-Spieler und Plattformen haben alle einen Collider, somit diese Objekte miteinander interagieren können, wenn diese durch Physik miteinander kollidieren. Einerseits können wir über den Kollisionscheck feststellen ob Spieler mit einer Plattform interagiert. Jedoch zusätzlich dazu setzen wir eine Box auf die Oberfläche von denen man abspringen kann. Mit der Idee, dass beim Betreten der Box der Spieler wieder springen darf. Dabei darf die Box nicht ein Kollider sein, mit welches der Spieler eine physikalische Interaktion hat. Verlässt der Spieler die Box ohne einen Jump vorher ausgeführt zu haben, kann der Spieler immer noch den Sprung auslösen. Die Box gibt den Spieler nur die Möglichkeit wieder das nach einem beliebigen Zeitpunkt ein Jump wiederausgeführt werden kann und bedeutet auf nicht das ein Spieler nicht springen kann, wenn er keine Box berührt.
+Spieler und Plattformen haben alle einen Collider, wodurch diese Objekte durch Physik miteinander interagieren können. Einerseits können wir über den Kollisionscheck feststellen ob Spieler mit einer Plattform interagiert. Zusätzlich dazu setzen wir eine Box auf die Oberfläche von denen man abspringen kann. Mit der Idee, dass beim Betreten der Box der Spieler wieder springen darf. Dabei darf die Box nicht ein Collider sein, mit welches der Spieler eine physikalische Interaktion hat. Verlässt der Spieler die Box ohne einen Jump vorher ausgeführt zu haben, kann der Spieler immer noch den Sprung auslösen. Die Box gibt den Spieler nur die Möglichkeit wieder das nach einem beliebigen Zeitpunkt ein Jump wiederausgeführt werden kann und bedeutet aber auch nicht das ein Spieler nicht springen kann, wenn er keine Box berührt.
 
 Schlussendlich wird bei dieser Idee zusätzlich zum üblichen Collider bei den Plattformen noch eine oder mehrere Triggerboxen angelegt, die den Jump für den Spieler resetten.
 
@@ -204,7 +204,7 @@ Meine Handlungsempfehlung für dieses Projekt ist, den Jump mit dem Raycast zu i
 
 	 Abb.(16)  Mögliche Implementierung des Raycasts
 
-Anhand der Abb.(16) würde an beiden Enden des Kolliders  ein Raycast angelegt. Dieser soll immer in Richtung seiner Füße schauen ob der Raycast einen Kollider trifft. Jedoch ist die Länge des Raycasts nicht unendlich, sondern sie wurde auf eine Zahl begrenzt. Wird ein Kollider getroffen, wird der Boolean Wert isGrounded auf true gesetzt und das kann nur sein wenn der Spieler auf der Plattform ist.
+Anhand der Abb.(16) würde an beiden Enden des Kolliders  ein Raycast angelegt. Dieser soll immer in Richtung seiner Füße schauen ob der Raycast einen Collider trifft. Jedoch ist die Länge des Raycasts nicht unendlich, sondern sie wurde auf eine Zahl begrenzt. Wird ein Collider getroffen, wird der Boolean Wert isGrounded auf true gesetzt und das kann nur sein wenn der Spieler auf der Plattform ist.
 
 Durch die Implementierung des Jumps soll der Spieler sich intuitive durch die Welt bewegen können, dies kann nur funktionieren, wenn der Jump an den intuitivsten Situationen immer beim Input den Jump visuell als Feedback auf dem Schirm sehen kann. 
 
