@@ -60,4 +60,20 @@ Mit dem vorherigen Punkt ist ein Jump durch eine Plattform, wie sie in der folge
 
 	 Abb.(4) Kollision mit Plattform
 
-Mithilfe von der Abb.(2) können wir schlussfolgern, dass der Spieler die Fähigkeit wiederbekommt einen neuen Jump auszuführen wenn er mit einer Plattform oder Objekt kollidiert. Aber diese Kollision muss zwischen den Füßen der Spielfigur und der Plattform stattfinden, sonst wird der Jump einem Spieler verwehrt.          
+Mithilfe von der Abb.(2) können wir schlussfolgern, dass der Spieler die Fähigkeit wiederbekommt einen neuen Jump auszuführen wenn er mit einer Plattform oder Objekt kollidiert. Aber diese Kollision muss zwischen den Füßen der Spielfigur und der Plattform stattfinden, sonst wird der Jump einem Spieler verwehrt.   
+
+## Jump in der Luft
+
+![Verlauf des Jump Reset nach einem Jump](https://user-images.githubusercontent.com/40355365/50267353-489d1300-0427-11e9-9de5-d6375234aba9.PNG) 
+
+	 Abb.(5) Verlauf des Jump Reset nach einem Jump
+
+In Trine ist ein Jump in der Luft möglich, dies kann nur zur Stande kommen, wenn der Spieler in der Luft befindet, ohne ein Jump benutzt zu haben. Dieses deutet darauf hin, dass während dem Gameplay der Input der Jump mitverfolgt wird und sich merkt ob ein Jump zuvor ausgelöst wurde.
+
+Somit können wir einen Ablauf erstellen wie die Jump Abfrage in Spiel abläuft. Nach jedem Sprung wird geschaut ob die Spielfigur auf einer Plattform ist oder in der Luft. Im ersten Fall wenn der Spieler in der Luft ist, wird der Jump Input verweigert und bei jedem Frame wird abgefragt, ob er auf der einer Plattform ist. Im anderen Fall, wenn er in auf einer Plattform ist, ist der Input für den Jump aktiv und kann wieder ausgelöst werden.
+
+![Sprung nachdem Enterhackenschwung](https://user-images.githubusercontent.com/40355365/50267365-4a66d680-0427-11e9-8196-19c4c74b0c58.png)
+
+	 Abb.(6) Sprung nachdem Enterhackenschwung
+
+In Trine gibt es insgesamt 2 Situation wo ein Jump in der Luft ermöglicht wird. Ein Jump, der ausgeführt wird, wenn man von einer Plattform runterläuft. Ein weiterer Jump kann ausgeführt werden, wenn man als den „Thief“ Charakter sich mit dem Enterhacken schwingt und abspringt. In den beiden Fällen wird beim Auslösen des Jumps die Geschwindigkeit nach unten kurzfristig auf Null gesetzt. Die kurzfristige Nullsetzung ist daher wichtig damit ein Sprung nach oben nicht durch die Geschwindigkeit negiert wird.
