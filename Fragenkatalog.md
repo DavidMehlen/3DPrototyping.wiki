@@ -60,6 +60,8 @@ Soll das Zimmer der Hintergrund sein, oder die Spielebene? Wenn Spielebene, scha
 
 # Technische Direktion:
 
+Wie soll der Jump implementiert werden?
+
 Wie implementiert man den Animation Manager + wie funktioniert es in Unity?
 
 Müssen wir unsere eigene Physikengine schreiben?
