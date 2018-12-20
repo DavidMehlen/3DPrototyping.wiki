@@ -96,3 +96,14 @@ Schlussendlich wird bei dieser Idee zusätzlich zum üblichen Collider bei den P
 ![Spieler Position mit kollidierender Plattform vergleichen ](https://user-images.githubusercontent.com/40355365/50267360-49ce4000-0427-11e9-8da5-a1e96a8d6604.PNG)
 
 	 Abb.(8) Spieler Position mit kollidierender Plattform vergleichen 
+
+Jedes Objekt in der Szene des Spiels hat sein eigenes Koordinatensystem und zusätzlich dazu noch spezifisch in der Welt positioniert. Die Position in der Welt erfolgt jedoch in Weltkoordinaten. Mit der obigen Abbildung sieht man, dass jedes Objekt ein Koordinatensystem besitzt, an dem jedes Objekt sich orientiert. Dadurch werden die lokale Rotation, Skalierung und Position des Objektes bestimmt. Erst im Weltkoordinatensystem bekommt man erst eine Relation wo ein Objekt im Bezug zu einem anderen Objekt in der Welt positioniert ist. 
+
+Den Bezug zu anderen Objekten in der Welt nutzen wir aus. Betrachten wir das Abb(8) genau, indem wir einfach annehmen, dass die Koordinatenachsen in positiver Richtung zeigen. Das würde bedeuten, dass die Spielfigur mit y1 einen größeren y-Wert hat als die Plattform mit y2. 
+
+Ein Jump des Spielers wird immer resettet, wenn dieser auf eine Plattform landet, in anderen Worten, wenn der y-Wert des Spielers größer ist als die Plattform und der x-Wert Spieler innerhalb x1 und x2 befindet. In dem Fall darf der Spieler wieder springen, sonst nicht.
+
+
+![Verlauf des Jump Reset beim Positionenvergleich](https://user-images.githubusercontent.com/40355365/50267361-4a66d680-0427-11e9-8625-d3f399d780bb.PNG)
+
+	 Abb.(9) Verlauf des Jump Reset beim Positionenvergleich
