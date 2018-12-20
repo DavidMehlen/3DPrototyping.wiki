@@ -107,3 +107,40 @@ Ein Jump des Spielers wird immer resettet, wenn dieser auf eine Plattform landet
 ![Verlauf des Jump Reset beim Positionenvergleich](https://user-images.githubusercontent.com/40355365/50267361-4a66d680-0427-11e9-8625-d3f399d780bb.PNG)
 
 	 Abb.(9) Verlauf des Jump Reset beim Positionenvergleich
+
+## Raycast
+
+Ein Raycast ist ein Vektor, der von einem Ursprungspunkt in einer gegebenen Länge in eine Richtung zeigt und dabei prüft der Raycast ob einen ein Collider trifft. Der Raycast untersucht über seine ganze Länge ob etwas getroffen wurde. Falls as getroffenen Obejkt ein Collider besitzt, wird dieser in einem Raycast hit Array gespeichert. Dies ist sehr vorteilhaft falls man mehrere Objekte kontrollieren will. Aber beim Jump spielt der allererste Collider nur eine Rolle, mit der der Raycast kollidert und die restlichen können komplett ignoriert werden.
+
+Da der Raycast nur von einem Punkt ausgeht und müssen an der Spielfigur mehrere Raycasts angeheftet werden Abb(10). Somit verhindert man, dass das Spiel nicht denkt, dass man nicht mehr auf der Plattform ist. In Trine kann muss der komplette Charakter über die Kante der Plattform gehen bevor dieser runterfällt. Wenn man den Raycast nur an einer Stelle setzen würde und man den Charakter fast über die ganze Kante gehen lässt, kann ein folgende Situation vorkommen. 
+
+![Raycast-Darstellung auf dem Spieler](https://user-images.githubusercontent.com/40355365/50267362-4a66d680-0427-11e9-88ac-35f6e0653103.PNG)
+
+	 Abb.(10) Raycast-Darstellung auf dem Spieler
+
+Wenn die Spielfigur springt und wieder an der Kante der Plattform landet, kann es sein, dass der Raycast an einer Stelle angebracht wird, wo der Raycast die Plattform nicht trifft. Der Spieler wird in dem Fall kein weiterer Sprung ausführen können, weil der Raycast keine Plattform trifft obwohl die Figur wieder auf der Plattform steht.
+Deswegen sind mehrere Raycast, die vom Spieler ausgehen, von Nöten. Damit der Spieler immer noch seinen Jump bekommt, wenn dieser auf der Plattform steht. 
+
+# Validitätsprüfung
+
+## Schräge Plattform Problem (Colliders und Trigger)
+
+Beim Collider wird der Check über eine zusätzliche Box kontrolliert. Das Problem taucht bei rotieren Plattformen auf. Abb.(11) Eine 360° drehbare Wippe muss an allen Seiten für den Spieler  als Sprungoberfläche genutzt werden können. Springt der Spieler von einer Plattform auf sehr steile Wippe, sollte der Spieler eigentlich nur unten fallen. Jedoch wenn er auf den Trigger der Wippe springt, kann er einen weiteren Jump ausführen. Dadurch hat man im Spiel eine Situation generiert, in welcher man als Spieler mehrere Jumps hintereinander ausführen kann. Der Spieler würde somit nicht mehr auf den Single Jump begrenzt sein.
+
+![Boxtrigger auf Wippen](https://user-images.githubusercontent.com/40355365/50267358-4935a980-0427-11e9-93d2-67d2837d0030.PNG)
+
+	 Abb.(11) Boxtrigger auf Wippen
+
+Bei stationären Plattformen würde diese Jump Implementierung funktionieren, aber bei rotierenden Plattformen und Plattformen mit mehreren Trigger, ist man nicht mehr vom Single Jump begrenzt.
+
+## Höhenproblematik (Koordinatenursprungsvergleich)
+
+Die Überprüfung durch die Position der Objekte bringt mit sich mehrere Probleme. Einerseits kann man an der Kante der Objekte nicht nachweisen, ob der Player auf der Plattform steht und dabei innerhalb den Punkten x2 und x3 ist.
+
+![](https://user-images.githubusercontent.com/40355365/50267363-4a66d680-0427-11e9-8ae4-4809f23fc9e4.PNG )
+
+Anhand der obigen Bedingung kann der Spieler auf dem Kanten steht, dort einmal senkrecht hochspringen und beim Landen keinen neuen weiteren Jump bekommen. Zusätzlich dazu können Jumps bei zu sehr schrägen Plattformen gar nicht ausgeführt werden. Der Koordinatenursprung des Spielers kann ab einem gewissen Punkt unter dem Koordinatenursprung der Plattform verlagert sein und trotzdem auf der oberen Seite der Plattform stehen. 
+
+![Positionenvergleich mit einer Wippe](https://user-images.githubusercontent.com/40355365/50268325-a121df80-042a-11e9-804f-8ea48804905c.png)
+
+	 Abb.(12) Positionenvergleich mit einer Wippe
