@@ -35,7 +35,7 @@ In Trine gibt es unterschiedlichen Arten von Plattform mit denen der Spieler int
 
 	 Abb.(1)  Kräfte die beim Jump wirken 
 
-Durch die unterschiedlichen interaktiven und Funktionalitäten der Plattformen in Welt, müssen diese erstmal kristallisiert werden. Um  darausspäter jeden Fall zu betrachten, in welches ein Single Jump noch möglich wäre. In Trine gibt es etliche viele Plattformen wie bewegliche, schräge oder stationäre Plattformen, die Welt aufbauen. Bei stationären Plattformen kann der Player auf der geraden sowie geformten laufen und springen. An der simpelsten Ableitung einer Plattform, eine waagerechte Oberfläche kann der Jump stark runtergebrochen, die dieser funktioniert. 
+Durch die unterschiedlichen interaktiven und Funktionalitäten der Plattformen in Welt, müssen diese erstmal kristallisiert werden. Um  darausspäter jeden Fall zu betrachten, in welches ein Single Jump noch möglich wäre. In Trine gibt es etliche viele Plattformen die beweglich, schräg oder stationär sind, welche die Welt aufbauen. Bei stationären Plattformen kann der Player auf der geraden sowie geformten laufen und springen. An der simpelsten Ableitung einer Plattform, einer waagerechten Oberfläche kann der Jump stark runtergebrochen werden. 
 
 Betrachtet wird erst der normale Jump aus dem Stand wie in der Abb.(1). Der Spieler bewirkt mit dem Jump einen Impuls in die vertikale positive Richtung. Dabei wirkt die Gravitation auf den Spielerfigur erst, wenn diese den Kontakt mit dem Boden verliert. Wäre dies nicht der Fall, so hätte die Spielerfigur eine permanente Beschleunigung, die auf ihn wirkt. Mit der Konsequenz, dass ein Jump nicht mehr ausführbar ist, weil der Impuls in Jump-Richtung zu gering ist im Vergleich zur Kraft, die die Figur nach unten zieht. 
 
