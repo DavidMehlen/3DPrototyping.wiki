@@ -187,3 +187,47 @@ Es wird nur ein Raycast vom Ursprung des Koordinatensystems senkrecht nach unten
 Implementierung von 2 Raycast, die dieses Mal an den Seiten des Playercolliders gesetzt werden. Wenn man die Raycast an den Seiten anheftet kann man während dem Laufen von der Kante abspringen. Dies ist ein wichtiger Punkt um das intuitive Gefühl vom typischen Jump & Run wieder zu gegeben. Die Reichweite des Raycasts wurde so angepasst, dass diese kurz unter dem Playercollider rausragen. Damit hat man den Vorteil, dass der Raycast jeweils nur einen Collider wahrnimmt.
 
 Wichtig Punkt ist und bleibt die Performance. Mit dem Hinzufügen eines weiteren Raycasts hat man die Performance auf dem ersten Blick nicht verbessert. Jedoch gewinnt man die Performance wieder indem wir keinen Array anlegen, in welche mehrfache Colliders reingesetzt werden sobald der Raycast ein Objekt mit einem Collider findet. Desweitern soll man meiden jeden Frame den Raycast zu verwenden und ihn nur zu verwenden, wenn man den Jump Input ausgeführt hat und der Spieler effektiv in der Luft ist. Ansonsten soll nie der Raycast angewendet werden.
+
+## Evaluation
+
+Von den vorherigen Punkten ist Raycast die beste Alternative, die wir nutzen können um einen funktionsähnlichen Jumpcheck wie bei Trine in unserem Klon nachzubilden. 
+
+Für die Umsetzung haben wir zwei Varianten des Raycasts ausgebaut und verbessert. Im Vergleich zur ersten Variante löst die zweite Variante das Problem, dass an einigen Situationen wie Kanten, der Jump nicht resettet wird und nicht mehr ausführbar wäre.
+
+ Desweitern wird die Performance dadurch beansprucht, weil ein 2. Raycast beigefügt wird. Dementsprechend könnte es im Spiel zu Lags führen wenn die Raycast jeden Frame ausgeführt werden. Deswegen muss als Ausgleich die Kontrolle nur in der Luft ausgeführt werden, wenn der Jump Input Button bereits gedrückt wurde.
+
+# Handlungsempfehlung
+
+Meine Handlungsempfehlung für dieses Projekt ist, den Jump mit dem Raycast zu implementieren. In den ersten Varianten des Prototyps wird die Bewegung des Charakters als erstes implementiert. Ohne ein gutes Gerüst in der Bewegung beispielsweise Jump des Charakters zu haben, können wir das Gefühl eines typischen Jump & Runs nicht hervorheben. Mit dem Raycast können wir alle Jump Situationen, die auch in Trine vorkommen implementieren.
+
+![ Mögliche Implementierung des Raycasts](https://user-images.githubusercontent.com/40355365/50267364-4a66d680-0427-11e9-9f09-1c51e2257895.PNG)
+
+	 Abb.(16)  Mögliche Implementierung des Raycasts
+
+Anhand der Abb.(16) würde an beiden Enden des Kolliders  ein Raycast angelegt. Dieser soll immer in Richtung seiner Füße schauen ob der Raycast einen Kollider trifft. Jedoch ist die Länge des Raycasts nicht unendlich, sondern sie wurde auf eine Zahl begrenzt. Wird ein Kollider getroffen, wird der Boolean Wert isGrounded auf true gesetzt und das kann nur sein wenn der Spieler auf der Plattform ist.
+
+Durch die Implementierung des Jumps soll der Spieler sich intuitive durch die Welt bewegen können, dies kann nur funktionieren, wenn der Jump an den intuitivsten Situationen immer beim Input den Jump visuell als Feedback auf dem Schirm sehen kann. 
+
+ Eine mögliche Gefahr existiert desto trotz immer noch bei der Performance. Der Raycast ist schon rechenintensiv je nachdem wie oft er ausgeführt. Der Klon wird bei uns ein ganzes Level sein, welches Puzzles beinhalten, die man lösen müsste. Dementsprechend kommen im späteren Verlauf der Entwicklung neue Objekte hinzu, die die Performance auch beeinflussen, Lighting zum Beispiel.
+
+Jedoch werden wir unser Spiel im Art Bereich auf den Low-Level beibehalten, sodass die Performance im Spiel nicht zu stark von den Modellen und Art runtergesetzt wird und es dementsprechend nicht so schlimm wäre, wenn der Jump mithilfe des Raycasts umgesetzt wird.
+
+# Quellenverzeichnis
+
+Trine – The Game
+
+https://docs.unity3d.com/ScriptReference/Physics.Raycast.html
+
+http://trine.wikia.com/wiki/Trine_Wiki
+
+https://forum.unity.com/threads/raycast-on-colliders-without-rigidbodies.57913/
+
+https://forum.unity.com/threads/raycast-ground-check.456800/
+
+https://www.youtube.com/watch?v=yvX4ttbWLOQ
+
+https://www.youtube.com/watch?v=7KiK0Aqtmzc
+
+https://www.youtube.com/watch?v=jMu-p_Oy1pM
+
+https://docs.unity3d.com/Manual/CollidersOverview.html
