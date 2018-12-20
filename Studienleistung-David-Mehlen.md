@@ -24,3 +24,9 @@
 Zu Beginn des Moduls haben wir uns für ein Spiel entschieden welches analysieren und nachher einen Klon davon entwickeln. Wir entschieden uns für Trine, ein physikbasierendes Puzzle Game mit Jump and Run Elementen. Trine legt das Gameplay sehr stark auf die Physik. Wie der Charakter damit interagiert und dementsprechend manipulieren kann. Da Trine ein physikbasierendes Spiel ist mit nicht horizontal flachen Plattformen ist, ist Betrachtung der fundamentalsten Mechanik in einem Jump and Run Spiel interessant.
 
 Ist die Implementierung eines Jumps in einem Jump and Run so simpel wie man es sich denkt. Desweitern Trine kein 2D typisches Jump and Run Spiel mit nur horizontalen flachen Plattformen. Um diesen Trine-ähnlichen Jump reproduzieren müssen mehrere Bedingungen beachtet werden wie dieser Jump funktioniert.
+
+# Analyse des Jumps in Trine
+
+## Grundprinzip des Jumps
+
+In Trine gibt es unterschiedlichen Arten von Plattform mit denen der Spieler interagieren kann und dementsprechend auch abspringen kann.
