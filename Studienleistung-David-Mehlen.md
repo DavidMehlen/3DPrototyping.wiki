@@ -77,3 +77,22 @@ Somit können wir einen Ablauf erstellen wie die Jump Abfrage in Spiel abläuft.
 	 Abb.(6) Sprung nachdem Enterhackenschwung
 
 In Trine gibt es insgesamt 2 Situation wo ein Jump in der Luft ermöglicht wird. Ein Jump, der ausgeführt wird, wenn man von einer Plattform runterläuft. Ein weiterer Jump kann ausgeführt werden, wenn man als den „Thief“ Charakter sich mit dem Enterhacken schwingt und abspringt. In den beiden Fällen wird beim Auslösen des Jumps die Geschwindigkeit nach unten kurzfristig auf Null gesetzt. Die kurzfristige Nullsetzung ist daher wichtig damit ein Sprung nach oben nicht durch die Geschwindigkeit negiert wird.
+
+# Mögliche Jump Implementierungen
+
+## Colliders und Trigger
+
+![Zusätzlicher Boxtrigger für Kollisioncheck](https://user-images.githubusercontent.com/40355365/50267366-4aff6d00-0427-11e9-876f-dc88d28c0d05.PNG)
+
+	 Abb.(7) Zusätzlicher Boxtrigger für Kollisioncheck
+
+Spieler und Plattformen haben alle einen Collider, somit diese Objekte miteinander interagieren können, wenn diese durch Physik miteinander kollidieren. Einerseits können wir über den Kollisionscheck feststellen ob Spieler mit einer Plattform interagiert. Jedoch zusätzlich dazu setzen wir eine Box auf die Oberfläche von denen man abspringen kann. Mit der Idee, dass beim Betreten der Box der Spieler wieder springen darf. Dabei darf die Box nicht ein Kollider sein, mit welches der Spieler eine physikalische Interaktion hat. Verlässt der Spieler die Box ohne einen Jump vorher ausgeführt zu haben, kann der Spieler immer noch den Sprung auslösen. Die Box gibt den Spieler nur die Möglichkeit wieder das nach einem beliebigen Zeitpunkt ein Jump wiederausgeführt werden kann und bedeutet auf nicht das ein Spieler nicht springen kann, wenn er keine Box berührt.
+
+Schlussendlich wird bei dieser Idee zusätzlich zum üblichen Collider bei den Plattformen noch eine oder mehrere Triggerboxen angelegt, die den Jump für den Spieler resetten.
+
+
+## Koordinatenursprungvergleich
+
+![Spieler Position mit kollidierender Plattform vergleichen ](https://user-images.githubusercontent.com/40355365/50267360-49ce4000-0427-11e9-8da5-a1e96a8d6604.PNG)
+
+	 Abb.(8) Spieler Position mit kollidierender Plattform vergleichen 
