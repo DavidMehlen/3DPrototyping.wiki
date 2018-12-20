@@ -52,9 +52,9 @@ In Abb.(2) wird eine Situation dargestellt, die man in physikbasierten Spielen b
 
 	 Abb.(3) Sprung auf schräger Oberfläche
 
-In Trine gibt es zu stationäre, schräge und bewegliche Plattformen, die Physik auf die Spielfigur wirken. Bei der schrägen Plattform (Bespiel der Wippe: Abb.(3)) ist der Spieler noch in der Lage bei einem sehr steilen Anhang von der Oberfläche abzuspringen. Ab ungefähr bei einer Drehung von 80° ist ein Jump von der Plattform nicht mehr möglich und die Spielfigur gleitet an der Seite der Plattform entlang. Desweitern ist ein Jump von jeder Seite einer Plattform möglich ist. Dies kann anhand der Wippe schnell reproduziert werden.
+In Trine gibt es stationäre, schräge und bewegliche Plattformen, welche Physik auf die Spielfigur wirken. Bei der schrägen Plattformen (Bespiel der Wippe: Abb.(3)) ist der Spieler noch in der Lage bei einem sehr steilen Anhang von der Oberfläche abzuspringen. Ab ungefähr bei einer Drehung von 80° ist ein Jump von der Plattform nicht mehr möglich und die Spielfigur gleitet an der Seite der Plattform entlang. Desweitern ist ein Jump von jeder Seite einer Plattform möglich ist. Dies kann anhand der Wippe schnell reproduziert werden.
 
-Mit dem vorherigen Punkt ist ein Jump durch eine Plattform, wie sie in der folgenden Abb.(4) nicht möglich. Eine Translation durch eine Plattform wird dadurch verhindert, dass die Spielfigur kontrolliert ob es mit einem Objekt kollidiert und dementsprechend wird die Bewegung in die gewollte Richtung verhindert.
+Mit dem vorherigen Punkt ist ein Jump durch eine Plattform, wie sie in der folgenden Abb.(4) dargestellt ist, nicht möglich. Eine Translation durch eine Plattform wird dadurch verhindert, dass die Spielfigur kontrolliert ob es mit einem Objekt kollidiert und dementsprechend wird die Bewegung in die gewollte Richtung verhindert.
 
 ![Kollision mit Plattform](https://user-images.githubusercontent.com/40355365/50267351-48047c80-0427-11e9-8726-e79e3a232883.PNG)
 
