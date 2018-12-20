@@ -144,3 +144,36 @@ Anhand der obigen Bedingung kann der Spieler auf dem Kanten steht, dort einmal s
 ![Positionenvergleich mit einer Wippe](https://user-images.githubusercontent.com/40355365/50268325-a121df80-042a-11e9-804f-8ea48804905c.png)
 
 	 Abb.(12) Positionenvergleich mit einer Wippe
+
+Die Positionen vergleichen funktioniert allgemein für wenn man nur einen Jump zu simulieren will, jedoch muss man bei der Anwendung beachten, dass diese Idee nicht für jeden Fall anwendbar ist. Bei schrägen und rotierenden Plattformen ist der Jump nicht anwendbar und sollte dementsprechend vermieden werden.
+
+## Raycast
+
+![Raycast-Darstellung auf dem Spieler](https://user-images.githubusercontent.com/40355365/50267362-4a66d680-0427-11e9-88ac-35f6e0653103.PNG)
+
+	 Abb.(13) Raycast-Darstellung auf dem Spieler
+
+Aus der Ideenfindung können wird annehmen, dass der Raycast in der Lage ist aus jeglicher Position festzustellen, ob ein Kontakt mit der Plattform Oberfläche vorhanden ist.
+
+Zusätzlich dazu gibt es in Unity mehrere Versionen von Raycast Funktionen, mit denen man spezifische Kollisionen mit einem Objekt betrachten kann. Im Vergleich zu den anderen Ideen, wird am Spieler dieses Mal eine Komponente, die die Umgebung kontrolliert, angeheftet. Mit dem Vorteil, dass dieser die Abfrage nur an den Füßen ausführt. Beim Trigger ist es nicht möglich herauszufinden ob die Kollision bei den Füßen stattfindet. Der Positionenvergleich ist eher darauf angelegt, dass man nur horizontale flache Plattformen hat. Dies ist leider für unser Spiel keine valide Lösung, wenn der Klon ein physikbasierendes Puzzlespiel welche schräge und rotierende Plattformen beeinhalten.
+
+Nach der näheren Durchlichtung der beiden vorherigen Punkte, bittet sich Raycast als einzig mögliche Option für die Simulierung des Jumps. 
+
+# Proof of Concept
+
+Wir haben uns für den Raycast entschieden. Jedoch müssen wir genauer betrachten wie wir diesen Raycast umsetzen. 
+
+![Abb.(14) Ein Raycast-Strahl auf dem Spieler](https://user-images.githubusercontent.com/40355365/50268578-9ca9f680-042b-11e9-9f6d-178ef048c472.PNG)
+	 
+	 Abb.(14) Ein Raycast-Strahl auf dem Spieler
+
+## In der ersten Variante der Implementierung
+
+Es wird nur ein Raycast vom Ursprung des Koordinatensystems senkrecht nach unten ausgesendet. Dabei ist keine Reichweite des Raycasts erstmal sehr großgesetzt. Der Raycast erkennt alle Objekte sobald das Objekt vom Raycast berührt wird. Mit dem Raycast ermöglichen wir einen Reset vom Jump auf die jede Art der Plattform (stationäre, rotierende & schräge) solange man aus dem Stand vertikal hochspringt, ohne eine Bewegung in horizontaler Ebene zu haben.
+
+**Probleme:**
+
+* Die Länge des Raycast ist zu groß. Dadurch kann ein neuer Jump ausgeführt werden bevor der Spieler die Plattform,                       einen Airjump nach deinem regulären Jump 
+* Der Raycast ist rechenintensiv, deswegen soll dieser nur ein Objekt betrachten und das wäre in dem Fall immer der allererste. 
+* Der Raycast soll nichts in einem Array speichern, spart Performance
+* Wenn man von der Kante läuft, kann kein neuer Jump ausgeführt werden, weil der Raycast keine Plattform trifft, wenn das Zentrum des Charakters schon über der Kante ist obwohl die andere Hälfte noch auf der Plattform ist.
