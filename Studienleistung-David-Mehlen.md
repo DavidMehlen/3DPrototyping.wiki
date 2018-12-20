@@ -177,3 +177,7 @@ Es wird nur ein Raycast vom Ursprung des Koordinatensystems senkrecht nach unten
 * Der Raycast ist rechenintensiv, deswegen soll dieser nur ein Objekt betrachten und das wäre in dem Fall immer der allererste. 
 * Der Raycast soll nichts in einem Array speichern, spart Performance
 * Wenn man von der Kante läuft, kann kein neuer Jump ausgeführt werden, weil der Raycast keine Plattform trifft, wenn das Zentrum des Charakters schon über der Kante ist obwohl die andere Hälfte noch auf der Plattform ist.
+
+![2 Raycast-Strahlen auf dem Spieler mit festdefinierter Länge](https://user-images.githubusercontent.com/40355365/50267355-489d1300-0427-11e9-9319-48315275b774.PNG)
+
+	 Abb.(15)  2 Raycast-Strahlen auf dem Spieler mit festdefinierter Länge
