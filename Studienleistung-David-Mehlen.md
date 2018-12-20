@@ -30,3 +30,5 @@ Ist die Implementierung eines Jumps in einem Jump and Run so simpel wie man es s
 ## Grundprinzip des Jumps
 
 In Trine gibt es unterschiedlichen Arten von Plattform mit denen der Spieler interagieren kann und dementsprechend auch abspringen kann.
+
+![Kräfte die beim Jump wirken](https://user-images.githubusercontent.com/40355365/50267350-48047c80-0427-11e9-9f80-81aba2da0de9.PNG)
