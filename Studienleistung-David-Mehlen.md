@@ -110,7 +110,7 @@ Ein Jump des Spielers wird immer resettet, wenn dieser auf eine Plattform landet
 
 ## Raycast
 
-Ein Raycast ist ein Vektor, der von einem Ursprungspunkt in einer gegebenen Länge in eine Richtung zeigt und dabei prüft der Raycast ob einen ein Collider trifft. Der Raycast untersucht über seine ganze Länge ob etwas getroffen wurde. Falls as getroffenen Obejkt ein Collider besitzt, wird dieser in einem Raycast hit Array gespeichert. Dies ist sehr vorteilhaft falls man mehrere Objekte kontrollieren will. Aber beim Jump spielt der allererste Collider nur eine Rolle, mit der der Raycast kollidert und die restlichen können komplett ignoriert werden.
+Ein Raycast ist ein Vektor, der von einem Ursprungspunkt in einer gegebenen Länge in eine Richtung zeigt und dabei prüft der Raycast ob einen ein Collider trifft. Der Raycast untersucht über seine ganze Länge ob etwas getroffen wurde. Falls das getroffenen Objekt ein Collider besitzt, wird dieser in einem Raycast hit Array gespeichert. Dies ist sehr vorteilhaft falls man mehrere Objekte kontrollieren will. Aber beim Jump spielt der allererste Collider nur eine Rolle, mit der der Raycast kollidert und die restlichen können komplett ignoriert werden.
 
 Da der Raycast nur von einem Punkt ausgeht und müssen an der Spielfigur mehrere Raycasts angeheftet werden Abb(10). Somit verhindert man, dass das Spiel nicht denkt, dass man nicht mehr auf der Plattform ist. In Trine kann muss der komplette Charakter über die Kante der Plattform gehen bevor dieser runterfällt. Wenn man den Raycast nur an einer Stelle setzen würde und man den Charakter fast über die ganze Kante gehen lässt, kann ein folgende Situation vorkommen. 
 
