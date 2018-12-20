@@ -37,11 +37,11 @@ In Trine gibt es unterschiedlichen Arten von Plattform mit denen der Spieler int
 
 Durch die unterschiedlichen interaktiven und Funktionalitäten der Plattformen in Welt, müssen diese erstmal kristallisiert werden. Um  darausspäter jeden Fall zu betrachten, in welches ein Single Jump noch möglich wäre. In Trine gibt es etliche viele Plattformen die beweglich, schräg oder stationär sind, welche die Welt aufbauen. Bei stationären Plattformen kann der Player auf der geraden sowie geformten laufen und springen. An der simpelsten Ableitung einer Plattform, einer waagerechten Oberfläche kann der Jump stark runtergebrochen werden. 
 
-Betrachtet wird erst der normale Jump aus dem Stand wie in der Abb.(1). Der Spieler bewirkt mit dem Jump einen Impuls in die vertikale positive Richtung. Dabei wirkt die Gravitation auf den Spielerfigur erst, wenn diese den Kontakt mit dem Boden verliert. Wäre dies nicht der Fall, so hätte die Spielerfigur eine permanente Beschleunigung, die auf ihn wirkt. Mit der Konsequenz, dass ein Jump nicht mehr ausführbar ist, weil der Impuls in Jump-Richtung zu gering ist im Vergleich zur Kraft, die die Figur nach unten zieht. 
+Betrachtet wird erst der normale Jump aus dem Stand wie in der Abb.(1). Der Spieler bewirkt mit dem Jump einen Impuls in die vertikale positive Richtung. Dabei wirkt die Gravitation auf den Spielfigur erst, wenn diese den Kontakt mit dem Boden verliert. Wäre dies nicht der Fall, so hätte die Spielfigur eine permanente Beschleunigung, die auf ihn wirkt. Mit der Konsequenz, dass ein Jump nicht mehr ausführbar ist, weil der Impuls in Jump-Richtung zu gering ist im Vergleich zur Kraft, die die Figur nach unten zieht. 
 
 ![Reale Physik auf Spielfigur](https://user-images.githubusercontent.com/40355365/50267352-489d1300-0427-11e9-8e00-4a7e59178f50.PNG)
 
-         Abb.(2) Reale Physik auf Spielerfigur
+         Abb.(2) Reale Physik auf Spielfigur
 
 In Abb.(2) wird eine Situation dargestellt, die man in physikbasierten Spielen betrachten muss. Einen Großteil der roten Kontaktfläche der Spielfigur berührt keine Oberfläche. In der realen Physik würde auf der Spielfigur die Gravitationskraft wirken und ein Drehmoment würde dazu verleiten, dass die Spielfigur von der Plattform fehlt. In Trine wird auf die Spielfigur nur die Gravitationskraft angewendet, wenn die gesamte rote Kontaktfläche der Figur mit keiner Plattform kollidiert.
 
