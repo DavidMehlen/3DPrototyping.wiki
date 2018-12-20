@@ -163,21 +163,27 @@ Nach der näheren Durchlichtung der beiden vorherigen Punkte, bittet sich Raycas
 
 Wir haben uns für den Raycast entschieden. Jedoch müssen wir genauer betrachten wie wir diesen Raycast umsetzen. 
 
+## In der ersten Variante der Implementierung
+
 ![Abb.(14) Ein Raycast-Strahl auf dem Spieler](https://user-images.githubusercontent.com/40355365/50268578-9ca9f680-042b-11e9-9f6d-178ef048c472.PNG)
 	 
 	 Abb.(14) Ein Raycast-Strahl auf dem Spieler
-
-## In der ersten Variante der Implementierung
 
 Es wird nur ein Raycast vom Ursprung des Koordinatensystems senkrecht nach unten ausgesendet. Dabei ist keine Reichweite des Raycasts erstmal sehr großgesetzt. Der Raycast erkennt alle Objekte sobald das Objekt vom Raycast berührt wird. Mit dem Raycast ermöglichen wir einen Reset vom Jump auf die jede Art der Plattform (stationäre, rotierende & schräge) solange man aus dem Stand vertikal hochspringt, ohne eine Bewegung in horizontaler Ebene zu haben.
 
 **Probleme:**
 
-* Die Länge des Raycast ist zu groß. Dadurch kann ein neuer Jump ausgeführt werden bevor der Spieler die Plattform,                       einen Airjump nach deinem regulären Jump 
+* Die Länge des Raycast ist zu groß. Dadurch kann ein neuer Jump ausgeführt werden bevor der Spieler die Plattform -->                       einen Airjump nach deinem regulären Jump 
 * Der Raycast ist rechenintensiv, deswegen soll dieser nur ein Objekt betrachten und das wäre in dem Fall immer der allererste. 
-* Der Raycast soll nichts in einem Array speichern, spart Performance
+* Der Raycast soll nichts in einem Array speichern --> spart Performance
 * Wenn man von der Kante läuft, kann kein neuer Jump ausgeführt werden, weil der Raycast keine Plattform trifft, wenn das Zentrum des Charakters schon über der Kante ist obwohl die andere Hälfte noch auf der Plattform ist.
+
+## Zweite Variante der Implementierung:
 
 ![2 Raycast-Strahlen auf dem Spieler mit festdefinierter Länge](https://user-images.githubusercontent.com/40355365/50267355-489d1300-0427-11e9-9319-48315275b774.PNG)
 
 	 Abb.(15)  2 Raycast-Strahlen auf dem Spieler mit festdefinierter Länge
+
+Implementierung von 2 Raycast, die dieses Mal an den Seiten des Playercolliders gesetzt werden. Wenn man die Raycast an den Seiten anheftet kann man während dem Laufen von der Kante abspringen. Dies ist ein wichtiger Punkt um das intuitive Gefühl vom typischen Jump & Run wieder zu gegeben. Die Reichweite des Raycasts wurde so angepasst, dass diese kurz unter dem Playercollider rausragen. Damit hat man den Vorteil, dass der Raycast jeweils nur einen Collider wahrnimmt.
+
+Wichtig Punkt ist und bleibt die Performance. Mit dem Hinzufügen eines weiteren Raycasts hat man die Performance auf dem ersten Blick nicht verbessert. Jedoch gewinnt man die Performance wieder indem wir keinen Array anlegen, in welche mehrfache Colliders reingesetzt werden sobald der Raycast ein Objekt mit einem Collider findet. Desweitern soll man meiden jeden Frame den Raycast zu verwenden und ihn nur zu verwenden, wenn man den Jump Input ausgeführt hat und der Spieler effektiv in der Luft ist. Ansonsten soll nie der Raycast angewendet werden.
