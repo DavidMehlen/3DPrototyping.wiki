@@ -30,7 +30,7 @@
 * [Trello (Manikins Tasks)](https://trello.com/b/3cBjAl23/manikins-tasks)
 * [Trello (Überblick 3D-Prototyping)](https://trello.com/b/OjmExWeb/%C3%BCberblick-3d-prototyping)
 
-# Projektdokumentation
+# Unterlagen
 
 * [Pitches](https://github.com/ChibiTaneki/3DPrototyping/wiki/Pitches)
 * [Pre Prototype: Dokumentation](https://github.com/ChibiTaneki/3DPrototyping/wiki/Pre-Prototype:-Dokumentation)
