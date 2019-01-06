@@ -399,3 +399,23 @@ Im Level wurden ein paar Dinge verändert:
 * Fähigkeiten vom Character verhindern, wenn er stirbt
 
 * Fertige Modell mit Textur
+
+![charactersfinal](https://user-images.githubusercontent.com/40355365/50737846-9bb7e980-11cd-11e9-9806-9bc35cbadf8f.PNG)
+
+Das Spiel kann nun anhand des Audiomanagers Musik und Soundeffekte abspielen lassen:
+
+* Themesong
+
+* Blocksound
+
+* Button On Sound
+
+* Button Off Sound
+
+* Conjuration Sound
+
+Neue Menu Screens und implementierung vom Credit Screen:
+
+![menusfinal](https://user-images.githubusercontent.com/40355365/50737847-9c508000-11cd-11e9-8c9c-abe258c51160.PNG)
+
+
