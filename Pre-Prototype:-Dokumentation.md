@@ -517,6 +517,11 @@ HookChecker:
 
   * Schlussendlich kann man nur durch einen Jump Input aus dem Hook State kommen und die Configurable Joint Komponente wird vom Hook Objekt gelöscht.
 
+### Implementierung eine Tutoriallevels
+
+![tutoriallevel](https://user-images.githubusercontent.com/40355365/50739097-6914ed80-11db-11e9-9a34-f1a4f6b9ddaf.PNG)
+
+In dem Level kann der Player sich mit allen Funktionen des Spiels vertraut machen.
 
 Letzte optische Änderung:
 
