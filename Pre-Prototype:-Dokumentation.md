@@ -516,3 +516,11 @@ HookChecker:
   * Mit W und S wird der LinearLimit die Zahl des Limits erhöht oder verringert, wodurch der Player sich nun hochzieht und runtergleiten lässt. Das Limit kann nie kleiner als 3 oder größer als 22 sein
 
   * Schlussendlich kann man nur durch einen Jump Input aus dem Hook State kommen und die Configurable Joint Komponente wird vom Hook Objekt gelöscht.
+
+
+Letzte optische Änderung:
+
+Das Goal bekam nun eine Schatzkiste als Modell und die Wippen hängen nun an Seilen.
+
+![lastadjustment](https://user-images.githubusercontent.com/40355365/50737848-9c508000-11cd-11e9-8128-4c2c2df55b27.PNG)
+
