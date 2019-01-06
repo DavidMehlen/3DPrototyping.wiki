@@ -418,4 +418,101 @@ Neue Menu Screens und implementierung vom Credit Screen:
 
 ![menusfinal](https://user-images.githubusercontent.com/40355365/50737847-9c508000-11cd-11e9-8c9c-abe258c51160.PNG)
 
+* Balancing implementiert:
+  * Flamethrower
+    * Decreased firing rate to every 2s (was every 0.5s)
+    * Increased projectile speed to 700 (was 50)
+  * Lava
+    * Increased damage per tick to 2 (was 1)
+    * Decreased periodic damage delay to 1s (was 3s)
+  * Character
+    * Jump
+      * Reduced floatiness
+    * Knight
+      * Block
+        * Decreased Block range multiplier to 1.5 (was 2)
+      * Throw
+        * Decreased Throw force by 75%
+    * Thief
+      * Hook
+        * Increased maximum range to 22 (was 20)
+    * Wizard
+      * Box
+        * Decreased mass to 2 (was 20)
+   * Cubes
+      * Cube (light)
+        * Decreased mass to 2 (was 5)
+      * Cube (heavy)
+        * Decreased mass to 5 (was 20)
+  * Camera
+    * Increased camera Z-distance to 15 (was 10)
 
+
+***
+
+
+## Implementierung nach Spieltesten
+
+Nach den Spieletesten müssen wir das Level etwas überarbeiten, damit es intuitiver wird was der Spieler zu tun hat, Hook neu überarbeiten, da dessen Funktion nicht klar ist, Jump fixen und Wizard-Surfing entfernen.
+
+Neuerungen:
+
+* Anzeigen eines Help Screens weil die Controls nicht klar sind
+
+* Help Screen kann jederzeit im Canvas/Interface an und ausgeschaltet werden wenn man den Fragenzeichen anklickt
+
+Änderungen am Level:
+
+![feedbacklevel](https://user-images.githubusercontent.com/40355365/50737831-9a86bc80-11cd-11e9-985b-ff7a82070879.PNG)
+
+![feedbacklevelnew](https://user-images.githubusercontent.com/40355365/50737832-9a86bc80-11cd-11e9-9a98-df1d6e3989d8.PNG)
+
+Playeränderung:
+
+* Ein Raycast reicht nicht aus, weil der Player auf der Kante springen kann und die Raycast knapp der Kante vorbei geht und dadurch beim Landen der isGrounded Boolean auf false bleibt. Die Lösung ist simpel man fügt an den Seiten des Players nun 2 weitere Raycast dazu, damit der Player in jedem Fall richtig checkt ob er auf einer Plattform ist oder nicht. Wenn der Player seinen Jump erst in der Luft ausführt, wird die Velocity nach unten auf 0 gesetzt, sodass ein Air Jump möglich ist.
+
+* Wizard-Surfing ist keine implementierte Funktion! Es ist ein Nebeneffekt, der durch die Mousefunction kombiniert mit der Unity Engine entsteht. Wir wollen nicht, dass der Wizard sich auf den Cube stellen kann und der Cube in hochhebt
+
+  * Der Character bekommt ein neues Objekts als Child namens WizardRange. Dieses Objekt hat die Komponente CubeDetection Skript und eine Sphere Collider mit isTrigger an. 
+
+  * Bei isTriggerEnter und isTriggerStay wird der Character isKinematic auf true gesetzt, wenn der Collider ein Objekt mit dem Tag „Cube“ ist und der Wizard ein Cube levitiert (isDragging true ist). Damit kann der Character nicht von der Stelle bewegt werden solange ein Cube levitiert
+
+* Neue Hook Implementierung
+
+* HookChecker und GrapplingHook sind noch existierende Komponente
+
+HookChecker:
+
+* Die Funktion wurde von OnCollisionEnter zu OnTriggerEnter verlagert, weil der Collider vom Hook nun den Boolean von isTrigger auf true gesetzt wird
+
+* Die Idee vom neuen Hook ist es nun einen Configurable Joint anstatt von eine Fixed Joint benutzt. Dieser Joint hat einen Attribut LinearLimit, mit welcher der Abstand zwischen dem Aufhängpunkt (Hook) und dem Aufhängobjekt (Player) bestimmen kann. Der Joint wird der Laufzeit immer erstellt und zerstört, wenn der Hook resettet wird. Wenn der Hook auf ein Objekt mit dem Tag „Hookable“ kollidiert, werden folgende Punkt ausgelöst:
+
+  * GrapplingHook Skript: HookOnObject auf true setzen
+
+  * GrapplingHook Skript: HookedSpot speichert die Kollisionsposition vom Hook mit dem Objekt.
+
+  * Der Hook selbst wird noch auf isKinematic true gesetzt, sodass dieser fest an seiner Position stehen bleibt und nicht durch die Physik von seiner Position verschoben wird
+
+  * Der Hook bekommt die Komponente Configurable Joint
+
+  * Der Conntected Body ist der Player
+
+  * Auto Configurable Connected Anchor muss auf false sein, sonst kann man die Idee des LinearLimits des Joints nicht nutzen. 
+
+  * Connected Anchor bekommt die Werte Vector(0.5f,-0.5f,0)
+
+  * X-, Y-Motion und AngularXMotion, AngularYMotion sind Limited
+
+  * Z Motion und AngularZMotion sind Locked, sodass der Player nicht seine Z-Position verändern kann.
+
+  * Schlussendlich die Distanz zwischen Player und Hook wird berechnet und der Wert wird als Defaultwert für LinearLimit übergeben.
+
+  * Die Funktion bevor der Hook mit einem Objekt kollidiert, bleibt gleich wie vor der neuen Implementierung
+
+  * Wenn der Hook gehookt ist, können die Funktionen im PlayerMovement nicht ausgeführt werden
+
+  * Mit A und D wird der Pendelschwung simuliert, wodurch auf den Player eine AddForce wirkt
+
+  * Mit W und S wird der LinearLimit die Zahl des Limits erhöht oder verringert, wodurch der Player sich nun hochzieht und runtergleiten lässt. Das Limit kann nie kleiner als 3 oder größer als 22 sein
+
+  * Schlussendlich kann man nur durch einen Jump Input aus dem Hook State kommen und die Configurable Joint Komponente wird vom Hook Objekt gelöscht.
