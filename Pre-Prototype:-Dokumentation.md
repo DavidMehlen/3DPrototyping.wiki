@@ -1,4 +1,4 @@
-# Erste Implementierung für Milestone 2
+## Erste Implementierung für Milestone 2
 
 ![firstLevel](https://user-images.githubusercontent.com/40355365/50737822-99ee2600-11cd-11e9-9530-2a0f3990fa80.PNG)
 
@@ -19,3 +19,56 @@ Der Wizard hat folgende Komponente Capsule Collider, Rigidbody, Player Movement,
 
 * Die Player Ability erlaubt es dem Player momentan nur den Wizardcube zu spawn oder despawnen. Dieses Skript wird in der folgenden Iteration dazu verwendet um alle Fähigkeiten der Charakteren auszulösen. Für Milestone 2 kann der Player nur die Funktion SpawnCube auslösen. Diese Funktion kontrolliert ob ein Cube schon „gespawnt “ ist oder nicht. Falls der Cube schon „gespawnt“ ist, wird der Cube hinter der Kamera versteckt. Umgedreht wird der Cube in Viewport gespawnt, wenn der Cube als despawnt markiert ist.
 
+![wizardcube](https://user-images.githubusercontent.com/40355365/50737820-98bcf900-11cd-11e9-9742-07f1acca57f3.PNG)
+
+* Der WizardCube sowie jeder andere Cube hat die Komponente Mouse Functions, die den Cube mit der Maus levitiert (bewegt). Dabei bewegt sich der Cube zu der aktuellen Position der Maus. Jedoch besteht ein Problem, dass die Position des Cubes sind immer mehr versetzt je länger die Levitation anhält.
+
+* Die Cubes haben alle den Cube Tag
+
+* Cube Collider --> weil der Cube ein Würfel ist
+
+* Rigidbody --> damit physikalische Kollision ermöglicht werden
+
+![buttondoor](https://user-images.githubusercontent.com/40355365/50737845-9bb7e980-11cd-11e9-8613-1f8ba5875993.PNG)
+
+Im Spiel gibt es 2 Arten von Schaltern, einen temporären und permanenten Schalter. Der temporäre Schalter öffnet die Tür, solange ein Cube auf den Schalter liegt. Der permanente Schalter öffnet die Tür für immer sobald ein Cube einmal auf den Schalter war.
+
+
+* Jeder Schalter hat einen Tag und die Door Trigger Komponente. Im Skript wird über den Objektnamen bestimmt, welcher der Schalter permanent ist. Heißt der Schalter Button1 bleibt die Tür permanent auf, sonst handelt es sich um eine temporäre. In späteren Iteration wird die Kontrolle über den Tag verlaufen und nicht über Objektnamen.
+
+* Die Schalter haben einen Box Collider mit isTrigger aktiv. Das Öffnen der Tür beim OnTriggerEnter stattfindet. 
+
+![wippe](https://user-images.githubusercontent.com/40355365/50737839-9bb7e980-11cd-11e9-99a2-bb05fa5237f4.PNG)
+
+Die Wippe besteht aus 3 verschiedenen Elemente Seil, rotierende Plattform und feste horizontale Plattform. 
+
+Feste horizontale Plattform:
+
+* Hat ein Box Collider, damit der Spieler nicht einfach durchspringen kann
+
+* Rigibody, damit die Unity Engine auf es wirken kann
+
+  * Z-Position ist fest und nicht veränderbar
+
+* Fixed Joint, das mit dem Seil verbunden ist. Die Plattform bewegt sich dahin wo das Seil sich bewegt
+
+Seil:
+
+* Rigibody damit die Unity Engine auf es wirken kann
+
+  * Z-Position ist fest und nicht veränderbar
+
+  * Z-Rotation ist fest und nicht veränderbar
+
+* Hinge Joint, das mit der Wippe verbunden ist. Der Joint ist an der Kontaktfläche zwischen Wippe und Seil, und das Seil dreht sich um die z-Achse bei physikalischen Einflüssen
+
+
+Wippe:
+
+* Hat ein Box Collider damit der Spieler nicht einfach durchspringen kann
+
+* Rigibody damit die Unity Engine auf es wirken kann
+
+  * Z-Position ist fest und nicht veränderbar
+
+* Hinge Joint ist in der Mitte der Wippe platziert und somit rotiert sich die Wippe um die z-Achse um die Mitte der Achse
