@@ -307,3 +307,48 @@ Goal:
 * Box Collider
 
 * Die Kollision mit dem Objekt wird beim Character in PlayerCollision überprüft und man verändert dann die Szene zum Winning Screen
+
+
+### Menus
+
+![menus](https://user-images.githubusercontent.com/40355365/50737815-98246280-11cd-11e9-98ca-07caf3e02b33.PNG)
+
+Jeder Button hat eine Komponente Game State, die jeweils den GameState (Szene) wechselt je nachdem welche Szene man braucht.
+
+### Implementierung vom Level für Milestone 3 nachdem die 3D Modelle bereit waren
+
+![levelm3](https://user-images.githubusercontent.com/40355365/50737829-9a86bc80-11cd-11e9-93d2-3639663d1ae3.PNG)
+
+![levelm3new](https://user-images.githubusercontent.com/40355365/50737821-99558f80-11cd-11e9-930a-fd2e310e19dd.PNG)
+
+Komponentenweise kam nach diesem Level nichts mehr dazu, außer dass für jedes Modell der Collider manuell gesetzt werden muss, sonst fällt der Player einfach durch.
+
+
+### Erweiterung der Komponenten
+
+PlayerCollision, PlayerAbility und Knightfunctions wurden erweitert. In allen 3 wird nur kontrolliert welcher Player aktiv ist, die anderen 2 sind in dem Fall auf inactive gesetzt. 
+
+* Knightfunctions
+
+  * Alle Funktionen, die Knight ausführen soll, werden resettet, wenn der aktive Character nicht der Knight ist
+
+* PlayerAbility
+
+  * Je nachdem welcher Character aktiv ist, können nur die Character spezifischen Funktionen ausgeführt werden.
+
+  * Desweitern wird über ein switch case verwaltet welcher Character aktiv ist. Characters die als tod gelten, können nicht mehr aktiv sein.
+
+  * Inaktive, aktive und tote Character werden unterschiedlich gehighlightet
+
+  * Wenn ein Character stirbt, kann der Player sich nicht bewegen bis ein neuer aktiver Character ausgewählt wurde
+
+* PlayerMovement
+
+  * Jeder Character hat nun seinen individuellen Healthbar. Der aktive Character bekommt nur Schaden, wenn eine Kollision mit einer Trap stattfindet
+
+  * Die Healthbar vom Character wird immer geupdatet
+
+  * MaxHealth von jedem Character ist 5 und kann nicht überschritten werden. Falls man einen Potion berührt wenn man noch 5 Leben hat, wird der Potion nicht zerstört und kann immer noch aufgehoben werden, wenn man Leben verliert.
+
+  * Wenn alle Characters tod sind, ändern sich der GameState zum GameOver Screen
+
