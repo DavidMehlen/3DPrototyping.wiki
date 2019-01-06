@@ -352,3 +352,50 @@ PlayerCollision, PlayerAbility und Knightfunctions wurden erweitert. In allen 3 
 
   * Wenn alle Characters tod sind, ändern sich der GameState zum GameOver Screen
 
+## Implementierungen für Milestone 4
+
+Level nachdem die fertigen Modelle entgültig fertig waren
+
+![levelm4](https://user-images.githubusercontent.com/40355365/50737816-98246280-11cd-11e9-81f4-a20a5fd7fde6.PNG)
+
+### Veränderung seit Milestone 3
+
+Im Level wurden ein paar Dinge verändert:
+
+* Im Schrank sind nun Spikes drin anstatt Lava und es kam ein Turret dazu
+
+* Im Regal sind nun 3 Turrets dazu gekommen die vertikal schießen
+
+* Anstatt den 2 Nachttischen am Ende des Levels, ist nun eine Wippe gekommen
+
+* Am Anfang des Levels steht der Button unter der Lampe und nicht mehr auf der Lampe
+
+* Es wurde eine große Menge an Lichtquellen hinzugefügt, um das Gefühl eins Kinderzimmers bei Nacht wiederzugeben
+
+* Buttons und Turrets haben Lichtquellen bekommen, damit die einfacher auffallen
+
+Änderung des Objekts:
+
+* Der Wreckingball(Pendelobjekt) hat keine Joints mehr, weil man nun bei Seile zerstören kann und die Kugel nachher bewegen soll
+
+* Das nicht zerstörbare Seil wurde nun zerstörbar gemacht
+
+* Die Wippen wurden steifer gemacht, damit die nicht zu schnell drehen
+
+* Der WizardCube bekam eine neue Komponente das Particlesystem, welches nur aktiv ist, wenn der Cube levitiert und ein weiteres, wenn der Player den Cube spawnt
+
+* Die Mousefunction ist optimiert für jeden Cube, in der Player z-Position wird eine Plane erstellt, in welches die Mouseposition überprüft wird. Auf dieser Plane bewegen sich die Cubes. Damit haben wir ein Problem gelöst, dass der Cube der Maus nicht folgt und durch die Cubes haben nun eine Trägheit
+
+Änderung des Players:
+
+* Characters haben unterschiedlichen Lebenswerte, mit denen die starten. Dadurch soll das Spiel schwieriger sein, muss aber getestet werden
+
+* Sprung vom Player wird optimiert. PlayerCollision schaut nicht mehr ob der Player über dem Mittelpunkt der kollidierenden Plattform steht, sondern sendet nun einen Raycast vom Mittelpunkt des Players vertikal nach unten. Die Reichweite geht etwas unter den Füßen
+
+  * Problem: Springen aus dem Laufen geht nicht, wenn man von der Kante springen will
+
+* Alle Modelle haben ihre Animationen bekommen
+
+* Fähigkeiten vom Character verhindern, wenn er stirbt
+
+* Fertige Modell mit Textur
