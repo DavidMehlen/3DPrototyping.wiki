@@ -189,3 +189,121 @@ Character bekam seit der letzten Implementierung mehrere Skripte
 
   * Es gibt 2 SetPositionen Funktionen, einmal für das Shield und einen für den Cube
     * Bei den beiden wird eine Plane erstellt in der z-Position des Players erstellt. Auf der Plane wird der Shield oder der Cube gespawnt und jede Bewegung der beiden Objekte passiert auf dieser Plane. Gehen eins der beiden Objekte über den Kopf des Players, dreht sich der Player um seine eigene Achse (y-Achse). Desweitern rotiert sich die Objekte um die z-Achse des Players, wenn die Maus bewegt wird.
+
+
+### Traps
+
+#### Implementierung von Lava und Spikes
+
+![lavaspike](https://user-images.githubusercontent.com/40355365/50737817-98bcf900-11cd-11e9-8a1f-94a63017465e.PNG)
+
+Der Player bekommt Schaden, wenn er in Kontakt mit den Spikes und Lava kommt. Bei Lava verliert der Player sogar Damage over Time.
+
+Beide Objekte sind gleich:
+
+* Box Collider damit der Player eine Kollision feststellen kann mit der Trap
+
+* Den Tag Trap
+
+* Die Kollisionsabfrage macht aber der Character mit dem PlayerCollision Skript.
+
+#### Turrets
+
+![turret](https://user-images.githubusercontent.com/40355365/50737838-9bb7e980-11cd-11e9-906f-30672fec003b.PNG)
+
+* Capsule Collider --> temporärer Collider bis das fertige Modell eine definiterte Form hat, aber für ein Dummy funktioniert der Capsule Collider am besten für einen Zylinder.
+
+* Rigidbody
+
+* Turret Skript --> Wird definiert wie die Firerate des Turrets sein soll und nicht die Geschwindigkeit der Bullet!!
+  * Desweitern instanziiert es jedes Mal ein GameObject vom Prefab Bullet und über dessen das GameObject des Players, damit die Collisionabfrage mit dem Player ein Kontrollpunkt mit if(playerObject!=null) haben und keine Fehlern entstehen
+
+* Turret hat das Child Firepoint wo jedes die Bullet spawnen werden
+
+##### Bullet
+
+![bullet](https://user-images.githubusercontent.com/40355365/50737818-98bcf900-11cd-11e9-9e4e-8054802eb652.PNG)
+
+* Sphere Collider mit isTrigger an damit wird onTriggerEnter nutzen können
+
+* Rigidbody
+
+* Missile Skript: in diesem Skript wird die Geschwindigkeit der Bullets festgelegt. Desweitern nutzen wird hier OnTriggerEnter und nicht OnCollisionEnter damit der Character einen Knock-Back bekommt wegen der Unity Physik. Kollidiert die Bullet mit dem Player wird der Player 1 Leben verlieren. Kollidiert er mit dem Schild wird ein Block ausgelöst. Die beiden Kollision sowie alle anderen führen zu der Zerstörung des Objekts.
+
+### Potion
+
+![potion](https://user-images.githubusercontent.com/40355365/50737835-9b1f5300-11cd-11e9-815d-de573d744059.PNG)
+
+* Capsule Collider
+
+* Character hat das PlayerCollision Skript. In dem wird er checkt er ob in OnCollisionEnter, eine Kollision mit einem Objekt mit dem Tag „Item“ stattgefunden hat. Falls ja erhält er ein Level mehr und das Item wird zerstört.
+
+
+Braucht eine Kontrolle ob der Spieler schon Full-Health hat, falls ja soll das Objekt nicht zerstört werden und der Code, dass der Player ein Leben dazu bekommt, nicht ausgeführt werden. 
+
+Der isTrigger bei Capsule Collider soll später aktiv sein und die Kollisionsüberprüfung soll nicht mehr in OnCollisionEnter passieren, sondern in OnTriggerEnter. Damit wird der Player bei der Kollision mit dem Potion nicht kurz aufgehalten wird. 
+
+
+### Destructible Wall, Pendel und Goal
+
+![wallpendelgoal](https://user-images.githubusercontent.com/40355365/50737842-9bb7e980-11cd-11e9-96a4-1f55639a27aa.PNG)
+
+Wall:
+
+* Box Collider
+
+* Despawn Wall Skript: Wenn eine Kollision mit einem Objekt mit dem Tag „Heavy“ festgestellt wurde, wird die Instanz Destructible Wall nach einer gewissen Zeit despawnt/gelöscht. Davor wird der Box Collider ausgeschaltet bei allen Bricks, damit der Player ohne Hinderung leicht durch die Bricks kommt, weil keine Kollisionen mehr stattfinden. Nach 4s werden alle isTrigger von den Bricks auf true gesetzt und isKinematic auf false, damit die Bricks durch den Boden fallen. Nach 2 weiteren Sekunden wird die Instanz gelöscht.
+
+Bricks:
+
+* Bei Rigidbody ist isKinematic auf true gesetzt, damit die Bricks nicht durch andere Physikalische Interaktion von der Wand fallen
+
+* Box Collider
+
+* DWG Collider Enabler Skript: Aktiviert den Box Collider falls das Objekt ein Box Collider besitzt
+
+* Destructible als Tag
+
+
+Pendel besteht aus mehreren Teilen:
+
+* Rope --> Hält den Pendelcube an seiner Stelle
+
+  * Capsule Collider mit isTrigger auf true
+
+  * Rigidbody mit alle Constraints und isKinematic auf true
+
+  * 2 Fixed Joints: Einmal Floor als Connected Body und einmal den PendelCube als Connected Body
+    * Somit bleibt der Cube sicher und still an seiner Aufhängeposition und die Unity Gravitation wirkt auf ihn sodass es beginnt zu glitchen oder zu wackeln.
+
+* Ist zerstörbar, durch Projektilen und Objekten mit dem Tag„Heavy“ 
+
+* SwingRope
+
+  * Capsule Collider im Fall falls man es brauchen würde
+
+  * Rigidbody notwendig für die Physik des Pendelschwung und das Seil muss in z-Position gefreezt werden
+
+  * Hinge Joint ist notwendig, da dies die Pendelbewegung durch diesen Joint simuliert werden kann. Der Connected Body ist wieder der Floor. Axis hat die Werte x =0, y=0 und z=-1, damit rotiert das Seil nur um die z Achse. Als Limit ist nur der Rotationswinkel festgelegt mit Min auf -180 und Max auf 180 somit kann das Seil eine volle Drehung ausführen, wenn eine solche Funktionalität im späteren Verlauf benötigt wird.
+
+* Pendelcube ist identisch zu den anderen Cubes nur mit 2 weiteren Komponenten
+
+  * DestroyObjects Skript: Dieses Skript wird auf den Bricks eine Kraft aus und isKinematic von den Bricks auf false setzt, sodass die Bricks aus der Destructible Wall geschlagen werden. Desweitern wird ein Sound abgespielt bei der Zerstörung der Wand.
+
+  * Fixed Joint mit SwingRope als Connected Body, das Seil und der Cube als ein Element fungieren und gemeinsamen schwingen
+
+  * Muss den Tag „Heavy“ haben sonst wird die Wand nicht verstört.
+
+* Floor fungiert nur als Decke wo das Pendel aufgehängt wird
+
+  * Box Collider
+
+  * Rigidbody mit allen Limitierungen an und isKinematic auch
+
+Goal:
+
+* Ist momentan nur ein Block mit dem Tag „Victory“
+
+* Box Collider
+
+* Die Kollision mit dem Objekt wird beim Character in PlayerCollision überprüft und man verändert dann die Szene zum Winning Screen
