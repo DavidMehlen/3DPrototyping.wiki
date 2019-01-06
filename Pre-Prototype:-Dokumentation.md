@@ -72,3 +72,66 @@ Wippe:
   * Z-Position ist fest und nicht veränderbar
 
 * Hinge Joint ist in der Mitte der Wippe platziert und somit rotiert sich die Wippe um die z-Achse um die Mitte der Achse
+
+![firstLevel](https://user-images.githubusercontent.com/40355365/50737822-99ee2600-11cd-11e9-9530-2a0f3990fa80.PNG)
+
+Der Boden und die Wände haben alle eine Box Collider damit der Player nicht einfach durchfällt.
+
+Die Kamera bekommt ein Skript (Camera Player), mit der die Kamera immer die aktuellste Position des Players bekommt und ihn somit verfolgen kann.
+
+Nächste Schritte:
+
+* Thief und Knight Modelle und Funktionen implementieren
+
+* Jump auf Single Jump begrenzen
+
+* Turret + Lava + Spike
+
+* Pendel und zerstörbare Wand
+
+* Menus 
+
+* Win und Lose Bedingungen
+
+* Demo Level 
+
+
+***
+
+
+
+## Implementierungen für Milestone 3
+
+![characters](https://user-images.githubusercontent.com/40355365/50737844-9bb7e980-11cd-11e9-8d02-49ab373ae037.PNG)
+
+Nach der Implementierung des Wizard, müssen die anderen 2 Charaktere implementiert werden. Um redundante Arbeit zu vermeiden, sind die Modelle des Thiefs, Knights und Wizard nun Child vom Objekt Character. Desweitern werden alle vorherige Komponente des Wizard auf das Objekt Character verlagert. Desweitern wird ein neues Objekt namens PLayerTools angelegt, dass die Objekte (Hook,Arrow,Shield,Cube) beinhalten. PlayerTools besitzt keine Komponente.
+
+Jedes Objekt in PlayerTools hat seine Komponente:
+
+Arrow: 
+
+![arrow](https://user-images.githubusercontent.com/40355365/50737819-98bcf900-11cd-11e9-8891-b76751cf7ef2.PNG)
+
+* Sphere Collider --> Weil der Arrow eine Kugel ist
+
+* Rigidbody --> Damit physikalische Kollision ermöglicht werden
+
+* Arrow Skript --> Es setzt ein Boolean im Bow Skript vom Character auf true wenn ein Kollision stattgefunden hat, desweitern wird das getroffene Objekt zerstört wenn es sich um ein Objekt mit dem Tag Rope handelt. Der Bow Skript vom Character wird informiert, weil im Bow Skript kontrolliert wird, ob der Player schon einen Pfeil abgeschossen hat oder nicht. Falls nicht, darf er schießen, sonst nicht. Oder wenn der Pfeil mit etwas kollidiert und wieder an der Default Position ist, darf wieder geschossen werden.
+
+Hook:
+
+![hook](https://user-images.githubusercontent.com/40355365/50737825-99ee2600-11cd-11e9-9f02-6417aa059af2.PNG)
+
+* Sphere Collider --> Weil der Arrow eine Kugel ist
+
+* Rigidbody --> Damit physikalische Kollision ermöglicht werden
+
+* Line Renderer --> Zeichnet eine Linie zwischen Character und Hook (Stellt das Seil dar)
+
+* Hook Checker Skript --> Checkt ob das Objekt den Tag Hookable hat. Falls das Objekt den Tag hat, wird ein Boolean im GrapplingHook Skript vom Character auf true gesetzt, sonst wird der Hook auf die Default Position gesetzt. Desweitern wird die Position der Kontaktfläche zwischen Objekt und Hook gespeichert und der Character auf Kinematic gesetzt damit er während dem Hochziehen sich nicht manuell bewegen kann. Dies erfolgt alles in OnCollisionEnter.
+
+WizardCube:
+
+![cube2](https://user-images.githubusercontent.com/40355365/50737823-99ee2600-11cd-11e9-8e6b-1cb7318016f9.PNG)
+
+Die Komponenten blieben unverändert. Das Model wurde nur geupdatet.
