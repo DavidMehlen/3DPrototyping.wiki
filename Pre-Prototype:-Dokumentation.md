@@ -106,6 +106,8 @@ Nächste Schritte:
 
 Nach der Implementierung des Wizard, müssen die anderen 2 Charaktere implementiert werden. Um redundante Arbeit zu vermeiden, sind die Modelle des Thiefs, Knights und Wizard nun Child vom Objekt Character. Desweitern werden alle vorherige Komponente des Wizard auf das Objekt Character verlagert. Desweitern wird ein neues Objekt namens PLayerTools angelegt, dass die Objekte (Hook,Arrow,Shield,Cube) beinhalten. PlayerTools besitzt keine Komponente.
 
+### PlayerTools
+
 Jedes Objekt in PlayerTools hat seine Komponente:
 
 Arrow: 
@@ -135,3 +137,55 @@ WizardCube:
 ![cube2](https://user-images.githubusercontent.com/40355365/50737823-99ee2600-11cd-11e9-8e6b-1cb7318016f9.PNG)
 
 Die Komponenten blieben unverändert. Das Model wurde nur geupdatet.
+
+KnightShield:
+
+![shield](https://user-images.githubusercontent.com/40355365/50737837-9b1f5300-11cd-11e9-934f-0d6d6be6609d.PNG)
+
+* Box Collider --> Die Kollisionsfläche, die das Schild ist ein gerade vertikale wie eine Wand halt, deswegen brauchen wir in dem Fall keinen komplexeren Collider. Desweitern ist unser Klon ein Sidescroller, also müssen wir uns keine Sorgen machen, wenn der Collider nicht rund ist und können mit dem Box Collider den Effekt erschaffen die wir brauchen
+
+* Rigidbody --> damit physikalische Kollision ermöglicht werden
+
+* Hat keine Skripte für seine Funktion. Die Funktionem sind beim Character zu finden, unter KnightFunctions
+
+Weil Character und PlayerTools eng miteinander verbunden sind wegen ihren Funktionen, sind die beiden Childs eines Objektes names Player, welches keine extra Komponente besitzt außer die Default Komponente Transform.
+
+### Character Komponente
+
+Character bekam seit der letzten Implementierung mehrere Skripte
+
+* Bow:
+  * Es schießt mit der BowShot Funktion das Arrow Objekt in die Richtung wo die Maus gerade ist. Dabei wird ein Richtungsvektor erstellst zwischen der Defaultposition des Arrows und der Mausposition. Desweitern verhindert es einen 2. Schuss, wenn der Arrow noch fliegt. 
+
+  * Unter 4s falls der Arrow nicht mit eine Collider kollidiert bewegt er sich gleichmäßig in die gleiche Richtung. Nach den 4s wird der Arrow resettet und wird wieder an seiner Defaultposition gesetzt.
+
+* Grappling Hook
+
+  * Wie bei Bow gibt es die GrapplingShoot Funktion, die den Grappling Hook abschießt
+
+  * Wenn ein Schuss abgefeuert wurde, wird durch den Line Renderer eine Line zwischen Hook und Player gezeichnet
+
+  * Falls der Hook mit nichts kollidiert und die maximale Reichweite von 22 nicht überschritten wird, fliegt der Hook immer weiter. Falls die max. Reichweite überschritten wird, wird der Hook resettet auf die Defaultposition
+
+  * Falls der Hook mit etwas kollidiert, wird der Player in Richtung des Hooks gezogen. Wenn die Distanz zwischen Hook und Player kleiner 3 wird, wird der Hook resettet, mit dem Ergebnis, dass der Player fällt durch die Gravitation
+
+* Player Collision
+
+  * OnCollisionEnter checkt ob der Player mit eine GameObject mit den Tag „Lava“ oder „Victory“
+    * Bei Victory wird die Szene zum Winning Screen verändert
+    * Bei Lava läuft ein Timer und der Player verliert leben
+
+  * OnCollisionStay, verliert der Player Lavaschaden nach jeder Sekunde falls der Timer läuft
+
+  * OnCollisionExit wird der Timer resettet, wenn der Player die Lava verlässt
+
+  * OnTriggerEnter bekommt der Player ein Leben dazu, wenn er mit einem Item kollidiert. Falls der Player in Spikes läuft, verliert er 1 Leben
+
+* Knight Functions
+
+  * OnCollisionEnter und OnCollisionStay wird gecheckt ob der Player mit einem Cube kollidiert und die linke Maustaste betätigt. In dem Fall wird der Cube vom Player aufgehoben
+
+  * Das Skript hat Resetfunktionen für die Shield und Cubeposition, damit wieder in die Defaultpositionen versetzt werden
+
+  * Es gibt 2 SetPositionen Funktionen, einmal für das Shield und einen für den Cube
+    * Bei den beiden wird eine Plane erstellt in der z-Position des Players erstellt. Auf der Plane wird der Shield oder der Cube gespawnt und jede Bewegung der beiden Objekte passiert auf dieser Plane. Gehen eins der beiden Objekte über den Kopf des Players, dreht sich der Player um seine eigene Achse (y-Achse). Desweitern rotiert sich die Objekte um die z-Achse des Players, wenn die Maus bewegt wird.
