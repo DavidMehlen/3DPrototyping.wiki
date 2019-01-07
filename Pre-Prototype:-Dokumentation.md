@@ -174,7 +174,7 @@ Character bekam seit der letzten Implementierung mehrere Skripte
     * Bei Victory wird die Szene zum Winning Screen verändert
     * Bei Lava läuft ein Timer und der Player verliert leben
 
-  * OnCollisionStay, verliert der Player Lavaschaden nach jeder Sekunde falls der Timer läuft
+  * OnCollisionStay, verliert der Player Lavaschaden nach alle 3 Sekunden falls der Timer läuft
 
   * OnCollisionExit wird der Timer resettet, wenn der Player die Lava verlässt
 
@@ -360,6 +360,12 @@ Seil:
 Character:
 
 * Man nicht mehr unendliche viele Sprünge, sondern nur noch 1 
+
+### Bevorzugte Änderungen
+
+* Lava muss mehr Schaden machen, damit Lava das Gefühl von Gefahr richtig vermittelt. Unsere Vision ist "Der Boden ist Lava" und bei der Vision soll der Player den Kontakt mit Lava vermeiden. Falls der Schaden zu gering ist, kann der Player über die Lava laufen und dadurch Elemente aus dem Level überspringen. Um das Aspekt der Gefahr zu verwirklichen  soll der Player mehr Schaden bekommen.
+
+* Der Player 
 
 ## Implementierungen für Milestone 4
 
