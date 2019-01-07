@@ -95,6 +95,14 @@ Nächste Schritte:
 
 * Wippe verbessern! Es darf nur die Wippe sich rotieren, das Seil soll star bleiben
 
+Bevorzugte Änderung:
+
+* Aktuelle Implementierung des Jumps: Es wird jedes Mal kontrolliert, ob der Player auf einer Plattform steht, indem eine Kollision zwischen Player und Plattform überprüft wird. Findet eine Kollision anhand von OnCollisionEnter und OnCollisionStay statt, so wird die Boolean isGrounded auf true gesetzt. Problem von dieser Implementierung ist, dass der Player immer noch unbegrenzte Anzahl von Jumps bekommt. Dieser unendlich Jump wird ausgelöst, wenn der Player gegen eine Wand springt. Dadurch wird eine Kollision mit einer Plattform festgestellt und man kann wieder mal springen. Es darf nur eine Kollision mit den Füßen des Players überprüft werden um den unendlichen Jump zu vermeiden.
+
+![Unendlich Jump](https://user-images.githubusercontent.com/40355365/50267356-4935a980-0427-11e9-8eba-7790e09582b9.PNG)
+
+![jump diagramm](https://user-images.githubusercontent.com/40355365/50267353-489d1300-0427-11e9-9de5-d6375234aba9.PNG)
+
 ***
 
 
@@ -365,12 +373,6 @@ Character:
 
 * Lava muss mehr Schaden machen, damit Lava das Gefühl von Gefahr richtig vermittelt. Unsere Vision ist "Der Boden ist Lava" und bei der Vision soll der Player den Kontakt mit Lava vermeiden. Falls der Schaden zu gering ist, kann der Player über die Lava laufen und dadurch Elemente aus dem Level überspringen. Um das Aspekt der Gefahr zu verwirklichen  soll der Player mehr Schaden bekommen.
 
-* Aktuelle Implementierung des Jumps: Es wird jedes Mal kontrolliert, ob der Player auf einer Plattform steht, indem eine Kollision zwischen Player und Plattform überprüft wird. Findet eine Kollision anhand von OnCollisionEnter und OnCollisionStay statt, so wird die Boolean isGrounded auf true gesetzt. Problem von dieser Implementierung ist, dass der Player immer noch unbegrenzte Anzahl von Jumps bekommt. Dieser unendlich Jump wird ausgelöst, wenn der Player gegen eine Wand springt. Dadurch wird eine Kollision mit einer Plattform festgestellt und man kann wieder mal springen. Es darf nur eine Kollision mit den Füßen des Players überprüft werden um den unendlichen Jump zu vermeiden.
-
-![Unendlich Jump](https://user-images.githubusercontent.com/40355365/50267356-4935a980-0427-11e9-8eba-7790e09582b9.PNG)
-
-![jump diagramm](https://user-images.githubusercontent.com/40355365/50267353-489d1300-0427-11e9-9de5-d6375234aba9.PNG)
-
 ## Implementierungen für Milestone 4
 
 Level nachdem die fertigen Modelle entgültig fertig waren
@@ -410,6 +412,8 @@ Im Level wurden ein paar Dinge verändert:
 * Characters haben unterschiedlichen Lebenswerte, mit denen die starten. Dadurch soll das Spiel schwieriger sein, muss aber getestet werden
 
 * Sprung vom Player wird optimiert. PlayerCollision schaut nicht mehr ob der Player über dem Mittelpunkt der kollidierenden Plattform steht, sondern sendet nun einen Raycast vom Mittelpunkt des Players vertikal nach unten. Die Reichweite geht etwas unter den Füßen
+
+
 
   * Problem: Springen aus dem Laufen geht nicht, wenn man von der Kante springen will
 
