@@ -58,8 +58,6 @@ Seil:
 
   * Z-Position ist fest und nicht veränderbar
 
-  * Z-Rotation ist fest und nicht veränderbar
-
 * Hinge Joint, das mit der Wippe verbunden ist. Der Joint ist an der Kontaktfläche zwischen Wippe und Seil, und das Seil dreht sich um die z-Achse bei physikalischen Einflüssen
 
 
@@ -95,6 +93,7 @@ Nächste Schritte:
 
 * Demo Level 
 
+* Wippe verbessern! Es darf nur die Wippe sich rotieren, das Seil soll star bleiben
 
 ***
 
@@ -351,6 +350,16 @@ PlayerCollision, PlayerAbility und Knightfunctions wurden erweitert. In allen 3 
   * MaxHealth von jedem Character ist 5 und kann nicht überschritten werden. Falls man einen Potion berührt wenn man noch 5 Leben hat, wird der Potion nicht zerstört und kann immer noch aufgehoben werden, wenn man Leben verliert.
 
   * Wenn alle Characters tod sind, ändern sich der GameState zum GameOver Screen
+
+### Iterationen seit Milestone 2
+
+Seil:
+
+* Die Z-Rotation beim Rigidbody ist fest und nicht veränderbar. Dadurch bleibt das Seil star
+
+Character:
+
+* Man nicht mehr unendliche viele Sprünge, sondern nur noch 1 
 
 ## Implementierungen für Milestone 4
 
