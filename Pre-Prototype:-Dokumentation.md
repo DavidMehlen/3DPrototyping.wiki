@@ -367,7 +367,9 @@ Character:
 
 * Aktuelle Implementierung des Jumps: Es wird jedes Mal kontrolliert, ob der Player auf einer Plattform steht, indem eine Kollision zwischen Player und Plattform überprüft wird. Findet eine Kollision anhand von OnCollisionEnter und OnCollisionStay statt, so wird die Boolean isGrounded auf true gesetzt. Problem von dieser Implementierung ist, dass der Player immer noch unbegrenzte Anzahl von Jumps bekommt. Dieser unendlich Jump wird ausgelöst, wenn der Player gegen eine Wand springt. Dadurch wird eine Kollision mit einer Plattform festgestellt und man kann wieder mal springen. Es darf nur eine Kollision mit den Füßen des Players überprüft werden um den unendlichen Jump zu vermeiden.
 
+![Unendlich Jump](https://user-images.githubusercontent.com/40355365/50267356-4935a980-0427-11e9-8eba-7790e09582b9.PNG)
 
+![jump diagramm](https://user-images.githubusercontent.com/40355365/50267353-489d1300-0427-11e9-9de5-d6375234aba9.PNG)
 
 ## Implementierungen für Milestone 4
 
