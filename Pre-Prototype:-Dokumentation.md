@@ -6,7 +6,7 @@ Für Milestone 2 haben wir versucht die wichtigsten Elemente unseres Klons darzu
 
 ![ersterPlayer](https://user-images.githubusercontent.com/40355365/50737906-3c0e0e00-11ce-11e9-8cc4-025c3d4873f4.PNG)
 
-Der Wizard hat sein vorläufiges Model ohne Textur/Material und Animation, weil die 3 Punkte bei uns nicht so einen Fokus haben für den Milestone 2. Unser Fokus liegt hier grundsätzlich auf die Implementierung der Core-Elemente des Klons.
+Der Wizard hat sein vorläufiges Modell ohne Textur/Material und Animation, weil die 3 Punkte bei uns nicht so einen Fokus haben für den Milestone 2. Unser Fokus liegt hier grundsätzlich auf die Implementierung der Core-Elemente des Klons.
 
 Der Wizard hat folgende Komponente Capsule Collider, Rigidbody, Player Movement, Player Ability.
 
