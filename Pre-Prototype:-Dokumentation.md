@@ -95,7 +95,7 @@ Nächste Schritte:
 
 * Wippe verbessern! Es darf nur die Wippe sich rotieren, das Seil soll star bleiben
 
-Bevorzugte Änderung:
+### Bevorzugte Änderung:
 
 * Aktuelle Implementierung des Jumps: Es wird jedes Mal kontrolliert, ob der Player auf einer Plattform steht, indem eine Kollision zwischen Player und Plattform überprüft wird. Findet eine Kollision anhand von OnCollisionEnter und OnCollisionStay statt, so wird die Boolean isGrounded auf true gesetzt. Problem von dieser Implementierung ist, dass der Player immer noch unbegrenzte Anzahl von Jumps bekommt. Dieser unendlich Jump wird ausgelöst, wenn der Player gegen eine Wand springt. Dadurch wird eine Kollision mit einer Plattform festgestellt und man kann wieder mal springen. Es darf nur eine Kollision mit den Füßen des Players überprüft werden um den unendlichen Jump zu vermeiden.
 
@@ -372,6 +372,14 @@ Character:
 ### Bevorzugte Änderungen
 
 * Lava muss mehr Schaden machen, damit Lava das Gefühl von Gefahr richtig vermittelt. Unsere Vision ist "Der Boden ist Lava" und bei der Vision soll der Player den Kontakt mit Lava vermeiden. Falls der Schaden zu gering ist, kann der Player über die Lava laufen und dadurch Elemente aus dem Level überspringen. Um das Aspekt der Gefahr zu verwirklichen  soll der Player mehr Schaden bekommen.
+
+* Der Single Jump wird nicht immer ausgeführt:
+
+![coordinatecomparison](https://user-images.githubusercontent.com/40355365/50267360-49ce4000-0427-11e9-8da5-a1e96a8d6604.PNG)
+
+![coordinatecomparisondiagramm](https://user-images.githubusercontent.com/40355365/50267361-4a66d680-0427-11e9-8625-d3f399d780bb.PNG)
+
+![coordinatecomparisonproblem](https://user-images.githubusercontent.com/40355365/50268325-a121df80-042a-11e9-804f-8ea48804905c.png)
 
 ## Implementierungen für Milestone 4
 
