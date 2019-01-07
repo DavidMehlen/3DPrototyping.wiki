@@ -81,7 +81,7 @@ Nächste Schritte:
 
 * Thief und Knight Modelle und Funktionen implementieren
 
-* Jump auf Single Jump begrenzen
+* Jump auf Single Jump begrenzen, weil es momentan keine Begrenzung festgesetzt ist
 
 * Turret + Lava + Spike
 
