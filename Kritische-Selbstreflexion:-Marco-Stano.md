@@ -10,4 +10,4 @@ Aus diesem Grund bitte ich um Verständnis bezüglich meiner Entscheidung, diese
 
 # Kritische Selbstreflexion: Modul "3D-Prototyping"
 
-siehe Vorwort
+Siehe Vorwort.
