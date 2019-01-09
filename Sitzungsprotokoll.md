@@ -713,7 +713,7 @@ Eva Goodnight (Entschuldigt)
   * Camera
     * Increased camera Z-distance to 15 (was 10)
 
-# Woche 6
+# Woche 7
 
 ## 26.11.2018
 
@@ -766,13 +766,63 @@ Eva Goodnight
   * Zeitschätzung
   * Prototyp ersten Content enthalten
 
-* Gruppen spezifische Besprechung:*
+*Was wurde erledigt:*
 
+* ContentComplete-Prototyp verfeinert
+  * Lichtkorrektur
+  * Showstopper-Bugs identifiziert
 
+## 28.11.2018
+
+*Home-Office:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
 
 *Was wurde erledigt:*
 
-## 27.11.2018
+* Wiki Korrekturgelesen
+* Modelle
+* Gamedesign 
+
+## 29.11.2018
+
+*Home-Office:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Was wurde erledigt:*
+
+* Wiki Korrekturgelesen
+* Modelle
+* Gamedesign 
+
+## 30.11.2018
+
+*Home-Office:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Was wurde erledigt:*
+
+* Wiki Korrekturgelesen
+* Modelle
+* Gamedesign 
+
+# Woche 8
+
+## 03.12.2018
 
 *Anwesend:*
 
@@ -780,12 +830,202 @@ David Mehlen
 
 Marco Stano
 
-*Entschuldigt:*
+Eva Goodnight
+
+*Was wurde erledigt:*
+
+* Pitchvorbereitung MS 4
+* Sounds rausgesucht
+* Studienleitungsthemen fesgelegt
+
+## 04.12.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Themen:*
+
+Milestone 4 Pitch
+
+## 05.12.2018
+
+*Home-Office:*
+
+David Mehlen
+
+Marco Stano
 
 Eva Goodnight
 
 *Was wurde erledigt:*
 
-* ContentComplete-Prototyp verfeinert
-  * Lichtkorrektur
-  * Showstopper-Bugs identifiziert
+*Studienleitungen
+
+## 06.12.2018
+
+*Home-Office:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Was wurde erledigt:*
+
+*Studienleitungen
+
+## 07.12.2018
+
+*Home-Office:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Was wurde erledigt:*
+
+*Studienleitungen
+
+# Woche 9
+
+## 10.12.2018
+
+*Home-Office:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Was wurde erledigt:*
+
+*Studienleitungen
+
+## 11.12.2018
+
+*Home-Office:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Was wurde erledigt:*
+
+*Studienleitungen
+
+## 12.12.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Was wurde erledigt:*
+
+* Testphase vorbereitet
+* Fragebogen Fragen geklärt
+* Studienleitungen besprochen
+
+## 13.12.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Was wurde erledigt:*
+
+* Testingphase
+* Feedback verarbeitung
+
+![13.12.2018](https://user-images.githubusercontent.com/40355411/50890614-d0f54f00-13fa-11e9-8261-402e3f47ec2b.jpeg)
+![13.12.2018](https://user-images.githubusercontent.com/40355411/50890616-d0f54f00-13fa-11e9-956d-f4da0fa76a41.jpeg)
+
+## 14.12.2018
+
+*Home-Office:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Was wurde erledigt:*
+
+* Feedback verarbeitet
+
+# Woche 10
+
+## 17.12.2018
+
+*Home-Office:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Was wurde erledigt:*
+
+* Feedback verarbeitet
+
+## 18.12.2018
+
+*Home-Office:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Was wurde erledigt:*
+
+* Feedback verarbeitet
+
+## 19.12.2018
+
+*Home-Office:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Was wurde erledigt:*
+
+* Vollständigkeit geprüft
+
+## 20.12.2018
+
+*Anwesend:*
+
+David Mehlen
+
+Marco Stano
+
+Eva Goodnight
+
+*Was wurde erledigt:*
+
+* Abgabe
