@@ -379,7 +379,11 @@ Character:
 
 ![coordinatecomparisondiagramm](https://user-images.githubusercontent.com/40355365/50267361-4a66d680-0427-11e9-8625-d3f399d780bb.PNG)
 
+Der Player bekommt nach jeden Sprung einen neuen Jump, wenn der Player auf eine Plattform landet. Daher kam die folgende Veränderung des Jumps, indem man bei der Kollision überprüft ob der Spieler auf einer Plattform steht. In dieser Variante werden die y-Koordinaten des Pivot-Points der Plattform mit den vom Player verglichen. Ist der y-Koordinate des Players größer als die der Plattform so wie der Boolean isGrounded in Character auf true gesetzt. Dementsprechend kann der Player einen neuen Jump ausführen.
+
 ![coordinatecomparisonproblem](https://user-images.githubusercontent.com/40355365/50268325-a121df80-042a-11e9-804f-8ea48804905c.png)
+
+Es taucht bei dieser Variant ein Problem bei schrägen Plattformen auf. Bei schrägen Plattformen kann der Player physisch auf einer Plattform stehen nach einem Jump und beim Landen wird der Boolean isGrounded nicht auf true gesetzt.(Obige Abbildung) Die Ursache für dieses ungewollte Verhalten ist die Position des Pivot-Point. Je nach Ausrichtung des Plattform kann die y-Koordinate des Pivot-Point des Players unterhalb die der Plattform sein wodurch der Boolean nicht verändert wird und der Player nie mehr springen kann. 
 
 ## Implementierungen für Milestone 4
 
