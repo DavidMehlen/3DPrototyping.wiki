@@ -425,9 +425,24 @@ Im Level wurden ein paar Dinge verändert:
 
 * Sprung vom Player wird optimiert. PlayerCollision schaut nicht mehr ob der Player über dem Mittelpunkt der kollidierenden Plattform steht, sondern sendet nun einen Raycast vom Mittelpunkt des Players vertikal nach unten. Die Reichweite geht etwas unter den Füßen
 
+![raycast](https://user-images.githubusercontent.com/40355365/50267354-489d1300-0427-11e9-9dca-f7d2a0fb789e.PNG)
 
+Diese Variante um zu überprüfen ob der Player auf einer Plattform steht ist viel genauer und effektiver als die vorherige Variante.
 
   * Problem: Springen aus dem Laufen geht nicht, wenn man von der Kante springen will
+
+![raycast problem](https://user-images.githubusercontent.com/40355365/50267352-489d1300-0427-11e9-8e00-4a7e59178f50.PNG)
+
+Das Problem wird wie in der obigen Abbildung dargestellt. Der Raycast ist nur ein Strahl. Deswegen kommt es vor, dass an Kanten der Player keinen Jump bekommt. Dies kann nur passieren wenn der Raycast an der Plattform vorbei geht, obwohl der Player noch auf der Plattform steht.
+
+
+Mögliche Lösung:
+
+Dies Problem kann aufbehoben werden, indem man an den Seiten des Players jeweils einen Raycast Strahl ansetzt. Dadurch trifft die Raycast immer die Plattform, wenn der Player auch auf einer Plattform steht. Die Performance kann durch diese Implementierung etwas leiden, jedoch kann man es optimiert werden, wenn der Raycast nicht permanent ausgeführt werden, sondern nur nachdem der Player nur gesprungen ist.
+
+![raycst optimierung](https://user-images.githubusercontent.com/40355365/50267355-489d1300-0427-11e9-9319-48315275b774.PNG)
+
+![raycastcode](https://user-images.githubusercontent.com/40355365/50267364-4a66d680-0427-11e9-9f09-1c51e2257895.PNG)
 
 * Alle Modelle haben ihre Animationen bekommen
 
