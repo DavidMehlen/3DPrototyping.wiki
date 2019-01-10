@@ -65,6 +65,3 @@
 * [Restriktionen](https://github.com/ChibiTaneki/3DPrototyping/wiki/Restriktionen)
 * [Coding Styleguide](https://github.com/ChibiTaneki/3DPrototyping/wiki/Coding-Styleguide)
 
-# Reflexion
-
-![](https://media.giphy.com/media/xU9TT471DTGJq/giphy.gif)
