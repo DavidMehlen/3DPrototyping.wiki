@@ -4,7 +4,7 @@
 
 * [Sitzungsprotokoll](https://github.com/ChibiTaneki/Project_Glom/wiki/Sitzungsprotokoll)
 * [Fragenkatalog](https://github.com/ChibiTaneki/Project_Glom/wiki/Fragenkatalog)
-* Website: Manikins
+* [Website: Manikins](https://playmanikins.de/)
 * [Quellen](https://github.com/ChibiTaneki/Project_Glom/wiki/Quellen)
 
 # Recherche
