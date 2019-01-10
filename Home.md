@@ -67,3 +67,9 @@ Diese Wiki ist eine Prüfungsleistung im Rahmen des Studium Virtuelle Realitäte
 * [Restriktionen](https://github.com/ChibiTaneki/3DPrototyping/wiki/Restriktionen)
 * [Coding Styleguide](https://github.com/ChibiTaneki/3DPrototyping/wiki/Coding-Styleguide)
 
+
+# Selbstreflexion
+
+![reflexion](https://user-images.githubusercontent.com/40355365/50974192-ed70b480-14ea-11e9-95a2-ed3b7fe76875.gif)
+
+Um die Privatsphäre jedlicher Teammitlgieder zu schützen, wird die kritische Selbstreflexion nicht auf dem Wiki hochgeladen
