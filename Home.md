@@ -1,5 +1,7 @@
 ![](https://imgur.com/xvFZTtw.png)
 
+Diese Wiki ist eine Prüfungsleistung im Rahmen des Studium Virtuelle Realitäten der SRH Hochschule Heidelberg.
+
 # Allgemeines
 
 * [Sitzungsprotokoll](https://github.com/ChibiTaneki/Project_Glom/wiki/Sitzungsprotokoll)
